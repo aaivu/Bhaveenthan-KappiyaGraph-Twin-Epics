@@ -1,0 +1,525 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="madhavi"/>
+<node id="manimekalai"/>
+<node id="chitrapati"/>
+<node id="vayantamalai"/>
+<node id="sutamati"/>
+<node id="buddha_seat"/>
+<node id="udayakumaran"/>
+<node id="kovalan"/>
+<node id="ilango"/>
+<node id="gods"/>
+<node id="vanji"/>
+<node id="manimekala_deity"/>
+<node id="puhar"/>
+<node id="silambu"/>
+<node id="buddha"/>
+<node id="champapati"/>
+<node id="gotami"/>
+<node id="kausikan"/>
+<node id="tuccayan"/>
+<node id="indra"/>
+<node id="aravana_adigal"/>
+<node id="tivatilakai"/>
+<node id="amudasurabhi"/>
+<node id="aputtiran"/>
+<node id="sadhucakra"/>
+<node id="hungry_poor"/>
+<node id="madurai"/>
+<node id="chinta_devi"/>
+<node id="atirai"/>
+<node id="satuvan"/>
+<node id="charanar"/>
+<node id="kanchi"/>
+<node id="kayacandikai"/>
+<node id="prison"/>
+<node id="kavalar"/>
+<node id="mavankilli"/>
+<node id="prisoners"/>
+<node id="kanchanan"/>
+<node id="bhuta_catukkam"/>
+<node id="rajamadevi"/>
+<node id="agastya"/>
+<node id="kakantan"/>
+<node id="kaviri"/>
+<node id="maruti"/>
+<node id="dharmadatta"/>
+<node id="visakai"/>
+<node id="cholika_enadi"/>
+<node id="pilivalai"/>
+<node id="kannaki"/>
+<node id="aputtiran_kingdom"/>
+<node id="janamitran"/>
+<node id="madurapati"/>
+<node id="chenguttuvan"/>
+<node id="arugan"/>
+<node id="ilankilli"/>
+<node id="kantirpavai"/>
+<node id="all_beings"/>
+<edge source="madhavi" target="manimekalai">
+  <data key="d0">49</data>
+</edge>
+<edge source="madhavi" target="chitrapati">
+  <data key="d0">16</data>
+</edge>
+<edge source="madhavi" target="vayantamalai">
+  <data key="d0">21</data>
+</edge>
+<edge source="madhavi" target="buddha_seat">
+  <data key="d0">5</data>
+</edge>
+<edge source="madhavi" target="kovalan">
+  <data key="d0">9</data>
+</edge>
+<edge source="madhavi" target="udayakumaran">
+  <data key="d0">7</data>
+</edge>
+<edge source="madhavi" target="sutamati">
+  <data key="d0">16</data>
+</edge>
+<edge source="madhavi" target="aravana_adigal">
+  <data key="d0">6</data>
+</edge>
+<edge source="madhavi" target="amudasurabhi">
+  <data key="d0">7</data>
+</edge>
+<edge source="madhavi" target="kanchi">
+  <data key="d0">2</data>
+</edge>
+<edge source="madhavi" target="rajamadevi">
+  <data key="d0">7</data>
+</edge>
+<edge source="madhavi" target="aputtiran">
+  <data key="d0">1</data>
+</edge>
+<edge source="manimekalai" target="chitrapati">
+  <data key="d0">12</data>
+</edge>
+<edge source="manimekalai" target="vayantamalai">
+  <data key="d0">7</data>
+</edge>
+<edge source="manimekalai" target="sutamati">
+  <data key="d0">30</data>
+</edge>
+<edge source="manimekalai" target="udayakumaran">
+  <data key="d0">23</data>
+</edge>
+<edge source="manimekalai" target="kovalan">
+  <data key="d0">4</data>
+</edge>
+<edge source="manimekalai" target="ilango">
+  <data key="d0">5</data>
+</edge>
+<edge source="manimekalai" target="gods">
+  <data key="d0">9</data>
+</edge>
+<edge source="manimekalai" target="vanji">
+  <data key="d0">13</data>
+</edge>
+<edge source="manimekalai" target="manimekala_deity">
+  <data key="d0">17</data>
+</edge>
+<edge source="manimekalai" target="puhar">
+  <data key="d0">5</data>
+</edge>
+<edge source="manimekalai" target="silambu">
+  <data key="d0">3</data>
+</edge>
+<edge source="manimekalai" target="buddha_seat">
+  <data key="d0">29</data>
+</edge>
+<edge source="manimekalai" target="tivatilakai">
+  <data key="d0">16</data>
+</edge>
+<edge source="manimekalai" target="amudasurabhi">
+  <data key="d0">42</data>
+</edge>
+<edge source="manimekalai" target="aputtiran">
+  <data key="d0">12</data>
+</edge>
+<edge source="manimekalai" target="aravana_adigal">
+  <data key="d0">25</data>
+</edge>
+<edge source="manimekalai" target="hungry_poor">
+  <data key="d0">4</data>
+</edge>
+<edge source="manimekalai" target="atirai">
+  <data key="d0">8</data>
+</edge>
+<edge source="manimekalai" target="satuvan">
+  <data key="d0">3</data>
+</edge>
+<edge source="manimekalai" target="kanchi">
+  <data key="d0">10</data>
+</edge>
+<edge source="manimekalai" target="kayacandikai">
+  <data key="d0">20</data>
+</edge>
+<edge source="manimekalai" target="prisoners">
+  <data key="d0">3</data>
+</edge>
+<edge source="manimekalai" target="kanchanan">
+  <data key="d0">9</data>
+</edge>
+<edge source="manimekalai" target="rajamadevi">
+  <data key="d0">2</data>
+</edge>
+<edge source="manimekalai" target="bhuta_catukkam">
+  <data key="d0">3</data>
+</edge>
+<edge source="manimekalai" target="indra">
+  <data key="d0">6</data>
+</edge>
+<edge source="manimekalai" target="charanar">
+  <data key="d0">2</data>
+</edge>
+<edge source="manimekalai" target="pilivalai">
+  <data key="d0">6</data>
+</edge>
+<edge source="manimekalai" target="janamitran">
+  <data key="d0">2</data>
+</edge>
+<edge source="chitrapati" target="vayantamalai">
+  <data key="d0">8</data>
+</edge>
+<edge source="chitrapati" target="udayakumaran">
+  <data key="d0">5</data>
+</edge>
+<edge source="chitrapati" target="vanji">
+  <data key="d0">4</data>
+</edge>
+<edge source="chitrapati" target="kovalan">
+  <data key="d0">3</data>
+</edge>
+<edge source="chitrapati" target="gods">
+  <data key="d0">2</data>
+</edge>
+<edge source="chitrapati" target="aravana_adigal">
+  <data key="d0">3</data>
+</edge>
+<edge source="chitrapati" target="sutamati">
+  <data key="d0">1</data>
+</edge>
+<edge source="chitrapati" target="aputtiran">
+  <data key="d0">1</data>
+</edge>
+<edge source="vayantamalai" target="udayakumaran">
+  <data key="d0">3</data>
+</edge>
+<edge source="sutamati" target="udayakumaran">
+  <data key="d0">2</data>
+</edge>
+<edge source="sutamati" target="manimekala_deity">
+  <data key="d0">4</data>
+</edge>
+<edge source="sutamati" target="buddha_seat">
+  <data key="d0">4</data>
+</edge>
+<edge source="sutamati" target="buddha">
+  <data key="d0">2</data>
+</edge>
+<edge source="sutamati" target="kausikan">
+  <data key="d0">2</data>
+</edge>
+<edge source="sutamati" target="aravana_adigal">
+  <data key="d0">6</data>
+</edge>
+<edge source="buddha_seat" target="manimekala_deity">
+  <data key="d0">7</data>
+</edge>
+<edge source="buddha_seat" target="buddha">
+  <data key="d0">4</data>
+</edge>
+<edge source="buddha_seat" target="indra">
+  <data key="d0">18</data>
+</edge>
+<edge source="buddha_seat" target="tivatilakai">
+  <data key="d0">19</data>
+</edge>
+<edge source="buddha_seat" target="aravana_adigal">
+  <data key="d0">8</data>
+</edge>
+<edge source="buddha_seat" target="amudasurabhi">
+  <data key="d0">11</data>
+</edge>
+<edge source="buddha_seat" target="madurai">
+  <data key="d0">4</data>
+</edge>
+<edge source="buddha_seat" target="chinta_devi">
+  <data key="d0">1</data>
+</edge>
+<edge source="buddha_seat" target="pilivalai">
+  <data key="d0">1</data>
+</edge>
+<edge source="buddha_seat" target="aputtiran">
+  <data key="d0">3</data>
+</edge>
+<edge source="buddha_seat" target="kovalan">
+  <data key="d0">1</data>
+</edge>
+<edge source="buddha_seat" target="hungry_poor">
+  <data key="d0">5</data>
+</edge>
+<edge source="buddha_seat" target="all_beings">
+  <data key="d0">3</data>
+</edge>
+<edge source="udayakumaran" target="gods">
+  <data key="d0">4</data>
+</edge>
+<edge source="udayakumaran" target="manimekala_deity">
+  <data key="d0">7</data>
+</edge>
+<edge source="udayakumaran" target="amudasurabhi">
+  <data key="d0">3</data>
+</edge>
+<edge source="udayakumaran" target="kanchi">
+  <data key="d0">1</data>
+</edge>
+<edge source="udayakumaran" target="mavankilli">
+  <data key="d0">3</data>
+</edge>
+<edge source="udayakumaran" target="kanchanan">
+  <data key="d0">11</data>
+</edge>
+<edge source="udayakumaran" target="rajamadevi">
+  <data key="d0">2</data>
+</edge>
+<edge source="udayakumaran" target="kayacandikai">
+  <data key="d0">2</data>
+</edge>
+<edge source="udayakumaran" target="cholika_enadi">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="kannaki">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="amudasurabhi">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="aputtiran">
+  <data key="d0">3</data>
+</edge>
+<edge source="gods" target="manimekala_deity">
+  <data key="d0">3</data>
+</edge>
+<edge source="gods" target="amudasurabhi">
+  <data key="d0">9</data>
+</edge>
+<edge source="gods" target="hungry_poor">
+  <data key="d0">3</data>
+</edge>
+<edge source="vanji" target="tivatilakai">
+  <data key="d0">2</data>
+</edge>
+<edge source="vanji" target="aputtiran">
+  <data key="d0">3</data>
+</edge>
+<edge source="vanji" target="kannaki">
+  <data key="d0">5</data>
+</edge>
+<edge source="vanji" target="indra">
+  <data key="d0">6</data>
+</edge>
+<edge source="vanji" target="buddha">
+  <data key="d0">4</data>
+</edge>
+<edge source="vanji" target="manimekala_deity">
+  <data key="d0">4</data>
+</edge>
+<edge source="vanji" target="aravana_adigal">
+  <data key="d0">8</data>
+</edge>
+<edge source="vanji" target="chenguttuvan">
+  <data key="d0">4</data>
+</edge>
+<edge source="manimekala_deity" target="sadhucakra">
+  <data key="d0">4</data>
+</edge>
+<edge source="manimekala_deity" target="indra">
+  <data key="d0">5</data>
+</edge>
+<edge source="manimekala_deity" target="buddha">
+  <data key="d0">5</data>
+</edge>
+<edge source="manimekala_deity" target="aravana_adigal">
+  <data key="d0">4</data>
+</edge>
+<edge source="manimekala_deity" target="tivatilakai">
+  <data key="d0">5</data>
+</edge>
+<edge source="manimekala_deity" target="charanar">
+  <data key="d0">1</data>
+</edge>
+<edge source="puhar" target="silambu">
+  <data key="d0">3</data>
+</edge>
+<edge source="silambu" target="charanar">
+  <data key="d0">4</data>
+</edge>
+<edge source="buddha" target="aravana_adigal">
+  <data key="d0">9</data>
+</edge>
+<edge source="buddha" target="arugan">
+  <data key="d0">4</data>
+</edge>
+<edge source="buddha" target="ilankilli">
+  <data key="d0">3</data>
+</edge>
+<edge source="buddha" target="hungry_poor">
+  <data key="d0">2</data>
+</edge>
+<edge source="buddha" target="indra">
+  <data key="d0">3</data>
+</edge>
+<edge source="buddha" target="charanar">
+  <data key="d0">3</data>
+</edge>
+<edge source="champapati" target="gotami">
+  <data key="d0">7</data>
+</edge>
+<edge source="kausikan" target="tuccayan">
+  <data key="d0">2</data>
+</edge>
+<edge source="tuccayan" target="aravana_adigal">
+  <data key="d0">1</data>
+</edge>
+<edge source="indra" target="tivatilakai">
+  <data key="d0">4</data>
+</edge>
+<edge source="indra" target="amudasurabhi">
+  <data key="d0">7</data>
+</edge>
+<edge source="indra" target="pilivalai">
+  <data key="d0">4</data>
+</edge>
+<edge source="indra" target="aravana_adigal">
+  <data key="d0">4</data>
+</edge>
+<edge source="aravana_adigal" target="tivatilakai">
+  <data key="d0">7</data>
+</edge>
+<edge source="aravana_adigal" target="amudasurabhi">
+  <data key="d0">11</data>
+</edge>
+<edge source="aravana_adigal" target="aputtiran">
+  <data key="d0">11</data>
+</edge>
+<edge source="aravana_adigal" target="kanchi">
+  <data key="d0">8</data>
+</edge>
+<edge source="aravana_adigal" target="mavankilli">
+  <data key="d0">2</data>
+</edge>
+<edge source="aravana_adigal" target="hungry_poor">
+  <data key="d0">3</data>
+</edge>
+<edge source="aravana_adigal" target="pilivalai">
+  <data key="d0">3</data>
+</edge>
+<edge source="tivatilakai" target="amudasurabhi">
+  <data key="d0">8</data>
+</edge>
+<edge source="tivatilakai" target="aputtiran">
+  <data key="d0">3</data>
+</edge>
+<edge source="amudasurabhi" target="aputtiran">
+  <data key="d0">27</data>
+</edge>
+<edge source="amudasurabhi" target="sadhucakra">
+  <data key="d0">2</data>
+</edge>
+<edge source="amudasurabhi" target="hungry_poor">
+  <data key="d0">9</data>
+</edge>
+<edge source="amudasurabhi" target="chinta_devi">
+  <data key="d0">4</data>
+</edge>
+<edge source="amudasurabhi" target="atirai">
+  <data key="d0">1</data>
+</edge>
+<edge source="amudasurabhi" target="kayacandikai">
+  <data key="d0">5</data>
+</edge>
+<edge source="amudasurabhi" target="prison">
+  <data key="d0">6</data>
+</edge>
+<edge source="amudasurabhi" target="kavalar">
+  <data key="d0">5</data>
+</edge>
+<edge source="amudasurabhi" target="bhuta_catukkam">
+  <data key="d0">1</data>
+</edge>
+<edge source="amudasurabhi" target="kanchi">
+  <data key="d0">4</data>
+</edge>
+<edge source="amudasurabhi" target="rajamadevi">
+  <data key="d0">2</data>
+</edge>
+<edge source="amudasurabhi" target="pilivalai">
+  <data key="d0">1</data>
+</edge>
+<edge source="amudasurabhi" target="kantirpavai">
+  <data key="d0">1</data>
+</edge>
+<edge source="amudasurabhi" target="all_beings">
+  <data key="d0">4</data>
+</edge>
+<edge source="aputtiran" target="kannaki">
+  <data key="d0">3</data>
+</edge>
+<edge source="aputtiran" target="aputtiran_kingdom">
+  <data key="d0">4</data>
+</edge>
+<edge source="hungry_poor" target="atirai">
+  <data key="d0">1</data>
+</edge>
+<edge source="hungry_poor" target="all_beings">
+  <data key="d0">3</data>
+</edge>
+<edge source="madurai" target="dharmadatta">
+  <data key="d0">4</data>
+</edge>
+<edge source="madurai" target="visakai">
+  <data key="d0">5</data>
+</edge>
+<edge source="madurai" target="chinta_devi">
+  <data key="d0">5</data>
+</edge>
+<edge source="madurai" target="madurapati">
+  <data key="d0">4</data>
+</edge>
+<edge source="atirai" target="satuvan">
+  <data key="d0">8</data>
+</edge>
+<edge source="atirai" target="charanar">
+  <data key="d0">3</data>
+</edge>
+<edge source="kayacandikai" target="kanchanan">
+  <data key="d0">25</data>
+</edge>
+<edge source="kayacandikai" target="bhuta_catukkam">
+  <data key="d0">2</data>
+</edge>
+<edge source="kanchanan" target="bhuta_catukkam">
+  <data key="d0">3</data>
+</edge>
+<edge source="kanchanan" target="cholika_enadi">
+  <data key="d0">4</data>
+</edge>
+<edge source="agastya" target="kakantan">
+  <data key="d0">3</data>
+</edge>
+<edge source="kakantan" target="kaviri">
+  <data key="d0">2</data>
+</edge>
+<edge source="kakantan" target="maruti">
+  <data key="d0">1</data>
+</edge>
+<edge source="kaviri" target="maruti">
+  <data key="d0">5</data>
+</edge>
+<edge source="dharmadatta" target="visakai">
+  <data key="d0">8</data>
+</edge>
+</graph></graphml>

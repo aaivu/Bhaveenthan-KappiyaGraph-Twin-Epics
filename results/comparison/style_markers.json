@@ -1,0 +1,145 @@
+{
+ "silappatikaram": {
+  "point": {
+   "tokens": 20218,
+   "lines": 5128,
+   "tokens_per_line": 3.9427,
+   "chars_per_token": 7.5202,
+   "mattr500": 0.9035,
+   "tamil_chars": 152044,
+   "quotative_per_10k_chars": 15.7191,
+   "vocative_per_10k_chars": 19.1392,
+   "interrogative_per_10k_chars": 4.9986,
+   "imperative_per_10k_chars": 4.9986,
+   "negation_per_10k_chars": 6.9059,
+   "hapax_share_5k": 0.6756
+  },
+  "ci95": {
+   "tokens_per_line": [
+    3.882,
+    3.991
+   ],
+   "chars_per_token": [
+    7.408,
+    7.661
+   ],
+   "quotative_per_10k_chars": [
+    11.046,
+    21.287
+   ],
+   "vocative_per_10k_chars": [
+    14.312,
+    25.5
+   ],
+   "interrogative_per_10k_chars": [
+    3.672,
+    6.365
+   ],
+   "imperative_per_10k_chars": [
+    2.464,
+    8.396
+   ],
+   "negation_per_10k_chars": [
+    5.304,
+    8.779
+   ]
+  }
+ },
+ "manimekalai": {
+  "point": {
+   "tokens": 23485,
+   "lines": 4758,
+   "tokens_per_line": 4.9359,
+   "chars_per_token": 5.9321,
+   "mattr500": 0.7855,
+   "tamil_chars": 139315,
+   "quotative_per_10k_chars": 65.8938,
+   "vocative_per_10k_chars": 25.2665,
+   "interrogative_per_10k_chars": 5.9577,
+   "imperative_per_10k_chars": 6.4602,
+   "negation_per_10k_chars": 10.3363,
+   "hapax_share_5k": 0.3816
+  },
+  "ci95": {
+   "tokens_per_line": [
+    4.727,
+    5.098
+   ],
+   "chars_per_token": [
+    5.797,
+    6.114
+   ],
+   "quotative_per_10k_chars": [
+    57.491,
+    74.176
+   ],
+   "vocative_per_10k_chars": [
+    21.892,
+    29.46
+   ],
+   "interrogative_per_10k_chars": [
+    4.41,
+    7.541
+   ],
+   "imperative_per_10k_chars": [
+    4.256,
+    9.198
+   ],
+   "negation_per_10k_chars": [
+    8.41,
+    12.208
+   ]
+  },
+  "without_doctrinal_cantos": {
+   "tokens": 19034,
+   "lines": 3733,
+   "tokens_per_line": 5.0988,
+   "chars_per_token": 5.8019,
+   "mattr500": 0.8071,
+   "tamil_chars": 110434,
+   "quotative_per_10k_chars": 59.7642,
+   "vocative_per_10k_chars": 26.3506,
+   "interrogative_per_10k_chars": 6.3386,
+   "imperative_per_10k_chars": 7.7875,
+   "negation_per_10k_chars": 10.4135,
+   "hapax_share_5k": 0.3729
+  }
+ },
+ "graph_linked_evidence_share_by_status": {
+  "silappatikaram": {
+   "BELIEF": 0.015,
+   "DOCTRINAL": 0.045,
+   "EMBEDDED_PAST": 0.102,
+   "HYPOTHETICAL": 0.017,
+   "METAPHORICAL": 0.007,
+   "NARRATED_EVENT": 0.312,
+   "PROPHECY": 0.033,
+   "REPORTED_EVENT": 0.114,
+   "SPEECH_ACT": 0.361,
+   "evidence_lines": 2287,
+   "coverage_of_text_lines": 0.446
+  },
+  "manimekalai": {
+   "BELIEF": 0.018,
+   "DOCTRINAL": 0.318,
+   "EMBEDDED_PAST": 0.229,
+   "HYPOTHETICAL": 0.011,
+   "METAPHORICAL": 0.001,
+   "NARRATED_EVENT": 0.131,
+   "PROPHECY": 0.058,
+   "REPORTED_EVENT": 0.043,
+   "SPEECH_ACT": 0.204,
+   "evidence_lines": 3799,
+   "coverage_of_text_lines": 0.798
+  }
+ },
+ "markers": {
+  "quotative": "என்று|என(?=[க்ச்த்ப்வா]|\\s|$)|எனும்|என்ற(?:னள்|னன்|லும்|ாள்|ான்|னர்)",
+  "vocative": "ோய்(?![\\u0B80-\\u0BFF])|ீர்(?![\\u0B80-\\u0BFF])|ாய்!?(?=\\s|$)",
+  "interrogative": "யாது|யார்|எவன்|யாங்கு|என்னை|எவர்|எவ்வாறு",
+  "imperative": "மின்(?![\\u0B80-\\u0BFF])|கேளாய்|கேண்மின்|கேள்",
+  "negation": "இலர்|இலன்|இலள்|ிலர்|ிலன்|ிலள்|அல்ல|இல்லை|ாமல்|ிலேன்|ிலை(?![\\u0B80-\\u0BFF])"
+ },
+ "edition_confound": "Token-based measures (tokens_per_line, chars_per_token, mattr500, hapax_share_5k) are NOT comparable across the two epics: the SIL e-text fuses words by sandhi (7.5 chars/token) while the MAN e-text splits them (5.9). Only the per-character marker rates are compared.",
+ "note": "Surface heuristics on unsegmented Old Tamil; sandhi and bound morphemes make these approximate. Use them for comparisons between the two texts only."
+}

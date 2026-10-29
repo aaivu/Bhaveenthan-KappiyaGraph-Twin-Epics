@@ -1,0 +1,236 @@
+{
+ "CARE": {
+  "enacted": {
+   "diff": 0.0052,
+   "diff_ci95": [
+    -0.0507,
+    0.0555
+   ],
+   "p_canto": 0.849,
+   "p_paired_position": 0.849,
+   "p_blocks_of_3": 0.8846,
+   "p_events_liberal": 0.8201
+  },
+  "discussed": {
+   "diff": -0.0814,
+   "diff_ci95": [
+    -0.1659,
+    0.0083
+   ],
+   "p_canto": 0.0812,
+   "p_paired_position": 0.1216,
+   "p_blocks_of_3": 0.1076,
+   "p_events_liberal": 0.0895
+  },
+  "P(discussed|category)": {
+   "silappatikaram": 0.0625,
+   "manimekalai": 0.2022,
+   "diff": -0.1397,
+   "diff_ci95": [
+    -0.239,
+    -0.0316
+   ],
+   "p_canto": 0.0226,
+   "p_paired_position": 0.0322,
+   "p_blocks_of_3": 0.0522
+  }
+ },
+ "HARM": {
+  "enacted": {
+   "diff": 0.0023,
+   "diff_ci95": [
+    -0.0503,
+    0.0501
+   ],
+   "p_canto": 0.926,
+   "p_paired_position": 0.9374,
+   "p_blocks_of_3": 0.9336,
+   "p_events_liberal": 0.9015
+  },
+  "discussed": {
+   "diff": 0.0312,
+   "diff_ci95": [
+    -0.0595,
+    0.1135
+   ],
+   "p_canto": 0.4851,
+   "p_paired_position": 0.3565,
+   "p_blocks_of_3": 0.4973,
+   "p_events_liberal": 0.5397
+  },
+  "P(discussed|category)": {
+   "silappatikaram": 0.1964,
+   "manimekalai": 0.2586,
+   "diff": -0.0622,
+   "diff_ci95": [
+    -0.2353,
+    0.1004
+   ],
+   "p_canto": 0.4777,
+   "p_paired_position": 0.4163,
+   "p_blocks_of_3": 0.4735
+  }
+ },
+ "JUSTICE": {
+  "enacted": {
+   "diff": 0.0487,
+   "diff_ci95": [
+    -0.0004,
+    0.1007
+   ],
+   "p_canto": 0.0772,
+   "p_paired_position": 0.0388,
+   "p_blocks_of_3": 0.1338,
+   "p_events_liberal": 0.002
+  },
+  "discussed": {
+   "diff": -0.0164,
+   "diff_ci95": [
+    -0.0751,
+    0.0557
+   ],
+   "p_canto": 0.6335,
+   "p_paired_position": 0.5947,
+   "p_blocks_of_3": 0.6783,
+   "p_events_liberal": 0.6397
+  },
+  "P(discussed|category)": {
+   "silappatikaram": 0.0638,
+   "manimekalai": 0.2593,
+   "diff": -0.1954,
+   "diff_ci95": [
+    -0.3583,
+    -0.0518
+   ],
+   "p_canto": 0.0116,
+   "p_paired_position": 0.0032,
+   "p_blocks_of_3": 0.0308
+  }
+ },
+ "REFORM": {
+  "enacted": {
+   "diff": -0.0066,
+   "diff_ci95": [
+    -0.0287,
+    0.0149
+   ],
+   "p_canto": 0.5925,
+   "p_paired_position": 0.3501,
+   "p_blocks_of_3": 0.7095,
+   "p_events_liberal": 0.4423
+  },
+  "discussed": {
+   "diff": -0.0085,
+   "diff_ci95": [
+    -0.0265,
+    0.0
+   ],
+   "p_canto": 0.9846,
+   "p_paired_position": 0.9792,
+   "p_blocks_of_3": 0.9064,
+   "p_events_liberal": 0.9995
+  },
+  "P(discussed|category)": {
+   "silappatikaram": 0.0,
+   "manimekalai": 0.1,
+   "diff": -0.1,
+   "diff_ci95": [
+    -0.5,
+    0.0
+   ],
+   "p_canto": 0.7606,
+   "p_paired_position": 0.904,
+   "p_blocks_of_3": 0.7538
+  }
+ },
+ "multiple_comparisons": {
+  "tests": {
+   "CARE:enacted": 0.849,
+   "CARE:discussed": 0.0812,
+   "HARM:enacted": 0.926,
+   "HARM:discussed": 0.4851,
+   "JUSTICE:enacted": 0.0772,
+   "JUSTICE:discussed": 0.6335,
+   "REFORM:enacted": 0.5925,
+   "REFORM:discussed": 0.9846
+  },
+  "holm": {
+   "JUSTICE:enacted": 0.6176,
+   "CARE:discussed": 0.6176,
+   "HARM:discussed": 1.0,
+   "REFORM:enacted": 1.0,
+   "JUSTICE:discussed": 1.0,
+   "CARE:enacted": 1.0,
+   "HARM:enacted": 1.0,
+   "REFORM:discussed": 1.0
+  },
+  "benjamini_hochberg": {
+   "REFORM:discussed": 0.9846,
+   "HARM:enacted": 0.9846,
+   "CARE:enacted": 0.9846,
+   "JUSTICE:discussed": 0.9846,
+   "REFORM:enacted": 0.9846,
+   "HARM:discussed": 0.9846,
+   "CARE:discussed": 0.3248,
+   "JUSTICE:enacted": 0.3248
+  },
+  "family_with_conditional_shares": {
+   "tests": {
+    "CARE:enacted": 0.849,
+    "CARE:discussed": 0.0812,
+    "HARM:enacted": 0.926,
+    "HARM:discussed": 0.4851,
+    "JUSTICE:enacted": 0.0772,
+    "JUSTICE:discussed": 0.6335,
+    "REFORM:enacted": 0.5925,
+    "REFORM:discussed": 0.9846,
+    "CARE:P(discussed|category)": 0.0226,
+    "HARM:P(discussed|category)": 0.4777,
+    "JUSTICE:P(discussed|category)": 0.0116,
+    "REFORM:P(discussed|category)": 0.7606
+   },
+   "holm": {
+    "JUSTICE:P(discussed|category)": 0.1392,
+    "CARE:P(discussed|category)": 0.2486,
+    "JUSTICE:enacted": 0.772,
+    "CARE:discussed": 0.772,
+    "HARM:P(discussed|category)": 1.0,
+    "HARM:discussed": 1.0,
+    "REFORM:enacted": 1.0,
+    "JUSTICE:discussed": 1.0,
+    "REFORM:P(discussed|category)": 1.0,
+    "CARE:enacted": 1.0,
+    "HARM:enacted": 1.0,
+    "REFORM:discussed": 1.0
+   },
+   "benjamini_hochberg": {
+    "REFORM:discussed": 0.9846,
+    "HARM:enacted": 0.9846,
+    "CARE:enacted": 0.9846,
+    "REFORM:P(discussed|category)": 0.9846,
+    "JUSTICE:discussed": 0.9502,
+    "REFORM:enacted": 0.9502,
+    "HARM:discussed": 0.9502,
+    "HARM:P(discussed|category)": 0.9502,
+    "CARE:discussed": 0.2436,
+    "JUSTICE:enacted": 0.2436,
+    "CARE:P(discussed|category)": 0.1356,
+    "JUSTICE:P(discussed|category)": 0.1356
+   }
+  }
+ },
+ "tipping_point_justice": {
+  "enacted": {
+   "silappatikaram": 484,
+   "manimekalai": 474
+  },
+  "enacted_justice": {
+   "silappatikaram": 44,
+   "manimekalai": 20
+  },
+  "unrecorded_MAN_justice_events_needed_to_close_gap": 25.4,
+  "as_share_of_recorded_MAN_justice": 1.27,
+  "spurious_SIL_justice_events_needed_to_close_gap": 24.6,
+  "as_share_of_recorded_SIL_justice": 0.56
+ }
+}

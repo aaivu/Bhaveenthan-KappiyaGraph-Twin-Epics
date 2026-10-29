@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Office and LaTeX temporary files
+~$*
+*.aux
+*.log
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+
+# Scratch space used by the pipeline
+data/interim/
+
+# Operating system
+.DS_Store
+Thumbs.db

@@ -1,0 +1,225 @@
+{
+ "events": {
+  "n_reviewed": 150,
+  "evidence_supports_event": {
+   "answers": {
+    "Yes": 148,
+    "Partly": 2
+   },
+   "n_decided": 150,
+   "share": 0.987,
+   "ci95": [
+    0.953,
+    0.996
+   ]
+  },
+  "evidence_supports_event_incl_partly": {
+   "answers": {
+    "Yes": 148,
+    "Partly": 2
+   },
+   "n_decided": 150,
+   "share": 1.0,
+   "ci95": [
+    0.975,
+    1.0
+   ]
+  },
+  "action_type_correct": {
+   "answers": {
+    "Yes": 150
+   },
+   "n_decided": 150,
+   "share": 1.0,
+   "ci95": [
+    0.975,
+    1.0
+   ]
+  },
+  "initiator_correct": {
+   "answers": {
+    "Yes": 143,
+    "No": 2
+   },
+   "n_decided": 145,
+   "share": 0.986,
+   "ci95": [
+    0.951,
+    0.996
+   ]
+  },
+  "target_beneficiary_correct": {
+   "answers": {
+    "Partly": 1,
+    "Yes": 134,
+    "No": 2
+   },
+   "n_decided": 137,
+   "share": 0.978,
+   "ci95": [
+    0.938,
+    0.993
+   ]
+  },
+  "target_beneficiary_correct_incl_partly": {
+   "answers": {
+    "Partly": 1,
+    "Yes": 134,
+    "No": 2
+   },
+   "n_decided": 137,
+   "share": 0.985,
+   "ci95": [
+    0.948,
+    0.996
+   ]
+  },
+  "status_correct": {
+   "answers": {
+    "Yes": 147,
+    "No": 2
+   },
+   "n_decided": 149,
+   "share": 0.987,
+   "ci95": [
+    0.952,
+    0.996
+   ]
+  },
+  "kappa_action_type": 1.0,
+  "kappa_status": 0.983,
+  "n_comments": 30,
+  "n_corrections_applied": 22,
+  "n_events_added_from_comments": 3,
+  "by_priority": {
+   "A": {
+    "n": 80,
+    "evidence_supports": {
+     "answers": {
+      "Yes": 79,
+      "Partly": 1
+     },
+     "n_decided": 80,
+     "share": 0.988,
+     "ci95": [
+      0.933,
+      0.998
+     ]
+    },
+    "actor_correct": {
+     "answers": {
+      "Yes": 78,
+      "No": 1
+     },
+     "n_decided": 79,
+     "share": 0.987,
+     "ci95": [
+      0.932,
+      0.998
+     ]
+    },
+    "status_correct": {
+     "answers": {
+      "Yes": 80
+     },
+     "n_decided": 80,
+     "share": 1.0,
+     "ci95": [
+      0.954,
+      1.0
+     ]
+    }
+   },
+   "B": {
+    "n": 70,
+    "evidence_supports": {
+     "answers": {
+      "Partly": 1,
+      "Yes": 69
+     },
+     "n_decided": 70,
+     "share": 0.986,
+     "ci95": [
+      0.923,
+      0.997
+     ]
+    },
+    "actor_correct": {
+     "answers": {
+      "Yes": 65,
+      "No": 1
+     },
+     "n_decided": 66,
+     "share": 0.985,
+     "ci95": [
+      0.919,
+      0.997
+     ]
+    },
+    "status_correct": {
+     "answers": {
+      "Yes": 67,
+      "No": 2
+     },
+     "n_decided": 69,
+     "share": 0.971,
+     "ci95": [
+      0.9,
+      0.992
+     ]
+    }
+   }
+  },
+  "comments_conflicting_with_cited_lines": [
+   {
+    "row": "R004",
+    "event_id": "MAN-05-E006",
+    "note": "Comment concerns Apañcikaṉ raising the abandoned Āputtiraṉ (MAN 13); the cited lines (MAN 5.32-38) are Sutamati's account of her father Kaucikaṉ searching for her. Text-supported roles kept; actor and target counted as disputed."
+   },
+   {
+    "row": "R034",
+    "event_id": "MAN-05-E011",
+    "note": "Comment concerns the Brahmins beating Āputtiraṉ (MAN 13); the cited lines (MAN 5.53-55) are the Jain monks turning Sutamati and her father away. Text-supported roles kept; target counted as disputed."
+   },
+   {
+    "row": "R043",
+    "event_id": "MAN-25-E034",
+    "note": "Narrated to Maṇimēkalai and Āputtiraṉ in the account of how Pukār was swallowed by the sea. The expert names Aṟavaṇa Aṭikaḷ as narrator; MAN 25.159-213 assigns this speech to the island's guardian deity, so the speaker is kept."
+   },
+   {
+    "row": "R075",
+    "event_id": "MAN-20-E017",
+    "note": "Expert attributes the words to the Catukka Bhūtam of the Ulaka Aṟavi; MAN 20.110-111 assign them to the painted image on the pillar (Kantiṟpāvai), so the speaker is kept. Addressee Kāñcaṉaṉ confirmed."
+   },
+   {
+    "row": "R096",
+    "event_id": "MAN-22-E004",
+    "note": "Status should be EMBEDDED_PAST (applied). The expert reads the speaker as the grieving queen; MAN 22.11-12 has a plural group approaching the king, so the monks are kept as speaker."
+   },
+   {
+    "row": "R103",
+    "event_id": "MAN-24-E011",
+    "note": "Expert: spoken by Sutamati to Udayakumāraṉ. MAN 24.76-82 name இராசமாதேவி as speaker, addressing Cittirāpati, so the text-supported actor is kept; actor counted as disputed."
+   }
+  ]
+ },
+ "ner_reference": {
+  "lines": 100,
+  "lines_with_mentions": 61,
+  "mentions": 67,
+  "by_kind": {
+   "ZERO": 8,
+   "NAME": 13,
+   "GENERIC": 10,
+   "EPITHET": 31,
+   "PRONOUN": 5
+  },
+  "expert_verdicts_on_drafted_lines": {
+   "No": 45,
+   "Yes": 52,
+   "Unsure": 3
+  },
+  "replacements": 3,
+  "additions": 36
+ }
+}

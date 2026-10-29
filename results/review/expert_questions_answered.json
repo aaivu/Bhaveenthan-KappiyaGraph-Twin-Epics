@@ -1,0 +1,14 @@
+{
+ "n_questions": 62,
+ "by_type": {
+  "attribution": 7,
+  "comparative": 4,
+  "lookup": 31,
+  "multihop": 7,
+  "negative": 4,
+  "role": 9
+ },
+ "answered_by_graph": 62,
+ "unanswered": [],
+ "status": "Graph answers computed; expert scoring and the retrieval/LLM comparison are pending (see annotation/expert_questions/scoring_sheet.csv)."
+}

@@ -1,0 +1,13 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+14|14-0015,14-0016|காவுந்தி ஐயையைக் கைதொழு தேத்தி|at dawn Kovalan goes to Kavunti and worships her|WORSHIP|kovalan|kavunti|||NARRATED_EVENT||0.85
+14|14-0017,14-0018,14-0019,14-0020|சிறுமை யுற்றேன்|Kovalan confesses that, having strayed from the right path, he made his tender wife suffer in a strange land|ACKNOWLEDGE_WRONG|kovalan|kannaki||kavunti|SPEECH_ACT|personal remorse|0.8
+14|14-0021,14-0022,14-0023,14-0024|என்னிலை யுணர்த்தி யான்வருங் காறும்|he asks whether she will keep his wife safe while he goes to make himself known to merchants in the city|REQUEST|kovalan||kannaki|kavunti|SPEECH_ACT||0.9
+14|14-0025,14-0026,14-0027,14-0028,14-0029,14-0030|வல்வினை யூட்டுமென்|Kavunti replies that the wise proclaim karma will bear fruit, yet the ignorant do not heed it|TEACH|kavunti|||kovalan|DOCTRINAL||0.85
+14|14-0031,14-0032,14-0033,14-0034|கையாறு கொள்ளார் கற்றறி மாக்கள்|she teaches that the learned do not despair when karma ripens|TEACH|kavunti|||kovalan|DOCTRINAL||0.85
+14|14-0039,14-0040,14-0041,14-0042,14-0043|காமஞ் சார்பாக் காதலின் உழந்தாங்கு|she teaches that those who take women and food for pleasure meet endless sorrow|TEACH|kavunti|||kovalan|DOCTRINAL||0.75
+14|14-0046,14-0047,14-0048,14-0049|தாதை ஏவலின் மாதுடன் போகி|she recalls Rama, who went to the forest with his wife at his father's command and suffered when she was taken|OTHER|rama|seetha|||EMBEDDED_PAST|kavunti|0.75
+14|14-0050,14-0051,14-0054,14-0055,14-0056|இடையிருள் யாமத் திட்டு நீக்கியது வல்வினை|she recalls Nala, who lost his kingdom at dice and abandoned his wife in the forest at midnight, through karma not her fault|ABANDON|nala|damayanti|||EMBEDDED_PAST|kavunti|0.75
+14|14-0058,14-0059,14-0060,14-0061|வருந்தா தேகி|Kavunti consoles him that he has not been parted from his wife and tells him to go to the city without grief|CONSOLE|kavunti||kovalan|kovalan|SPEECH_ACT||0.85
+14|14-0062,14-0065,14-0066,14-0067|அடல்வாள் யவனர்க் கயிராது புக்கு|Kovalan enters the fortified city past the Yavana guards|TRAVEL|kovalan|madurai|||NARRATED_EVENT||0.9
+14|14-0214,14-0215,14-0216,14-0217|காவலன் பேரூர் கண்டுமகிழ் வெய்தி|Kovalan tours the streets of the king's great city and is delighted|PERCEIVE_LEARN|kovalan|madurai|||NARRATED_EVENT||0.8
+14|14-0218|கோவலன் பெயர்ந்தனன் கொடிமதிற் புறத்து|Kovalan returns outside the walls|TRAVEL|kovalan|madurai|||NARRATED_EVENT||0.85

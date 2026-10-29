@@ -1,0 +1,12 @@
+{
+ "silappatikaram": {
+  "characters": 103,
+  "directed_pairs": 114,
+  "core": 16
+ },
+ "manimekalai": {
+  "characters": 89,
+  "directed_pairs": 95,
+  "core": 16
+ }
+}

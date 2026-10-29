@@ -1,0 +1,49 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+16|16-0001,16-0002,16-0004,16-0005,16-0006|காவற் சிற்றிற் கடிமனைப் படுத்து|overjoyed at receiving her ward, Madari lodges Kannaki in a small guarded house|PROTECT|madari|kannaki|kannaki||NARRATED_EVENT||0.9
+16|16-0007,16-0008|நறுமலர்க் கோதையை நாணீ ராட்டி|with other cowherd women Madari bathes Kannaki|CONSOLE|madari||kannaki||NARRATED_EVENT||0.8
+16|16-0011,16-0012,16-0013,16-0014|என்மகள் ஐயை காணீர் அடித்தொழில் ஆட்டி|Madari gives her daughter Aiyai to Kannaki as attendant and bows to her|GIVE|madari|aiyai_madari|kannaki|kannaki|SPEECH_ACT||0.85
+16|16-0015,16-0016|மாதவத் தாட்டி வழித்துயர் நீக்கி|Madari says the nun has relieved the hardships of the road and brought her to a safe place|SPEAK|madari|||kannaki|SPEECH_ACT||0.75
+16|16-0017,16-0018,16-0019,16-0020,16-0021|அடிசி லாக்குதற் கமைந்தநற் கலங்கள் நெடியா தளிமின்|since her husband keeps the Jain fast, Madari tells the women to bring vessels for cooking at once|COMMAND|madari|||aycciyar|SPEECH_ACT||0.85
+16|16-0022,16-0023,16-0024,16-0025,16-0026,16-0027,16-0028|கோல்வளை மாதே கொள்கெனக் கொடுப்ப|the cowherd women give Kannaki vessels, vegetables, fruit, rice and milk|GIVE|aycciyar||kannaki|kannaki|NARRATED_EVENT||0.9
+16|16-0029,16-0030,16-0031,16-0032,16-0033,16-0034|கையறி மடைமையிற் காதலற் காக்கி|Kannaki, her fingers reddened, cooks with Aiyai's help for her husband|FEED|kannaki|kovalan|kovalan||NARRATED_EVENT||0.95
+16|16-0035,16-0036,16-0037,16-0038,16-0039|காதல னடிநீர் தொழுதனள் மாற்றி|she seats him on a woven mat and reverently washes his feet|PROTECT|kannaki|kovalan|kovalan||NARRATED_EVENT|hospitality ritual|0.7
+16|16-0040,16-0041,16-0042,16-0043|அமுத முண்க அடிக ளீங்கென|she sprinkles the ground, spreads a banana leaf and asks him to eat|FEED|kannaki|kovalan|kovalan|kovalan|SPEECH_ACT||0.95
+16|16-0046,16-0047,16-0048,16-0049,16-0050,16-0051,16-0052,16-0053|ஐயையுந் தவ்வையும் விம்மிதம் எய்தி|Madari and Aiyai marvel, likening him to Krishna and her to Pinnai|WORSHIP|madari|kovalan_kannaki|||SPEECH_ACT|admiration|0.65
+16|16-0054,16-0055,16-0056|அடைக்கா யீத்த மையீ ரோதியை வருகெனப் பொருந்தி|after the meal she gives him betel, and he calls her to his side|GIVE|kannaki||kovalan||NARRATED_EVENT||0.85
+16|16-0057,16-0058,16-0059|வல்லுந கொல்லோ மடந்தைமெல் லடி|Kovalan grieves that her tender feet had to cross the stony wasteland|LAMENT|kovalan|||kannaki|SPEECH_ACT||0.85
+16|16-0060,16-0061,16-0062|எம்முது குரவர் என்னுற் றனர்கொல்|he wonders what has befallen his aged parents and whether this is illusion or fate|LAMENT|kovalan|||kannaki|SPEECH_ACT||0.85
+16|16-0063,16-0064,16-0065,16-0066,16-0067,16-0068|இருமுது குரவ ரேவலும் பிழைத்தேன் சிறுமையுஞ் செய்தேன்|he confesses that in idle company he disobeyed his parents and wronged her|ACKNOWLEDGE_WRONG|kovalan|kannaki||kannaki|SPEECH_ACT|personal remorse|0.9
+16|16-0069,16-0070|எழுகென எழுந்தாய் என்செய் தனையென|he asks why she rose and came the moment he said "come"|DEBATE_QUESTION|kovalan|||kannaki|SPEECH_ACT||0.8
+16|16-0071,16-0072,16-0073|அறவோர்க் களித்தலும் அந்தண ரோம்பலும் இழந்த என்னை|Kannaki replies that she had lost the duties of giving to the virtuous, honouring Brahmins, receiving ascetics and hospitality|LAMENT|kannaki|||kovalan|SPEECH_ACT|lost duties of care|0.85
+16|16-0074,16-0075,16-0076,16-0077,16-0078,16-0079,16-0080|எற்பா ராட்ட யானகத் தொளித்த நோயும் துன்பமும்|she says his parents comforted her kindly, though her hidden grief showed through her smile and pained them|CONSOLE|kovalan_mother|kannaki||kannaki|REPORTED_EVENT|kannaki|0.75
+16|16-0081,16-0082,16-0083|ஏற்றெழுந் தனன்யான்|she says that although he behaved without regard, she cannot change her heart, so she rose and came|SPEAK|kannaki|||kovalan|SPEECH_ACT||0.9
+16|16-0084,16-0085,16-0086,16-0087,16-0088,16-0089,16-0090,16-0091|என்னொடு போந்தீங் கென்றுயர் களைந்த பொன்னே|Kovalan praises her for leaving kin and servants, with modesty and chastity as companions, to end his sorrow|SPEAK|kovalan|||kannaki|SPEECH_ACT|praise|0.9
+16|16-0092,16-0093|சீறடிச் சிலம்பி னொன்றுகொண் டியான்போய் மாறி வருவன்|he says he will take one of her anklets, sell it and return, and tells her not to worry|SPEAK|kovalan|silambu||kannaki|SPEECH_ACT||0.95
+16|16-0094,16-0095,16-0096,16-0097|வருபனி கரந்த கண்ண னாகி|he embraces her, grieved to leave her alone, hiding his tears|SEPARATE|kovalan|kannaki|||NARRATED_EVENT||0.85
+16|16-0098,16-0099,16-0100,16-0101|இமிலே றெதிர்ந்த திழுக்கென அறியான்|a humped bull crosses his path, a bad omen he does not recognise|OTHER||kovalan|||PROPHECY|omen|0.75
+16|16-0102,16-0103,16-0104|பீடிகைத் தெருவிற் பெயர்வோன்|he walks through the streets to the bazaar|TRAVEL|kovalan|madurai|||NARRATED_EVENT||0.85
+16|16-0105,16-0106,16-0107,16-0108,16-0109,16-0110|பொன்வினைக் கொல்லன் இவனென|he sees a goldsmith followed by a hundred craftsmen and takes him for the king's goldsmith|BELIEF|kovalan|porkollan|||BELIEF||0.85
+16|16-0111,16-0112|நீவிலை யிடுதற் காதி யோவென|Kovalan asks whether he can value an anklet fit for the queen|REQUEST|kovalan|silambu||porkollan|SPEECH_ACT||0.9
+16|16-0113,16-0114,16-0115|வேந்தர் முடிமுதற் கலன்கள் சமைப்பேன்|the goldsmith, "messenger of death", bows and says he makes ornaments for kings|SPEAK|porkollan|||kovalan|SPEECH_ACT||0.85
+16|16-0116,16-0119,16-0120|பொதிவா யவிழ்த்தனன்|Kovalan unwraps the anklet and the false goldsmith examines it|PERCEIVE_LEARN|porkollan|silambu|||NARRATED_EVENT||0.85
+16|16-0121,16-0122,16-0123,16-0124|கோப்பெருந் தேவிக் கல்லதை இச்சிலம்பு யாப்புற வில்லை|he says the anklet suits only the queen, tells Kovalan to wait in a small hut, and goes ahead to the king|DECEIVE|porkollan|kovalan||kovalan|SPEECH_ACT||0.9
+16|16-0125,16-0126|தேவ கோட்டச் சிறையகம் புக்கபின்|Kovalan waits in the enclosure of a temple beside the goldsmith's house|OTHER|kovalan||||NARRATED_EVENT||0.8
+16|16-0127|கரந்தியான் கொண்ட காலணி|the goldsmith thinks of the queen's anklet that he himself had secretly stolen|DECEIVE|porkollan|koperundevi|||REPORTED_EVENT|porkollan inner thought; the theft is his own|0.85
+16|16-0128,16-0129,16-0130|புலம்பெயர் புதுவனிற் போக்குவன்|before his theft is exposed he resolves to pin it on the stranger, hiding his intent|DECEIVE|porkollan|kovalan|||BELIEF|intention|0.9
+16|16-0131,16-0132,16-0133,16-0134,16-0135,16-0136|தலைநோய் வருத்தந் தன்மே லிட்டு|the queen, jealous of the court dancers, feigns a headache and avoids the king|SEPARATE|koperundevi|pandiyan|||NARRATED_EVENT||0.75
+16|16-0137,16-0138,16-0139|கோப்பெருந் தேவி கோயில் நோக்கி|the king leaves his ministers and goes towards the queen's palace with attendants|TRAVEL|pandiyan|koperundevi|||NARRATED_EVENT||0.85
+16|16-0140,16-0141|வீழ்ந்தனன் கிடந்து தாழ்ந்துபல ஏத்தி|the goldsmith prostrates himself at the gate and praises the king|WORSHIP|porkollan|pandiyan|||NARRATED_EVENT||0.85
+16|16-0142,16-0143,16-0144,16-0145,16-0146,16-0147|கோயிற் சிலம்பு கொண்ட கள்வன்|he tells the king that the thief who stole the palace anklet, using spells to put the guards to sleep, is hiding in his hut|FALSE_ACCUSE|porkollan|kovalan||pandiyan|SPEECH_ACT||0.98
+16|16-0148,16-0149|சினையலர் வேம்பன் தேரான் ஆகி|because the time of karmic fruition had come, the king does not inquire|JUDGE|pandiyan|kovalan|||NARRATED_EVENT|unjust verdict without inquiry|0.95
+16|16-0150,16-0151,16-0152,16-0153,16-0154|கொன்றச் சிலம்பு கொணர்க ஈங்கென|the king summons the city guards: if the queen's anklet is in the thief's hand, kill him and bring it|COMMAND|pandiyan|kovalan||kavalar|SPEECH_ACT|conditional order|0.98
+16|16-0154,16-0155,16-0156,16-0157|ஏவ லுள்ளத் தெண்ணியது முடித்தென|the goldsmith, his plan accomplished, leads the guards to Kovalan, caught in the net of ripened evil karma|DECEIVE|porkollan|kovalan||kavalar|NARRATED_EVENT||0.9
+16|16-0158,16-0159,16-0160,16-0161|பொய்வினைக் கொல்லன் புரிந்துடன் காட்ட|saying the king sent them to see the anklet, the false goldsmith points out its workmanship to the guards|FALSE_ACCUSE|porkollan|kovalan||kavalar|SPEECH_ACT||0.9
+16|16-0162,16-0163|கொலைப்படு மகனலன்|the guards say that this man, bearing auspicious marks, is not one to be killed|SPEAK|kavalar|kovalan||porkollan|SPEECH_ACT|guards doubt his guilt|0.9
+16|16-0164,16-0165,16-0166,16-0167,16-0168,16-0169|எட்டுட னன்றே இழுக்குடை மரபிற் கட்டுண் மாக்கள் துணையெனத் திரிவது|the goldsmith laughs inwardly and lectures them that thieves rely on eight aids: spells, gods, drugs, omens, tricks, place, time and tools|DECEIVE|porkollan|kovalan||kavalar|SPEECH_ACT|persuasion to overcome the guards' doubt|0.85
+16|16-0190,16-0191,16-0192,16-0193,16-0194,16-0195,16-0196,16-0197,16-0198,16-0199|இளங்கோ வேந்தன் துளங்கொளி ஆரம்|he tells how a thief once stole the prince's necklace and escaped the prince's sword|OTHER|thief|ilanko_ventan||kavalar|REPORTED_EVENT|porkollan|0.75
+16|16-0203,16-0204,16-0205,16-0206,16-0207,16-0208,16-0209|என் கைவாள் வாங்க யானவற் கண்டிலேன்|a young guard tells how a thief in the rainy night took his sword and vanished|OTHER|thief|kavalar||kavalar|REPORTED_EVENT|young guard|0.75
+16|16-0210,16-0211|உரிய தொன் றுரைமின் உறுபடை யீரென|he says such men's deeds are hard to stop; the king will punish us too, so say what must be done|SPEAK|kavalar|||kavalar|SPEECH_ACT||0.75
+16|16-0212,16-0213|வெள்வாள் எறிந்தனன் விலங்கூ டறுத்தது|an unlettered drunken guard hurls his sword and it cuts through Kovalan|KILL|drunk_guard|kovalan|||NARRATED_EVENT||0.98
+16|16-0214,16-0215,16-0216|புண்ணுமிழ் குருதி பொழிந்துடன் பரப்ப வீழ்ந்தனன்|blood pours from the wound, the earth grieves and Kovalan falls|DIE|kovalan||||NARRATED_EVENT||0.98
+16|16-0216|காவலன் செங்கோல் வளைஇய|the narrator: the king's sceptre bent (justice failed)|OTHER||pandiyan|||METAPHORICAL|narrator's verdict of injustice|0.9
+16|16-0217|கோவலன் பண்டை ஊழ்வினை உருத்தென்|the narrator attributes it to Kovalan's karma from a former birth|OTHER||kovalan|||NARRATED_EVENT|karma attribution|0.85

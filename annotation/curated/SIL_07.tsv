@@ -1,0 +1,9 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+7|07-0004,07-0016,07-0017,07-0018|கோவலன் கையாழ் நீட்ட|Madhavi tunes the lute and hands it to Kovalan|GIVE|madhavi|yazh|kovalan||NARRATED_EVENT||0.75
+7|07-0018,07-0019,07-0020|வாசித்தல் தொடங்குமன்|Kovalan plays and sings the shore songs to please Madhavi|PERFORM_ART|kovalan|||madhavi|NARRATED_EVENT||0.9
+7|07-0142,07-0143,07-0144,07-0145|குறிப்புஉண்டு இவன் தன்நிலை மயங்கினான் என|Madhavi suspects Kovalan's songs carry a hidden meaning|BELIEF|madhavi|kovalan|||BELIEF||0.85
+7|07-0146,07-0147,07-0148,07-0149,07-0150,07-0151,07-0152,07-0153|யாழ்வாங்கி பாடத்தொடங்கும்|in feigned sulk Madhavi takes the lute and sings in reply|PERFORM_ART|madhavi|||kovalan|NARRATED_EVENT||0.9
+7|07-0287,07-0288|மாயத்தாள் பாடினாள் என|Kovalan concludes that the deceitful woman sang with her heart on another|BELIEF|kovalan|madhavi|||BELIEF||0.9
+7|07-0289|ஊழ்வினைவந்து உருத்தது|his past karma came to fruition|OTHER||kovalan|||NARRATED_EVENT||0.6
+7|07-0290,07-0291,07-0292|கவவுக்கை ஞெகிழ்ந்தனனாய் போனபின்னர்|Kovalan loosens his embrace and leaves Madhavi with his attendants|SEPARATE|kovalan|madhavi|||NARRATED_EVENT||0.95
+7|07-0293,07-0294,07-0295|கையற்ற நெஞ்சினளாய் மனைபுக்காள்|Madhavi, helpless, returns home without her lover|LAMENT|madhavi||||NARRATED_EVENT||0.75

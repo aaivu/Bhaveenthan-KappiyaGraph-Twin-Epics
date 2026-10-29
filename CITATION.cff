@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "KāppiyaGraph: Separating Deed from Discourse in the Moral Events of the Tamil Twin Epics"
+version: 1.0.0
+date-released: 2026-10-28
+license: MIT AND CC-BY-4.0
+repository-code: "https://github.com/aaivu/Bhaveenthan-KappiyaGraph-Twin-Epics"
+keywords:
+  - Tamil computing
+  - classical Tamil
+  - Cilappatikaram
+  - Manimekalai
+  - moral agency
+  - narrative levels
+  - event extraction
+  - digital humanities
+authors:
+  - family-names: Kajanikanth
+    given-names: Bhaveenthan
+    email: e22051@eng.pdn.ac.lk
+    affiliation: "Department of Computer Engineering, University of Peradeniya, Sri Lanka"
+  - family-names: Thayasivam
+    given-names: Uthayasanker
+    email: rtuthaya@uom.lk
+    affiliation: "Department of Computer Science and Engineering, University of Moratuwa, Sri Lanka"
+preferred-citation:
+  type: conference-paper
+  title: "KāppiyaGraph: Separating Deed from Discourse in the Moral Events of the Tamil Twin Epics"
+  authors:
+    - family-names: Kajanikanth
+      given-names: Bhaveenthan
+    - family-names: Thayasivam
+      given-names: Uthayasanker
+  conference:
+    name: "International Tamil Internet Conference (ITIC) 2026"
+  year: 2026

@@ -1,0 +1,11 @@
+# Python 3.10 or newer. Versions are the ones the results were produced with.
+jsonschema>=4.20        # tested 4.26.0
+networkx>=3.2           # tested 3.7
+numpy>=1.26             # tested 2.5.3
+scipy>=1.11             # tested 1.18.1
+matplotlib>=3.8         # tested 3.11.2
+pillow>=10.0            # tested 12.3.0; needs libraqm to draw Tamil in Figure 1
+openpyxl>=3.1           # tested 3.1.5; only for the expert-review workbook scripts
+# Optional, only to re-run the entity-recognition harnesses in scripts/:
+# torch
+# transformers

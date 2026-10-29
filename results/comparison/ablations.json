@@ -1,0 +1,73 @@
+{
+ "baseline_SIL_minus_MAN_R_action": {
+  "CARE": 0.0052,
+  "HARM": 0.0023,
+  "JUSTICE": 0.0487,
+  "REFORM": -0.0066
+ },
+ "with_preface_section0": {
+  "CARE": -0.0055,
+  "HARM": 0.0046,
+  "JUSTICE": 0.0501,
+  "REFORM": -0.0087
+ },
+ "without_doctrinal_cantos(MAN27,29,30)": {
+  "CARE": 0.0004,
+  "HARM": 0.0003,
+  "JUSTICE": 0.0534,
+  "REFORM": -0.0053
+ },
+ "without_attribution(all_statuses_enacted)": {
+  "CARE": -0.0059,
+  "HARM": 0.0031,
+  "JUSTICE": 0.0393,
+  "REFORM": -0.0061
+ },
+ "strict_speech_as_discourse": {
+  "CARE": 0.0359,
+  "HARM": -0.0109,
+  "JUSTICE": 0.0398,
+  "REFORM": -0.0185
+ },
+ "without_coreference(explicit_initiators_only)": {
+  "n_events": 191,
+  "CARE": -0.0491,
+  "HARM": 0.0563,
+  "JUSTICE": 0.0548,
+  "REFORM": -0.0101
+ },
+ "confidence>=0.8_only": {
+  "CARE": -0.0245,
+  "HARM": -0.0007,
+  "JUSTICE": 0.0566,
+  "REFORM": -0.0023
+ },
+ "predicted_rule_events(no_attribution)": {
+  "CARE": -0.0336,
+  "HARM": 0.1352,
+  "JUSTICE": 0.0198,
+  "REFORM": -0.0036
+ },
+ "categories_whose_direction_flips": {
+  "with_preface_section0": [
+   "CARE"
+  ],
+  "without_doctrinal_cantos(MAN27,29,30)": [],
+  "without_attribution(all_statuses_enacted)": [
+   "CARE"
+  ],
+  "strict_speech_as_discourse": [
+   "HARM"
+  ],
+  "without_coreference(explicit_initiators_only)": [
+   "CARE"
+  ],
+  "confidence>=0.8_only": [
+   "CARE",
+   "HARM"
+  ],
+  "predicted_rule_events(no_attribution)": [
+   "CARE"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "source": "KappiyaGraph_expert_review.xlsx returned by a Tamil scholar, Department of Tamil, University of Peradeniya (October 2026)",
+  "policy": "Expert verdicts are applied as written. Q1 'No' would remove an event (none occurred). A role or status judged wrong is replaced by the expert's correction. Where an expert comment cannot be reconciled with the cited lines, the text-supported annotation is kept, the note is recorded, and the case is counted as a disagreement in results/expert_agreement.json.",
+  "entity_aliases": {
+    "manimekalai": {"killivalavan": "mavankilli"},
+    "all": {"jambu_fruit": "naval_fruit"}
+  },
+  "entity_alias_notes": {
+    "killivalavan->mavankilli": "Expert identifies the Chola king addressed in MAN 5 as Kiḷḷivaḷavaṉ; in Maṇimēkalai the reigning king Māvaṇkiḷḷi is the same Neṭumuṭik Kiḷḷi / Kiḷḷivaḷavaṉ of the Pīlivaḷai episode (MAN 24-25, 29).",
+    "jambu_fruit->naval_fruit": "Expert: the fruit is the nāval fruit (நாவல்)."
+  },
+  "edits": [
+    {"row": "R001", "event_id": "SIL-13-E023", "set": {"beneficiary": "kovalan_parents"}, "expert": "Target should also include Kōvalaṉ's mother."},
+    {"row": "R003", "event_id": "MAN-28-E025", "note_only": true, "expert": "Kantiṟpāvai should also be included: after hearing her words the king and his ministers go to Maṇimēkalai and tell her of the people's suffering.", "see_added": "ADD-02"},
+    {"row": "R004", "event_id": "MAN-05-E006", "conflict": true, "expert": "Comment concerns Apañcikaṉ raising the abandoned Āputtiraṉ (MAN 13); the cited lines (MAN 5.32-38) are Sutamati's account of her father Kaucikaṉ searching for her. Text-supported roles kept; actor and target counted as disputed."},
+    {"row": "R005", "event_id": "MAN-04-E009", "note_only": true, "expert": "Sutamati hides Maṇimēkalai because she hears Udayakumāraṉ's chariot; he should be mentioned.", "see_added": "ADD-03"},
+    {"row": "R006", "event_id": "SIL-26-E026", "set": {"addressee": "chera_army"}, "expert": "The king commands all his soldiers, through messengers, to protect the northern Brahmins who keep the Vedic fires."},
+    {"row": "R014", "event_id": "SIL-09-E001", "note_only": true, "expert": "Mālati's emotional distress is revealed here.", "see_added": "ADD-01"},
+    {"row": "R015", "event_id": "SIL-30-E016", "set": {"addressee": "devanti"}, "expert": "Tēvanti should be in the addressed-to field."},
+    {"row": "R024", "event_id": "MAN-22-E025", "set": {"beneficiary": "visakai", "speaker": "chakravala_monks"}, "expert": "Kākantaṉ beheaded his son for the wrong he did to Vicākai."},
+    {"row": "R031", "event_id": "MAN-17-E006", "set": {"addressee": "manimekalai", "speaker": "kayacandikai"}, "expert": "Kāyacaṇṭikai explains the cause of her hunger affliction (yāṉaittī) to Maṇimēkalai."},
+    {"row": "R033", "event_id": "SIL-23-E007", "set": {"addressee": "kannaki", "speaker": "madurapati"}, "expert": "Kaṇṇaki should be in the addressed-to field."},
+    {"row": "R034", "event_id": "MAN-05-E011", "conflict": true, "expert": "Comment concerns the Brahmins beating Āputtiraṉ (MAN 13); the cited lines (MAN 5.53-55) are the Jain monks turning Sutamati and her father away. Text-supported roles kept; target counted as disputed."},
+    {"row": "R040", "event_id": "SIL-20-E014", "set": {"evidence": ["SIL-20-0075", "SIL-20-0076", "SIL-20-0077", "SIL-20-0078"]}, "expert": "These are printed lines 64-66."},
+    {"row": "R043", "event_id": "MAN-25-E034", "set": {"addressee": "manimekalai"}, "conflict_partial": true, "expert": "Narrated to Maṇimēkalai and Āputtiraṉ in the account of how Pukār was swallowed by the sea. The expert names Aṟavaṇa Aṭikaḷ as narrator; MAN 25.159-213 assigns this speech to the island's guardian deity, so the speaker is kept."},
+    {"row": "R045", "event_id": "MAN-26-E009", "set": {"speaker": "kannaki", "addressee": "manimekalai"}, "expert": "Kaṇṇaki's spirit appears to Maṇimēkalai at the Vañci shrine and explains the cosmic law behind the Madurai tragedy."},
+    {"row": "R047", "event_id": "MAN-19-E021", "note_only": true, "expert": "āyiḻai here refers to Maṇimēkalai (the great ascetics 'she' spoke of)."},
+    {"row": "R051", "event_id": "SIL-28-E015", "set": {"addressee": "alumbil_vel_accountants"}, "expert": "The āyakkaṇakkar should be included along with Aḻumpil Vēḷ."},
+    {"row": "R062", "event_id": "MAN-17-E005", "set": {"target": "naval_fruit"}, "expert": "Not jambu; it is the nāval fruit."},
+    {"row": "R063", "event_id": "SIL-13-E021", "set": {"addressee": "kavunti"}, "expert": "Kavunti should be in the addressed-to field."},
+    {"row": "R071", "event_id": "MAN-03-E005", "set": {"addressee": "udayakumaran", "speaker": "sutamati"}, "expert": "Sutamati narrates this to Udayakumāraṉ; Mātavi is wrong here."},
+    {"row": "R075", "event_id": "MAN-20-E017", "conflict": true, "expert": "Expert attributes the words to the Catukka Bhūtam of the Ulaka Aṟavi; MAN 20.110-111 assign them to the painted image on the pillar (Kantiṟpāvai), so the speaker is kept. Addressee Kāñcaṉaṉ confirmed."},
+    {"row": "R077", "event_id": "SIL-23-E024", "set": {"addressee": "kannaki"}, "expert": "Kaṇṇaki should be in the addressed-to field."},
+    {"row": "R081", "event_id": "SIL-14-E007", "set": {"addressee": "kovalan", "confidence": 0.7}, "expert": "Partly: the Rāma story is narrated here by Kavunti to Kōvalaṉ."},
+    {"row": "R096", "event_id": "MAN-22-E004", "set": {"narrative_status": "EMBEDDED_PAST", "addressee": "mavankilli", "speaker": "chakravala_monks"}, "conflict_partial": true, "expert": "Status should be EMBEDDED_PAST (applied). The expert reads the speaker as the grieving queen; MAN 22.11-12 has a plural group approaching the king, so the monks are kept as speaker."},
+    {"row": "R097", "event_id": "MAN-23-E017", "set": {"narrative_status": "EMBEDDED_PAST", "speaker": "manimekalai"}, "expert": "Status EMBEDDED_PAST; Maṇimēkalai is the voice."},
+    {"row": "R103", "event_id": "MAN-24-E011", "conflict": true, "expert": "Expert: spoken by Sutamati to Udayakumāraṉ. MAN 24.76-82 name இராசமாதேவி as speaker, addressing Cittirāpati, so the text-supported actor is kept; actor counted as disputed."},
+    {"row": "R116", "event_id": "MAN-26-E021", "set": {"speaker": "sattan_poet"}, "expert": "Presented as a statement by the author to the readers."},
+    {"row": "R131", "event_id": "SIL-15-E031", "set": {"speaker": "charanar"}, "expert": "Stated by the Cāraṇar in reply to those who asked who he was."},
+    {"row": "R133", "event_id": "SIL-25-E013", "set": {"gloss": "the king asks the queen who is greater: the Pāṇṭiya queen who died with her husband, or Kaṇṇaki who came in anger"}, "expert": "The king asks who is greater, Pāṇṭimātēvi or Kaṇṇaki."},
+    {"row": "R141", "event_id": "SIL-13-E010", "set": {"initiator": "kovalan_parents", "speaker": "kosikan", "addressee": "kovalan"}, "expert": "Kōcikaṉ tells Kōvalaṉ that his parents are overwhelmed with grief at his absence."},
+    {"row": "R145", "event_id": "SIL-30-E025", "set": {"speaker": "ilango"}, "expert": "Expressed as a request by the author."}
+  ],
+  "added_events": [
+    {"id": "ADD-01", "row": "R014", "epic": "silappatikaram", "section_no": 9, "action": "மாலதியும் ... ஏங்கி மகக்கொண்டு", "gloss": "Mālati, fearing blame when her co-wife's infant chokes, grieves and carries the child from shrine to shrine", "action_class": "LAMENT", "initiator": "malati", "target": null, "beneficiary": null, "addressee": null, "speaker": null, "narrative_status": "EMBEDDED_PAST", "evidence": ["SIL-09-0006", "SIL-09-0007", "SIL-09-0008"], "confidence": 0.9},
+    {"id": "ADD-02", "row": "R003", "epic": "manimekalai", "section_no": 28, "action": "கந்திற்பாவை கட்டுரை எல்லாம் வாய் ஆகின்று", "gloss": "Kantiṟpāvai's words to the king, foretelling Maṇimēkalai's coming, are confirmed; on hearing them he goes to her with his ministers", "action_class": "SPEAK", "initiator": "kantirpavai", "target": null, "beneficiary": null, "addressee": "ilankilli", "speaker": "ilankilli", "narrative_status": "REPORTED_EVENT", "evidence": ["MAN-28-0185", "MAN-28-0186"], "confidence": 0.9},
+    {"id": "ADD-03", "row": "R005", "epic": "manimekalai", "section_no": 4, "action": "ஆங்கு அவன் தேர் ஒலி போலும் ... சுதமதி கேட்டு", "gloss": "Sutamati hears that Udayakumāraṉ's chariot is approaching", "action_class": "PERCEIVE_LEARN", "initiator": "sutamati", "target": "udayakumaran", "beneficiary": null, "addressee": null, "speaker": null, "narrative_status": "NARRATED_EVENT", "evidence": ["MAN-04-0083", "MAN-04-0084", "MAN-04-0086"], "confidence": 0.9}
+  ]
+}

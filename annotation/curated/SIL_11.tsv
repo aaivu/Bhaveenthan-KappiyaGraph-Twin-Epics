@@ -1,0 +1,30 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+11|11-0001,11-0003,11-0004,11-0007,11-0008,11-0009|அறிவனை வணங்கி|the travellers worship the Arhat and Kavunti repeats the Charanas' teaching; they rest there|WORSHIP|kavunti|arugan|||NARRATED_EVENT||0.75
+11|11-0010,11-0011,11-0012,11-0013,11-0014|இளமரக் கானத்து இருக்கை புக்குழி|they leave before dawn southward and enter a young grove|TRAVEL|kovalan|madurai|||NARRATED_EVENT||0.8
+11|11-0015,11-0022,11-0029,11-0030,11-0031|தென்னனை வாழ்த்தி|an old Brahmin sits praising the Pandya king|WORSHIP|madalan_brahmin|pandiyan|||SPEECH_ACT|eulogy|0.75
+11|11-0017,11-0018,11-0019,11-0020,11-0021,11-0022|வடிவேல் எறிந்த|in the past the Pandya hurled his spear at the sea that swallowed the Kumari lands and took the Ganges and Himalaya|WAR_CONQUER|pandiyan|imayam|||EMBEDDED_PAST|madalan_brahmin|0.55
+11|11-0031,11-0032,11-0033|யாது நும்மூர் ஈங்கென் வரவென|Kovalan asks the Brahmin his town and why he has come|SPEAK|kovalan|||madalan_brahmin|SPEECH_ACT||0.9
+11|11-0034,11-0052,11-0053,11-0055,11-0056|இதுவென் வரவென|the Brahmin says he came from Mankadu to see Vishnu's forms and the Pandya land|SPEAK|madalan_brahmin|||kovalan|SPEECH_ACT||0.85
+11|11-0057,11-0058,11-0059|மதுரைச் செந்நெறி கூறு நீயென|Kovalan asks him to describe the road to Madurai|REQUEST|kovalan|||madalan_brahmin|SPEECH_ACT||0.9
+11|11-0059,11-0067,11-0086,11-0091,11-0141,11-0147|மதுரைப் பெருவழி|the Brahmin describes the routes to Madurai, the waterless desert and the hill paths|SPEAK|madalan_brahmin|||kovalan|SPEECH_ACT||0.85
+11|11-0097,11-0098,11-0099,11-0100,11-0101,11-0102,11-0103|பொருந்துவிராயின்|he says that bathing in the three sacred pools would grant scripture, memory of past births and any wish|OTHER|madalan_brahmin|||kovalan|HYPOTHETICAL||0.8
+11|11-0108,11-0111,11-0115,11-0116,11-0117|திறந்தேன் கதவெனும்|he says a guardian woman of the cave will open its door to those who answer her riddles|DIVINE_INTERVENTION|cave_goddess|||kovalan|HYPOTHETICAL|madalan_brahmin|0.6
+11|11-0144,11-0145,11-0146|இடுக்கண் செய்யா தியங்குநர்த் தாங்கும்|on the middle road a fearsome deity appears but harms no traveller and protects them|PROTECT|forest_deity||travellers||HYPOTHETICAL|madalan_brahmin|0.6
+11|11-0148,11-0149|போகுவல் யானென|the Brahmin says he will go on to worship Vishnu|TRAVEL|madalan_brahmin|tirumal_kunram|||SPEECH_ACT||0.75
+11|11-0150,11-0151,11-0152,11-0153|பிலம்புக வேண்டும் பெற்றி ஈங்கில்லை|Kavunti replies that there is no need to enter the cave|SPEAK|kavunti|||madalan_brahmin|SPEECH_ACT||0.9
+11|11-0156,11-0157,11-0158,11-0159|மன்னுயி ரோம்புநர்க்கு யாவது முண்டோ எய்தா அரும்பொருள்|Kavunti teaches that those who keep truth and protect living beings lack nothing|TEACH|kavunti|||madalan_brahmin|DOCTRINAL||0.85
+11|11-0160,11-0161,11-0162|நீபோ யாங்களும் நீள்நெறிப் படர்குதும்|Kavunti sends the Brahmin to his god and says they will take the long road|SPEAK|kavunti|||madalan_brahmin|SPEECH_ACT||0.85
+11|11-0163,11-0164,11-0165|அரும்பதித் தங்கி|they stay a day in a town and travel on|TRAVEL|kavunti|madurai|||NARRATED_EVENT||0.8
+11|11-0166,11-0167,11-0168,11-0169,11-0170|நீர்நசைஇ வேட்கையின்|while Kannaki and Kavunti rest, Kovalan goes aside to a pool seeking water|TRAVEL|kovalan|poykai|||NARRATED_EVENT||0.85
+11|11-0171,11-0172,11-0173|வயந்த மாலை வடிவில் தோன்றி|a forest goddess, enamoured, appears to him in the form of Vasantamalai|DECEIVE|vanacarini|kovalan|||NARRATED_EVENT||0.9
+11|11-0174,11-0175|அடிமுதல் வீழ்ந்தாங் கருங்கணீர் உகுத்து|the false Vasantamalai falls at his feet weeping|LAMENT|vanacarini|||kovalan|NARRATED_EVENT|feigned|0.8
+11|11-0176,11-0177,11-0178,11-0179|கோவலன் செய்தான் கொடுமை|she claims that Madhavi, grieving over his rejected letter, called him cruel|DECEIVE|vanacarini|kovalan||kovalan|SPEECH_ACT|false report|0.85
+11|11-0180,11-0181,11-0182,11-0183|கணிகையர் வாழ்க்கை கடையே போன்மென|she claims Madhavi lamented that a courtesan's life is the lowest|DECEIVE|vanacarini|madhavi||kovalan|SPEECH_ACT|false report|0.75
+11|11-0184,11-0185,11-0186,11-0187|என்னையுந் துறந்தன ளாதலின்|she claims Madhavi tore off her pearl string in grief and cast her out|DECEIVE|vanacarini|madhavi||kovalan|SPEECH_ACT|false report|0.8
+11|11-0188,11-0189,11-0190,11-0191|சாத்தொடு போந்து தனித்துயர் உழந்தேன்|she says she came to Madurai with a caravan in lonely distress and asks his command|REQUEST|vanacarini|||kovalan|SPEECH_ACT|false report|0.8
+11|11-0192,11-0193,11-0194,11-0195|வஞ்சம் பெயர்க்கும் மந்திரத்தால் அறிகுவன்|remembering the Brahmin's warning, Kovalan resolves to test her with a mantra that dispels illusion|BELIEF|kovalan|vanacarini|||BELIEF||0.85
+11|11-0196,11-0197|கோவலன் நாவிற் கூறிய மந்திரம்|Kovalan recites the mantra|DIVINE_INTERVENTION|kovalan|vanacarini|||NARRATED_EVENT||0.85
+11|11-0198,11-0199,11-0200|வனசாரிணியான் மயக்கஞ் செய்தேன்|exposed, she confesses she is the forest goddess who deluded him and asks him not to tell Kannaki or Kavunti|ACKNOWLEDGE_WRONG|vanacarini|||kovalan|SPEECH_ACT||0.85
+11|11-0201,11-0202|அயாவுறு மடந்தை அருந்துயர் தீர்த்து|Kovalan brings water in a lotus leaf and relieves his weary wife's thirst|FEED|kovalan||kannaki||NARRATED_EVENT||0.9
+11|11-0203,11-0204,11-0205,11-0206|தீதியல் கானஞ் செலவரி தென்று|as the sun grows fierce they find the forest too hard to cross|TRAVEL|kavunti|kanam|||NARRATED_EVENT||0.75
+11|11-0209,11-0210,11-0211,11-0212,11-0213,11-0214,11-0215,11-0216|ஐயைதன் கோட்டம் அடைந்தனர்|they reach the shrine of Aiyai, goddess of the hunters who live by raiding|TRAVEL|kavunti|aiyai_kottam|||NARRATED_EVENT||0.85

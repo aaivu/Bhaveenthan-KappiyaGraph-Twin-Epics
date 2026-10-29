@@ -1,0 +1,458 @@
+{
+ "factorised": {
+  "distribution": {
+   "silappatikaram": {
+    "factuality": {
+     "ASSERTED": 484,
+     "PROPHESIED": 19,
+     "BELIEVED": 10,
+     "GENERIC": 25,
+     "HYPOTHETICAL": 9,
+     "FIGURATIVE": 4,
+     "NEGATED": 2
+    },
+    "layer": {
+     "MAIN": 384,
+     "EMBEDDED_PAST": 53,
+     "FUTURE": 19,
+     "DOCTRINAL_EXAMPLE": 27,
+     "REPORTED_OFFSTAGE": 66,
+     "NONE": 4
+    },
+    "presentation": {
+     "SPEECH_CONTENT": 168,
+     "NARRATION": 214,
+     "PERFORMED_SPEECH": 144,
+     "EXPOSITION": 27
+    },
+    "speech_act_split": {
+     "SPEECH_CONTENT": 45,
+     "PERFORMED_SPEECH": 144
+    }
+   },
+   "manimekalai": {
+    "factuality": {
+     "ASSERTED": 474,
+     "HYPOTHETICAL": 9,
+     "GENERIC": 56,
+     "BELIEVED": 13,
+     "NEGATED": 3,
+     "PROPHESIED": 35,
+     "FIGURATIVE": 1
+    },
+    "layer": {
+     "EMBEDDED_PAST": 166,
+     "MAIN": 296,
+     "DOCTRINAL_EXAMPLE": 59,
+     "REPORTED_OFFSTAGE": 34,
+     "FUTURE": 35,
+     "NONE": 1
+    },
+    "presentation": {
+     "NARRATION": 192,
+     "PERFORMED_SPEECH": 117,
+     "SPEECH_CONTENT": 223,
+     "EXPOSITION": 59
+    },
+    "speech_act_split": {
+     "PERFORMED_SPEECH": 117,
+     "SPEECH_CONTENT": 41
+    }
+   }
+  },
+  "comparisons": {
+   "D1_asserted (= current enacted)": {
+    "CARE": {
+     "SIL": 0.155,
+     "MAN": 0.1498,
+     "diff": 0.0052,
+     "p": 0.849
+    },
+    "HARM": {
+     "SIL": 0.093,
+     "MAN": 0.0907,
+     "diff": 0.0023,
+     "p": 0.926
+    },
+    "JUSTICE": {
+     "SIL": 0.0909,
+     "MAN": 0.0422,
+     "diff": 0.0487,
+     "p": 0.0772
+    },
+    "REFORM": {
+     "SIL": 0.0124,
+     "MAN": 0.019,
+     "diff": -0.0066,
+     "p": 0.5925
+    },
+    "n_base": {
+     "silappatikaram": 484,
+     "manimekalai": 474
+    }
+   },
+   "D2_asserted_main_layer_only": {
+    "CARE": {
+     "SIL": 0.1315,
+     "MAN": 0.1277,
+     "diff": 0.0038,
+     "p": 0.9032
+    },
+    "HARM": {
+     "SIL": 0.0603,
+     "MAN": 0.0219,
+     "diff": 0.0384,
+     "p": 0.1414
+    },
+    "JUSTICE": {
+     "SIL": 0.0822,
+     "MAN": 0.0365,
+     "diff": 0.0457,
+     "p": 0.126
+    },
+    "REFORM": {
+     "SIL": 0.0164,
+     "MAN": 0.0219,
+     "diff": -0.0055,
+     "p": 0.7033
+    },
+    "n_base": {
+     "silappatikaram": 365,
+     "manimekalai": 274
+    }
+   },
+   "D3_asserted_without_speech_content": {
+    "CARE": {
+     "SIL": 0.1284,
+     "MAN": 0.0909,
+     "diff": 0.0374,
+     "p": 0.1738
+    },
+    "HARM": {
+     "SIL": 0.0716,
+     "MAN": 0.0559,
+     "diff": 0.0157,
+     "p": 0.5673
+    },
+    "JUSTICE": {
+     "SIL": 0.0806,
+     "MAN": 0.0455,
+     "diff": 0.0351,
+     "p": 0.2591
+    },
+    "REFORM": {
+     "SIL": 0.006,
+     "MAN": 0.028,
+     "diff": -0.022,
+     "p": 0.1474
+    },
+    "n_base": {
+     "silappatikaram": 335,
+     "manimekalai": 286
+    }
+   },
+   "D4_asserted_narration_only": {
+    "CARE": {
+     "SIL": 0.2094,
+     "MAN": 0.1302,
+     "diff": 0.0792,
+     "p": 0.0758
+    },
+    "HARM": {
+     "SIL": 0.0838,
+     "MAN": 0.0947,
+     "diff": -0.0109,
+     "p": 0.7756
+    },
+    "JUSTICE": {
+     "SIL": 0.0419,
+     "MAN": 0.0237,
+     "diff": 0.0182,
+     "p": 0.4809
+    },
+    "REFORM": {
+     "SIL": 0.0105,
+     "MAN": 0.0414,
+     "diff": -0.0309,
+     "p": 0.1972
+    },
+    "n_base": {
+     "silappatikaram": 191,
+     "manimekalai": 169
+    }
+   }
+  },
+  "agreement_with_expert_status": {
+   "factuality": "147/149",
+   "layer": "147/149",
+   "presentation": "147/149"
+  },
+  "speech_classes": [
+   "ACKNOWLEDGE_WRONG",
+   "CHALLENGE_VERDICT",
+   "COMMAND",
+   "CONSOLE",
+   "CURSE",
+   "DEBATE_QUESTION",
+   "DECEIVE",
+   "FALSE_ACCUSE",
+   "FORGIVE",
+   "JUDGE",
+   "LAMENT",
+   "PROVE_TESTIFY",
+   "REQUEST",
+   "REQUEST_REFORM",
+   "SPEAK",
+   "TEACH",
+   "VOW"
+  ]
+ },
+ "care_conditional": {
+  "P(care|discussed)": {
+   "silappatikaram": {
+    "value": 0.0725,
+    "ci95": [
+     0.0149,
+     0.141
+    ]
+   },
+   "manimekalai": {
+    "value": 0.1538,
+    "ci95": [
+     0.0932,
+     0.2174
+    ]
+   },
+   "diff_SIL_minus_MAN": -0.0814,
+   "permutation_p": 0.0812
+  },
+  "P(discussed|care)": {
+   "silappatikaram": {
+    "value": 0.0625,
+    "ci95": [
+     0.0115,
+     0.1412
+    ]
+   },
+   "manimekalai": {
+    "value": 0.2022,
+    "ci95": [
+     0.1216,
+     0.2947
+    ]
+   },
+   "diff_SIL_minus_MAN": -0.1397,
+   "permutation_p": 0.0226
+  },
+  "care_counts_silappatikaram": {
+   "enacted": 75,
+   "discussed": 5
+  },
+  "care_counts_manimekalai": {
+   "enacted": 71,
+   "discussed": 18
+  }
+ },
+ "profiles_by_definition": {
+  "silappatikaram:kannaki": {
+   "CARE_D1": 8,
+   "HARM_D1": 2,
+   "JUSTICE_D1": 11,
+   "REFORM_D1": 0,
+   "CARE_D2": 8,
+   "HARM_D2": 1,
+   "JUSTICE_D2": 10,
+   "REFORM_D2": 0
+  },
+  "silappatikaram:kovalan": {
+   "CARE_D1": 12,
+   "HARM_D1": 3,
+   "JUSTICE_D1": 4,
+   "REFORM_D1": 0,
+   "CARE_D2": 6,
+   "HARM_D2": 1,
+   "JUSTICE_D2": 4,
+   "REFORM_D2": 0
+  },
+  "silappatikaram:madhavi": {
+   "CARE_D1": 2,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 1,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "silappatikaram:pandiyan": {
+   "CARE_D1": 1,
+   "HARM_D1": 1,
+   "JUSTICE_D1": 5,
+   "REFORM_D1": 0,
+   "CARE_D2": 1,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 5,
+   "REFORM_D2": 0
+  },
+  "silappatikaram:chenguttuvan": {
+   "CARE_D1": 9,
+   "HARM_D1": 5,
+   "JUSTICE_D1": 3,
+   "REFORM_D1": 5,
+   "CARE_D2": 9,
+   "HARM_D2": 3,
+   "JUSTICE_D2": 3,
+   "REFORM_D2": 5
+  },
+  "silappatikaram:kavunti": {
+   "CARE_D1": 4,
+   "HARM_D1": 1,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 4,
+   "HARM_D2": 1,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "silappatikaram:madari": {
+   "CARE_D1": 4,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 2,
+   "REFORM_D1": 0,
+   "CARE_D2": 4,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "silappatikaram:manimekala_deity": {
+   "CARE_D1": 1,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 0,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:kannaki": {
+   "CARE_D1": 0,
+   "HARM_D1": 3,
+   "JUSTICE_D1": 1,
+   "REFORM_D1": 0,
+   "CARE_D2": 0,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 1,
+   "REFORM_D2": 0
+  },
+  "manimekalai:kovalan": {
+   "CARE_D1": 0,
+   "HARM_D1": 2,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 0,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:madhavi": {
+   "CARE_D1": 2,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 2,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:chenguttuvan": {
+   "CARE_D1": 0,
+   "HARM_D1": 1,
+   "JUSTICE_D1": 1,
+   "REFORM_D1": 0,
+   "CARE_D2": 0,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:manimekalai": {
+   "CARE_D1": 21,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 5,
+   "REFORM_D1": 3,
+   "CARE_D2": 16,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 4,
+   "REFORM_D2": 3
+  },
+  "manimekalai:udayakumaran": {
+   "CARE_D1": 1,
+   "HARM_D1": 2,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 1,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:sutamati": {
+   "CARE_D1": 2,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 2,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:aravana_adigal": {
+   "CARE_D1": 1,
+   "HARM_D1": 0,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 0,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:rajamadevi": {
+   "CARE_D1": 1,
+   "HARM_D1": 4,
+   "JUSTICE_D1": 1,
+   "REFORM_D1": 0,
+   "CARE_D2": 1,
+   "HARM_D2": 4,
+   "JUSTICE_D2": 1,
+   "REFORM_D2": 0
+  },
+  "manimekalai:aputtiran": {
+   "CARE_D1": 4,
+   "HARM_D1": 1,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 0,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  },
+  "manimekalai:mavankilli": {
+   "CARE_D1": 2,
+   "HARM_D1": 3,
+   "JUSTICE_D1": 1,
+   "REFORM_D1": 2,
+   "CARE_D2": 2,
+   "HARM_D2": 1,
+   "JUSTICE_D2": 1,
+   "REFORM_D2": 2
+  },
+  "manimekalai:manimekala_deity": {
+   "CARE_D1": 7,
+   "HARM_D1": 2,
+   "JUSTICE_D1": 0,
+   "REFORM_D1": 0,
+   "CARE_D2": 5,
+   "HARM_D2": 0,
+   "JUSTICE_D2": 0,
+   "REFORM_D2": 0
+  }
+ }
+}

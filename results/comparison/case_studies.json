@@ -1,0 +1,234 @@
+{
+ "case1": {
+  "lines": [
+   {
+    "uid": "SIL-20-0082",
+    "tamil": "கண்ணகி அணிமணிக் காற்சிலம் புடைப்ப",
+    "roman": "kaṇṇaki aṇimaṇik kāṟcilam puṭaippa"
+   },
+   {
+    "uid": "SIL-20-0083",
+    "tamil": "மன்னவன் வாய்முதல் தெறித்தது மணியே, மணி கண்டு",
+    "roman": "maṉṉavaṉ vāymutal teṟittatu maṇiyē, maṇi kaṇṭu"
+   },
+   {
+    "uid": "SIL-20-0084",
+    "tamil": "தாழ்ந்த குடையன் தளர்ந்தசெங் கோலன்",
+    "roman": "tāḻnta kuṭaiyaṉ taḷarntaceṅ kōlaṉ"
+   },
+   {
+    "uid": "SIL-20-0085",
+    "tamil": "பொன்செய் கொல்லன் தன்சொற் கேட்ட",
+    "roman": "poṉcey kollaṉ taṉcoṟ kēṭṭa"
+   },
+   {
+    "uid": "SIL-20-0086",
+    "tamil": "யானோ அரசன் யானே கள்வன்",
+    "roman": "yāṉō aracaṉ yāṉē kaḷvaṉ"
+   },
+   {
+    "uid": "SIL-20-0087",
+    "tamil": "மன்பதை காக்குந் தென்புலங் காவல்",
+    "roman": "maṉpatai kākkun teṉpulaṅ kāval"
+   },
+   {
+    "uid": "SIL-20-0088",
+    "tamil": "என்முதற் பிழைத்தது கெடுகவென் ஆயுளென",
+    "roman": "eṉmutaṟ piḻaittatu keṭukaveṉ āyuḷeṉa"
+   }
+  ],
+  "events": [
+   {
+    "event_id": "SIL-20-E016",
+    "action_class": "PROVE_TESTIFY",
+    "moral_valence": "JUSTICE",
+    "initiator": "kannaki",
+    "target": "pandiyan",
+    "beneficiary": null,
+    "addressee": "pandiyan",
+    "narrative_status": "NARRATED_EVENT",
+    "evidence": [
+     "SIL-20-0082",
+     "SIL-20-0083"
+    ],
+    "gloss": "Kannaki breaks the anklet and a gem flies to the king's mouth",
+    "method": "llm-curated"
+   },
+   {
+    "event_id": "SIL-20-E017",
+    "action_class": "ACKNOWLEDGE_WRONG",
+    "moral_valence": "JUSTICE",
+    "initiator": "pandiyan",
+    "target": "kovalan",
+    "beneficiary": null,
+    "addressee": "kannaki",
+    "narrative_status": "SPEECH_ACT",
+    "evidence": [
+     "SIL-20-0083",
+     "SIL-20-0084",
+     "SIL-20-0085",
+     "SIL-20-0086"
+    ],
+    "gloss": "seeing the gem, with lowered umbrella and faltering sceptre, the king says: am I a king, I who heeded the goldsmith? I am the thief",
+    "method": "llm-curated"
+   },
+   {
+    "event_id": "SIL-20-E018",
+    "action_class": "PUNISH",
+    "moral_valence": "JUSTICE",
+    "initiator": "pandiyan",
+    "target": "pandiyan",
+    "beneficiary": null,
+    "addressee": null,
+    "narrative_status": "SPEECH_ACT",
+    "evidence": [
+     "SIL-20-0087",
+     "SIL-20-0088"
+    ],
+    "gloss": "he says the guarding of the southern land first failed through him, and pronounces: let my life end",
+    "method": "llm-curated"
+   }
+  ]
+ },
+ "case2a": {
+  "lines": [
+   {
+    "uid": "MAN-17-0017",
+    "tamil": "எடுத்த பாத்திரத்து ஏந்திய அமுதம்",
+    "roman": "eṭutta pāttirattu ēntiya amutam"
+   },
+   {
+    "uid": "MAN-17-0018",
+    "tamil": "பிடித்து அவள் கையில் பேணினள் பெய்தலும்",
+    "roman": "piṭittu avaḷ kaiyil pēṇiṉaḷ peytalum"
+   },
+   {
+    "uid": "MAN-17-0019",
+    "tamil": "வயிறு காய் பெரும் பசி நீங்கி மற்று அவள்",
+    "roman": "vayiṟu kāy perum paci nīṅki maṟṟu avaḷ"
+   },
+   {
+    "uid": "MAN-17-0020",
+    "tamil": "துயரம் நீங்கித் தொழுதனள் உரைக்கும்",
+    "roman": "tuyaram nīṅkit toḻutaṉaḷ uraikkum"
+   }
+  ],
+  "events": [
+   {
+    "event_id": "MAN-17-E003",
+    "action_class": "FEED",
+    "moral_valence": "CARE",
+    "initiator": "manimekalai",
+    "target": null,
+    "beneficiary": "kayacandikai",
+    "addressee": null,
+    "narrative_status": "NARRATED_EVENT",
+    "evidence": [
+     "MAN-17-0017",
+     "MAN-17-0018",
+     "MAN-17-0019",
+     "MAN-17-0020"
+    ],
+    "gloss": "Manimekalai lovingly places food from the bowl in her hand; her burning hunger and grief end and she bows",
+    "method": "human-gold"
+   }
+  ]
+ },
+ "case2b": {
+  "lines": [
+   {
+    "uid": "MAN-11-0092",
+    "tamil": "ஆற்றுநர்க்கு அளிப்போர் அறம் விலைபகர்வோர்",
+    "roman": "āṟṟunarkku aḷippōr aṟam vilaipakarvōr"
+   },
+   {
+    "uid": "MAN-11-0093",
+    "tamil": "ஆற்றா மாக்கள் அரும் பசி களைவோர்",
+    "roman": "āṟṟā mākkaḷ arum paci kaḷaivōr"
+   },
+   {
+    "uid": "MAN-11-0094",
+    "tamil": "மேற்றே உலகின் மெய்ந்நெறி வாழ்க்கை",
+    "roman": "mēṟṟē ulakiṉ meynneṟi vāḻkkai"
+   },
+   {
+    "uid": "MAN-11-0095",
+    "tamil": "மண் திணி ஞாலத்து வாழ்வோர்க்கு எல்லாம்",
+    "roman": "maṇ tiṇi ñālattu vāḻvōrkku ellām"
+   },
+   {
+    "uid": "MAN-11-0096",
+    "tamil": "உண்டி கொடுத்தோர் உயிர் கொடுத்தோரே",
+    "roman": "uṇṭi koṭuttōr uyir koṭuttōrē"
+   }
+  ],
+  "events": [
+   {
+    "event_id": "MAN-11-E013",
+    "action_class": "FEED",
+    "moral_valence": "CARE",
+    "initiator": null,
+    "target": null,
+    "beneficiary": null,
+    "addressee": null,
+    "narrative_status": "DOCTRINAL",
+    "evidence": [
+     "MAN-11-0092",
+     "MAN-11-0093",
+     "MAN-11-0094",
+     "MAN-11-0095",
+     "MAN-11-0096"
+    ],
+    "gloss": "those who relieve the hunger of the helpless follow the true way; those who give food give life",
+    "method": "llm-curated"
+   }
+  ]
+ },
+ "case3": {
+  "lines": [
+   {
+    "uid": "MAN-13-0109",
+    "tamil": "ஐயக் கடிஞை கையின் ஏந்தி",
+    "roman": "aiyak kaṭiñai kaiyiṉ ēnti"
+   },
+   {
+    "uid": "MAN-13-0110",
+    "tamil": "மை அறு சிறப்பின் மனைதொறும் மறுகி",
+    "roman": "mai aṟu ciṟappiṉ maṉaitoṟum maṟuki"
+   },
+   {
+    "uid": "MAN-13-0111",
+    "tamil": "'காணார் கேளார் கால் முடப்பட்டோர்",
+    "roman": "'kāṇār kēḷār kāl muṭappaṭṭōr"
+   },
+   {
+    "uid": "MAN-13-0112",
+    "tamil": "பேணுநர் இல்லோர் பிணி நடுக்குற்றோர்",
+    "roman": "pēṇunar illōr piṇi naṭukkuṟṟōr"
+   }
+  ],
+  "events": [
+   {
+    "event_id": "MAN-13-E018",
+    "action_class": "FEED",
+    "moral_valence": "CARE",
+    "initiator": "aputtiran",
+    "target": null,
+    "beneficiary": "destitute",
+    "addressee": "destitute",
+    "narrative_status": "EMBEDDED_PAST",
+    "evidence": [
+     "MAN-13-0109",
+     "MAN-13-0110",
+     "MAN-13-0111",
+     "MAN-13-0112",
+     "MAN-13-0113",
+     "MAN-13-0114",
+     "MAN-13-0115"
+    ],
+    "gloss": "begging house to house, he called the blind, deaf, lame, sick and uncared-for to come, fed them, ate their leftovers and slept with his head on his bowl",
+    "method": "llm-curated"
+   }
+  ]
+ }
+}

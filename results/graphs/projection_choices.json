@@ -1,0 +1,248 @@
+{
+ "silappatikaram": {
+  "event_centric": {
+   "event_nodes": 189,
+   "actor_nodes": 127,
+   "role_links": {
+    "beneficiary": 89,
+    "initiator": 183,
+    "target": 141,
+    "speaker": 65,
+    "addressee": 76
+   }
+  },
+  "merged": {
+   "nodes": 108,
+   "pairs": 121,
+   "reciprocity": 0.099,
+   "top5_betweenness": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "pandiyan",
+    "madhavi"
+   ],
+   "top5_pagerank": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "pandiyan",
+    "madurai"
+   ],
+   "top5_out_strength": [
+    "chenguttuvan",
+    "kannaki",
+    "kovalan",
+    "kavunti",
+    "madari"
+   ]
+  },
+  "target_only": {
+   "nodes": 79,
+   "pairs": 78,
+   "reciprocity": 0.077,
+   "top5_betweenness": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "pandiyan",
+    "madhavi"
+   ],
+   "top5_pagerank": [
+    "kovalan",
+    "kannaki",
+    "pandiyan",
+    "chenguttuvan",
+    "madurai"
+   ],
+   "top5_out_strength": [
+    "chenguttuvan",
+    "kannaki",
+    "kovalan",
+    "kavunti",
+    "porkollan"
+   ],
+   "spearman_pagerank_vs_merged": 0.915,
+   "top5_pagerank_overlap_with_merged": 5
+  },
+  "beneficiary_only": {
+   "nodes": 71,
+   "pairs": 64,
+   "reciprocity": 0.062,
+   "top5_betweenness": [
+    "kovalan",
+    "kannaki",
+    "madhavi",
+    "chenguttuvan",
+    "kosikan"
+   ],
+   "top5_pagerank": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "people",
+    "travellers"
+   ],
+   "top5_out_strength": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "kavunti",
+    "madari"
+   ],
+   "spearman_pagerank_vs_merged": 0.891,
+   "top5_pagerank_overlap_with_merged": 3
+  },
+  "role_consistent": {
+   "nodes": 103,
+   "pairs": 114,
+   "reciprocity": 0.105,
+   "top5_betweenness": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "pandiyan",
+    "madhavi"
+   ],
+   "top5_pagerank": [
+    "kovalan",
+    "kannaki",
+    "chenguttuvan",
+    "pandiyan",
+    "madurai"
+   ],
+   "top5_out_strength": [
+    "chenguttuvan",
+    "kannaki",
+    "kovalan",
+    "kavunti",
+    "madari"
+   ],
+   "spearman_pagerank_vs_merged": 0.967,
+   "top5_pagerank_overlap_with_merged": 5
+  }
+ },
+ "manimekalai": {
+  "event_centric": {
+   "event_nodes": 184,
+   "actor_nodes": 114,
+   "role_links": {
+    "target": 139,
+    "initiator": 170,
+    "addressee": 85,
+    "speaker": 84,
+    "beneficiary": 93
+   }
+  },
+  "merged": {
+   "nodes": 96,
+   "pairs": 111,
+   "reciprocity": 0.108,
+   "top5_betweenness": [
+    "manimekalai",
+    "aputtiran",
+    "sutamati",
+    "udayakumaran",
+    "atirai"
+   ],
+   "top5_pagerank": [
+    "manimekalai",
+    "aputtiran",
+    "gotami",
+    "champapati",
+    "naval_fruit"
+   ],
+   "top5_out_strength": [
+    "manimekalai",
+    "manimekala_deity",
+    "mavankilli",
+    "aputtiran",
+    "rajamadevi"
+   ]
+  },
+  "target_only": {
+   "nodes": 84,
+   "pairs": 79,
+   "reciprocity": 0.076,
+   "top5_betweenness": [
+    "manimekalai",
+    "udayakumaran",
+    "sutamati",
+    "kausikan",
+    "aputtiran"
+   ],
+   "top5_pagerank": [
+    "manimekalai",
+    "aputtiran",
+    "udayakumaran",
+    "sutamati",
+    "amudasurabhi"
+   ],
+   "top5_out_strength": [
+    "manimekalai",
+    "manimekala_deity",
+    "mavankilli",
+    "rajamadevi",
+    "kannaki"
+   ],
+   "spearman_pagerank_vs_merged": 0.883,
+   "top5_pagerank_overlap_with_merged": 2
+  },
+  "beneficiary_only": {
+   "nodes": 54,
+   "pairs": 55,
+   "reciprocity": 0.109,
+   "top5_betweenness": [
+    "manimekalai",
+    "aputtiran",
+    "sutamati",
+    "mavankilli",
+    "rajamadevi"
+   ],
+   "top5_pagerank": [
+    "manimekalai",
+    "aputtiran",
+    "all_beings",
+    "rajamadevi",
+    "people"
+   ],
+   "top5_out_strength": [
+    "manimekalai",
+    "manimekala_deity",
+    "aputtiran",
+    "mavankilli",
+    "sangadharman"
+   ],
+   "spearman_pagerank_vs_merged": 0.825,
+   "top5_pagerank_overlap_with_merged": 2
+  },
+  "role_consistent": {
+   "nodes": 89,
+   "pairs": 95,
+   "reciprocity": 0.105,
+   "top5_betweenness": [
+    "manimekalai",
+    "aputtiran",
+    "sutamati",
+    "udayakumaran",
+    "atirai"
+   ],
+   "top5_pagerank": [
+    "manimekalai",
+    "aputtiran",
+    "gotami",
+    "champapati",
+    "naval_fruit"
+   ],
+   "top5_out_strength": [
+    "manimekalai",
+    "manimekala_deity",
+    "mavankilli",
+    "rajamadevi",
+    "aputtiran"
+   ],
+   "spearman_pagerank_vs_merged": 0.983,
+   "top5_pagerank_overlap_with_merged": 5
+  }
+ }
+}

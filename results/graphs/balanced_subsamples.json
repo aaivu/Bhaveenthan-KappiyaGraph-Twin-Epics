@@ -1,0 +1,482 @@
+{
+ "50": {
+  "silappatikaram": {
+   "max_out_share": {
+    "mean": 0.168,
+    "ci95": [
+     0.1129,
+     0.2381
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0628,
+    "ci95": [
+     0.0,
+     0.16
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0825,
+    "ci95": [
+     0.0183,
+     0.1782
+    ]
+   },
+   "nodes": {
+    "mean": 51.656,
+    "ci95": [
+     43,
+     60
+    ]
+   }
+  },
+  "manimekalai": {
+   "max_out_share": {
+    "mean": 0.1883,
+    "ci95": [
+     0.1129,
+     0.2794
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0622,
+    "ci95": [
+     0.0,
+     0.1304
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0328,
+    "ci95": [
+     0,
+     0.0876
+    ]
+   },
+   "nodes": {
+    "mean": 53.122,
+    "ci95": [
+     45,
+     60
+    ]
+   }
+  },
+  "MAN_minus_SIL": {
+   "max_out_share": {
+    "mean": 0.0204,
+    "ci95": [
+     -0.081,
+     0.1281
+    ],
+    "share_positive": 0.624
+   },
+   "reciprocity": {
+    "mean": -0.0006,
+    "ci95": [
+     -0.1176,
+     0.0858
+    ],
+    "share_positive": 0.48
+   },
+   "transitivity": {
+    "mean": -0.0497,
+    "ci95": [
+     -0.1596,
+     0.0404
+    ],
+    "share_positive": 0.156
+   },
+   "nodes": {
+    "mean": 1.466,
+    "ci95": [
+     -10,
+     13
+    ],
+    "share_positive": 0.554
+   }
+  }
+ },
+ "75": {
+  "silappatikaram": {
+   "max_out_share": {
+    "mean": 0.1585,
+    "ci95": [
+     0.117,
+     0.2143
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0738,
+    "ci95": [
+     0.029,
+     0.1471
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0834,
+    "ci95": [
+     0.0297,
+     0.1446
+    ]
+   },
+   "nodes": {
+    "mean": 67.48,
+    "ci95": [
+     59,
+     75
+    ]
+   }
+  },
+  "manimekalai": {
+   "max_out_share": {
+    "mean": 0.1828,
+    "ci95": [
+     0.12,
+     0.2449
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0735,
+    "ci95": [
+     0.0282,
+     0.129
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0413,
+    "ci95": [
+     0,
+     0.0776
+    ]
+   },
+   "nodes": {
+    "mean": 68.94,
+    "ci95": [
+     62,
+     76
+    ]
+   }
+  },
+  "MAN_minus_SIL": {
+   "max_out_share": {
+    "mean": 0.0244,
+    "ci95": [
+     -0.0612,
+     0.1116
+    ],
+    "share_positive": 0.718
+   },
+   "reciprocity": {
+    "mean": -0.0004,
+    "ci95": [
+     -0.0923,
+     0.0855
+    ],
+    "share_positive": 0.48
+   },
+   "transitivity": {
+    "mean": -0.0421,
+    "ci95": [
+     -0.1202,
+     0.0211
+    ],
+    "share_positive": 0.13
+   },
+   "nodes": {
+    "mean": 1.46,
+    "ci95": [
+     -10,
+     12
+    ],
+    "share_positive": 0.54
+   }
+  }
+ },
+ "100": {
+  "silappatikaram": {
+   "max_out_share": {
+    "mean": 0.152,
+    "ci95": [
+     0.119,
+     0.189
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.078,
+    "ci95": [
+     0.0241,
+     0.1299
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0871,
+    "ci95": [
+     0.045,
+     0.1287
+    ]
+   },
+   "nodes": {
+    "mean": 80.86,
+    "ci95": [
+     72,
+     88
+    ]
+   }
+  },
+  "manimekalai": {
+   "max_out_share": {
+    "mean": 0.1812,
+    "ci95": [
+     0.1353,
+     0.2214
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0843,
+    "ci95": [
+     0.044,
+     0.1379
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0502,
+    "ci95": [
+     0.0201,
+     0.0767
+    ]
+   },
+   "nodes": {
+    "mean": 80.576,
+    "ci95": [
+     74,
+     86
+    ]
+   }
+  },
+  "MAN_minus_SIL": {
+   "max_out_share": {
+    "mean": 0.0292,
+    "ci95": [
+     -0.0277,
+     0.0877
+    ],
+    "share_positive": 0.85
+   },
+   "reciprocity": {
+    "mean": 0.0062,
+    "ci95": [
+     -0.0756,
+     0.0827
+    ],
+    "share_positive": 0.544
+   },
+   "transitivity": {
+    "mean": -0.0369,
+    "ci95": [
+     -0.0859,
+     0.0136
+    ],
+    "share_positive": 0.074
+   },
+   "nodes": {
+    "mean": -0.284,
+    "ci95": [
+     -10,
+     11
+    ],
+    "share_positive": 0.444
+   }
+  }
+ },
+ "125": {
+  "silappatikaram": {
+   "max_out_share": {
+    "mean": 0.1467,
+    "ci95": [
+     0.1195,
+     0.1728
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0847,
+    "ci95": [
+     0.0235,
+     0.1237
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0877,
+    "ci95": [
+     0.0558,
+     0.1137
+    ]
+   },
+   "nodes": {
+    "mean": 91.886,
+    "ci95": [
+     85,
+     98
+    ]
+   }
+  },
+  "manimekalai": {
+   "max_out_share": {
+    "mean": 0.1818,
+    "ci95": [
+     0.1566,
+     0.205
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0978,
+    "ci95": [
+     0.0588,
+     0.1224
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0567,
+    "ci95": [
+     0.0381,
+     0.0694
+    ]
+   },
+   "nodes": {
+    "mean": 90.222,
+    "ci95": [
+     85,
+     94
+    ]
+   }
+  },
+  "MAN_minus_SIL": {
+   "max_out_share": {
+    "mean": 0.0351,
+    "ci95": [
+     -0.0042,
+     0.0712
+    ],
+    "share_positive": 0.96
+   },
+   "reciprocity": {
+    "mean": 0.0131,
+    "ci95": [
+     -0.0416,
+     0.0773
+    ],
+    "share_positive": 0.606
+   },
+   "transitivity": {
+    "mean": -0.031,
+    "ci95": [
+     -0.0632,
+     0.0029
+    ],
+    "share_positive": 0.048
+   },
+   "nodes": {
+    "mean": -1.664,
+    "ci95": [
+     -10,
+     7
+    ],
+    "share_positive": 0.31
+   }
+  }
+ },
+ "140": {
+  "silappatikaram": {
+   "max_out_share": {
+    "mean": 0.1442,
+    "ci95": [
+     0.1243,
+     0.1639
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.0879,
+    "ci95": [
+     0.0388,
+     0.1165
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0887,
+    "ci95": [
+     0.0623,
+     0.1086
+    ]
+   },
+   "nodes": {
+    "mean": 97.648,
+    "ci95": [
+     92,
+     103
+    ]
+   }
+  },
+  "manimekalai": {
+   "max_out_share": {
+    "mean": 0.1808,
+    "ci95": [
+     0.1685,
+     0.1858
+    ]
+   },
+   "reciprocity": {
+    "mean": 0.1058,
+    "ci95": [
+     0.0909,
+     0.1121
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0582,
+    "ci95": [
+     0.0505,
+     0.0622
+    ]
+   },
+   "nodes": {
+    "mean": 95.138,
+    "ci95": [
+     93,
+     96
+    ]
+   }
+  },
+  "MAN_minus_SIL": {
+   "max_out_share": {
+    "mean": 0.0367,
+    "ci95": [
+     0.0129,
+     0.0588
+    ],
+    "share_positive": 1.0
+   },
+   "reciprocity": {
+    "mean": 0.0178,
+    "ci95": [
+     -0.0215,
+     0.0704
+    ],
+    "share_positive": 0.712
+   },
+   "transitivity": {
+    "mean": -0.0306,
+    "ci95": [
+     -0.0503,
+     -0.0023
+    ],
+    "share_positive": 0.014
+   },
+   "nodes": {
+    "mean": -2.51,
+    "ci95": [
+     -8,
+     4
+    ],
+    "share_positive": 0.172
+   }
+  }
+ }
+}

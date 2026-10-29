@@ -1,0 +1,11 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+3|03-0001,03-0002,03-0003,03-0004|எய்திய சாபத்து|the celestial dancer, cursed by the sage together with Indra's son, was freed from the curse (Madhavi's lineage)|CURSE|agastya|urvasi|||EMBEDDED_PAST||0.6
+3|03-0007,03-0010,03-0011|ஏழாண்டு இயற்றி|Madhavi is trained for seven years to perform before the king at twelve|TEACH|dance_master|madhavi|||NARRATED_EVENT||0.75
+3|03-0157,03-0158,03-0159|காட்டினள்|Madhavi performs the dance faultlessly|PERFORM_ART|madhavi|||chola_king|NARRATED_EVENT||0.9
+3|03-0159,03-0160,03-0161,03-0162,03-0163|தலைக்கோல் எய்தி பெற்றனள்|the king confers the talaikkol title and 1008 kalanju of gold on Madhavi|GIVE|chola_king||madhavi||NARRATED_EVENT||0.85
+3|03-0165,03-0166,03-0167,03-0168,03-0169|கூனிகைக் கொடுத்து|Madhavi's mother gives the garland to a hunchbacked maid to offer in the street for a buyer|COMMAND|chitrapati|||kooni|NARRATED_EVENT||0.65
+3|03-0170,03-0171|மாதவி மாலை கோவலன் வாங்கி|Kovalan buys Madhavi's garland|OTHER|kovalan|madhavi|||NARRATED_EVENT||0.95
+3|03-0172,03-0173,03-0174|மாதவி தன்னொடு அணைவுறு|Kovalan enters Madhavi's house and is infatuated with her|PURSUE_ROMANTICALLY|kovalan|madhavi|||NARRATED_EVENT||0.95
+3|03-0175|தன் மனையகம் மறந்து|Kovalan forgets his own home (abandons Kannaki)|ABANDON|kovalan|kannaki|||NARRATED_EVENT||0.85
+4|04-0031,04-0032,04-0033,04-0034|காதலற்கு அளித்து|Madhavi gives love and lovers' quarrels to Kovalan|ACCOMPANY|madhavi|kovalan|||NARRATED_EVENT||0.8
+4|04-0047,04-0050,04-0055,04-0057|கையறு நெஞ்சத்துக் கண்ணகி|Kannaki, forsaken, abandons her ornaments in grief|LAMENT|kannaki||||NARRATED_EVENT||0.8

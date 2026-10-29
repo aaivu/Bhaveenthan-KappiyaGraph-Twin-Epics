@@ -1,0 +1,33 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+13|13-0008,13-0009,13-0010|செங்கோல் தென்னவர் காக்கும் நாடு|the land is famed as one guarded by the just Pandyas, where no beast or serpent harms the traveller|PROTECT|pandiyan||travellers||NARRATED_EVENT|reputation|0.6
+13|13-0011,13-0012,13-0013,13-0014|இரவிடைக் கழிதற் கேத மில்லென|the elders agree it is safe to travel by night|TRAVEL|kavunti|madurai|||NARRATED_EVENT||0.75
+13|13-0030,13-0031,13-0032,13-0033|இனையா தேகென|Kovalan, showing his arm, tells the weary Kannaki to go on without fear of tiger, owl or bear|PROTECT|kovalan|kannaki|kannaki|kannaki|SPEECH_ACT||0.8
+13|13-0034,13-0035|அறவுரை கேட்டாங்கு|listening to the nun's discourse on dharma they cross the waste|TEACH|kavunti|||kovalan_kannaki|DOCTRINAL||0.7
+13|13-0038,13-0039,13-0040,13-0041|சிறையகத் திருத்தி|reaching a Brahmin village, Kovalan leaves the nun and his wife in a safe enclosure|PROTECT|kovalan|kannaki|kannaki||NARRATED_EVENT||0.85
+13|13-0042,13-0043|நீர்தலைப் படுவோன்|Kovalan goes off to fetch water|TRAVEL|kovalan||||NARRATED_EVENT||0.75
+13|13-0044,13-0045,13-0046,13-0047|கௌசிகன் தெரியான்|grief has changed Kovalan's appearance so the Brahmin Kosikan does not recognise him|PERCEIVE_LEARN|kosikan|kovalan|||NARRATED_EVENT||0.75
+13|13-0048,13-0049,13-0050,13-0051,13-0052,13-0053|வருந்தினை போலுநீ மாதவி|Kosikan addresses a madhavi creeper: you droop like Madhavi grieving for Kovalan|SPEAK|kosikan|madhavi||madhavi_creeper|SPEECH_ACT|apostrophe|0.85
+13|13-0054,13-0055|யாதுநீ கூறிய உரை|Kovalan asks what he meant; Kosikan, recognising him, says he has found the blameless one|SPEAK|kovalan|||kosikan|SPEECH_ACT||0.85
+13|13-0057,13-0058|அருமணி இழந்த நாகம் போன்றதும்|Kosikan reports that Kovalan's father and mother grieve like a serpent that has lost its jewel|LAMENT|masattuvan||||REPORTED_EVENT|kosikan|0.85
+13|13-0059,13-0060|சுற்றம் துயர்க்கடல் வீழ்ந்ததும்|he reports that the kin are sunk in a sea of grief|LAMENT|kovalan_kin||||REPORTED_EVENT|kosikan|0.8
+13|13-0061,13-0062|கோவலன் தேடிக் கொணர்கென|he reports that servants were sent everywhere to find Kovalan and bring him back|COMMAND|masattuvan|kovalan||servants|REPORTED_EVENT|kosikan|0.85
+13|13-0063,13-0064,13-0065,13-0066|பெரும்பெயர் மூதூர் பெரும்பேதுற்றதும்|he reports that the great old city was distraught, like Ayodhya when Rama left|LAMENT|puhar_citizens||||REPORTED_EVENT|kosikan|0.8
+13|13-0067,13-0068,13-0069,13-0070|படையமை சேக்கைப் பள்ளியுள் வீழ்ந்ததும்|he reports that Madhavi, hearing from Vasantamalai, fell ill and collapsed on her couch|LAMENT|madhavi||||REPORTED_EVENT|kosikan|0.85
+13|13-0071,13-0072|தான்சென் றிருந்ததும்|he reports that, hearing of her plight, he went to her|CONSOLE|kosikan||madhavi||REPORTED_EVENT|kosikan|0.7
+13|13-0073,13-0074,13-0075,13-0076|வருந்துயர் நீக்கென மலர்க்கையின் எழுதி|he reports that Madhavi wrote a letter begging Kovalan to end her sorrow and gave it to him to deliver|REQUEST|madhavi|||kovalan|REPORTED_EVENT|kosikan|0.85
+13|13-0077,13-0078,13-0079,13-0080,13-0081,13-0082|மாதவி யோலை மலர்க்கையின் நீட்ட|Kosikan hands Madhavi's letter to Kovalan|GIVE|kosikan||kovalan||NARRATED_EVENT||0.9
+13|13-0083,13-0084,13-0085,13-0086|ஏட்டகம் விரித்து|recognising the scent of her hair-oil on the seal, Kovalan holds it fast, opens and reads it|PERCEIVE_LEARN|kovalan|madhavi|||NARRATED_EVENT||0.85
+13|13-0087,13-0088,13-0089,13-0090,13-0091,13-0092|அடிகள் முன்னர் யானடி வீழ்ந்தேன்|the letter: Madhavi falls at his feet and, not knowing her fault, begs him to end her helpless grief|REQUEST|madhavi|||kovalan|SPEECH_ACT|letter|0.85
+13|13-0093,13-0094|தன்றீ திலளென|Kovalan concludes that Madhavi is blameless|BELIEF|kovalan|madhavi|||BELIEF||0.9
+13|13-0095|என்தீ தென்றே|Kovalan acknowledges the fault was his own|ACKNOWLEDGE_WRONG|kovalan|madhavi|||NARRATED_EVENT|personal remorse|0.8
+13|13-0096,13-0097,13-0098,13-0099|கோசிக மாணி காட்டெனக் கொடுத்து|Kovalan gives the letter to Kosikan to show his parents, sending his reverence|GIVE|kovalan||kosikan|kosikan|SPEECH_ACT||0.85
+13|13-0100,13-0101|இடுக்கண் களைதற் கீண்டெனப் போக்கி|he sends Kosikan back to relieve his parents' distress|CONSOLE|kovalan||masattuvan|kosikan|NARRATED_EVENT||0.8
+13|13-0102,13-0103|அறவிபால் அணைந்தாங்கு|Kovalan returns to his wife and the nun|REUNITE|kovalan|kannaki|||NARRATED_EVENT||0.8
+13|13-0104,13-0105,13-0112,13-0113,13-0114|கூடற் காவதம் கூறுமின்|Kovalan joins some minstrels in song and asks how far Koodal is|SPEAK|kovalan|||panar|SPEECH_ACT||0.85
+13|13-0131,13-0132,13-0133,13-0134|தகைக்குநர் இல்லென|the minstrels say the Madurai breeze has come, the city is near and no one would stop even a lone traveller|SPEAK|panar|||kovalan|SPEECH_ACT||0.85
+13|13-0135,13-0136|அல்லிடைப் பெயர்ந்தனர்|they travel on by night with the nun|TRAVEL|kavunti|madurai|||NARRATED_EVENT||0.8
+13|13-0170,13-0171,13-0172,13-0173|தையற் குறுவது தானறிந் தனள்போல்|the Vaigai, as if knowing what will befall the woman, hides her tears beneath flowers|OTHER|vaiyai|kannaki|||METAPHORICAL||0.7
+13|13-0174,13-0175|அனநடை மாதரும் ஐயனுந் தொழுது|Kannaki and Kovalan worship the river|WORSHIP|kovalan_kannaki|vaiyai|||NARRATED_EVENT||0.85
+13|13-0179,13-0180|மரப்புணை போகித் தென்கரை யெய்தி|with the nun they cross by raft to the south bank|TRAVEL|kavunti|vaiyai|||NARRATED_EVENT||0.85
+13|13-0185,13-0186,13-0187,13-0188,13-0189,13-0190|வாரலென் பனபோல் மறித்துக்கை காட்ட|flowers weep as if they knew the couple's coming sorrow and the city's flags seem to wave them away|OTHER||kovalan_kannaki|||METAPHORICAL|omen-like imagery|0.7
+13|13-0195,13-0196|புறஞ்சிறை மூதூர் புக்கனர்|they enter the outer quarter of the old city where only the righteous live|TRAVEL|kavunti|madurai|||NARRATED_EVENT||0.85

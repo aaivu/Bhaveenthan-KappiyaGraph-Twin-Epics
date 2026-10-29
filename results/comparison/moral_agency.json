@@ -1,0 +1,999 @@
+{
+ "partition": {
+  "enacted": [
+   "EMBEDDED_PAST",
+   "NARRATED_EVENT",
+   "REPORTED_EVENT",
+   "SPEECH_ACT"
+  ],
+  "discussed": [
+   "BELIEF",
+   "DOCTRINAL",
+   "HYPOTHETICAL",
+   "METAPHORICAL",
+   "PROPHECY",
+   "negated"
+  ]
+ },
+ "default": {
+  "CARE": {
+   "silappatikaram": {
+    "R_action": 0.155,
+    "R_action_ci95": [
+     0.1119,
+     0.1973
+    ],
+    "R_discourse": 0.0725,
+    "R_discourse_ci95": [
+     0.0149,
+     0.141
+    ],
+    "n_enacted": 75,
+    "n_discussed": 5
+   },
+   "manimekalai": {
+    "R_action": 0.1498,
+    "R_action_ci95": [
+     0.1205,
+     0.1813
+    ],
+    "R_discourse": 0.1538,
+    "R_discourse_ci95": [
+     0.0932,
+     0.2174
+    ],
+    "n_enacted": 71,
+    "n_discussed": 18
+   },
+   "SIL_minus_MAN_R_action": 0.0052,
+   "permutation_p": 0.849,
+   "SIL_minus_MAN_R_discourse": -0.0814,
+   "permutation_p_discourse": 0.0812
+  },
+  "HARM": {
+   "silappatikaram": {
+    "R_action": 0.093,
+    "R_action_ci95": [
+     0.0598,
+     0.1228
+    ],
+    "R_discourse": 0.1594,
+    "R_discourse_ci95": [
+     0.0882,
+     0.225
+    ],
+    "n_enacted": 45,
+    "n_discussed": 11
+   },
+   "manimekalai": {
+    "R_action": 0.0907,
+    "R_action_ci95": [
+     0.0562,
+     0.1318
+    ],
+    "R_discourse": 0.1282,
+    "R_discourse_ci95": [
+     0.0769,
+     0.1852
+    ],
+    "n_enacted": 43,
+    "n_discussed": 15
+   },
+   "SIL_minus_MAN_R_action": 0.0023,
+   "permutation_p": 0.926,
+   "SIL_minus_MAN_R_discourse": 0.0312,
+   "permutation_p_discourse": 0.4851
+  },
+  "JUSTICE": {
+   "silappatikaram": {
+    "R_action": 0.0909,
+    "R_action_ci95": [
+     0.0543,
+     0.1351
+    ],
+    "R_discourse": 0.0435,
+    "R_discourse_ci95": [
+     0.0,
+     0.1042
+    ],
+    "n_enacted": 44,
+    "n_discussed": 3
+   },
+   "manimekalai": {
+    "R_action": 0.0422,
+    "R_action_ci95": [
+     0.0152,
+     0.0733
+    ],
+    "R_discourse": 0.0598,
+    "R_discourse_ci95": [
+     0.0217,
+     0.1
+    ],
+    "n_enacted": 20,
+    "n_discussed": 7
+   },
+   "SIL_minus_MAN_R_action": 0.0487,
+   "permutation_p": 0.0772,
+   "SIL_minus_MAN_R_discourse": -0.0164,
+   "permutation_p_discourse": 0.6335
+  },
+  "REFORM": {
+   "silappatikaram": {
+    "R_action": 0.0124,
+    "R_action_ci95": [
+     0.0019,
+     0.0274
+    ],
+    "R_discourse": 0.0,
+    "R_discourse_ci95": [
+     0.0,
+     0.0
+    ],
+    "n_enacted": 6,
+    "n_discussed": 0
+   },
+   "manimekalai": {
+    "R_action": 0.019,
+    "R_action_ci95": [
+     0.0041,
+     0.0384
+    ],
+    "R_discourse": 0.0085,
+    "R_discourse_ci95": [
+     0.0,
+     0.027
+    ],
+    "n_enacted": 9,
+    "n_discussed": 1
+   },
+   "SIL_minus_MAN_R_action": -0.0066,
+   "permutation_p": 0.5925,
+   "SIL_minus_MAN_R_discourse": -0.0085,
+   "permutation_p_discourse": 0.9846
+  }
+ },
+ "strict_speech_as_discourse": {
+  "CARE": {
+   "silappatikaram": {
+    "R_action": 0.2068,
+    "R_action_ci95": [
+     0.1547,
+     0.2574
+    ],
+    "R_discourse": 0.0736,
+    "R_discourse_ci95": [
+     0.0468,
+     0.099
+    ],
+    "n_enacted": 61,
+    "n_discussed": 19
+   },
+   "manimekalai": {
+    "R_action": 0.1709,
+    "R_action_ci95": [
+     0.1278,
+     0.2179
+    ],
+    "R_discourse": 0.1273,
+    "R_discourse_ci95": [
+     0.0901,
+     0.1694
+    ],
+    "n_enacted": 54,
+    "n_discussed": 35
+   },
+   "SIL_minus_MAN_R_action": 0.0359,
+   "permutation_p": 0.3377,
+   "SIL_minus_MAN_R_discourse": -0.0536,
+   "permutation_p_discourse": 0.0446
+  },
+  "HARM": {
+   "silappatikaram": {
+    "R_action": 0.122,
+    "R_action_ci95": [
+     0.0824,
+     0.1619
+    ],
+    "R_discourse": 0.0775,
+    "R_discourse_ci95": [
+     0.0413,
+     0.1095
+    ],
+    "n_enacted": 36,
+    "n_discussed": 20
+   },
+   "manimekalai": {
+    "R_action": 0.1329,
+    "R_action_ci95": [
+     0.0831,
+     0.1905
+    ],
+    "R_discourse": 0.0582,
+    "R_discourse_ci95": [
+     0.0349,
+     0.085
+    ],
+    "n_enacted": 42,
+    "n_discussed": 16
+   },
+   "SIL_minus_MAN_R_action": -0.0109,
+   "permutation_p": 0.7602,
+   "SIL_minus_MAN_R_discourse": 0.0193,
+   "permutation_p_discourse": 0.3997
+  },
+  "JUSTICE": {
+   "silappatikaram": {
+    "R_action": 0.0746,
+    "R_action_ci95": [
+     0.0346,
+     0.1156
+    ],
+    "R_discourse": 0.0969,
+    "R_discourse_ci95": [
+     0.0456,
+     0.17
+    ],
+    "n_enacted": 22,
+    "n_discussed": 25
+   },
+   "manimekalai": {
+    "R_action": 0.0348,
+    "R_action_ci95": [
+     0.0069,
+     0.0667
+    ],
+    "R_discourse": 0.0582,
+    "R_discourse_ci95": [
+     0.0261,
+     0.0947
+    ],
+    "n_enacted": 11,
+    "n_discussed": 16
+   },
+   "SIL_minus_MAN_R_action": 0.0398,
+   "permutation_p": 0.1642,
+   "SIL_minus_MAN_R_discourse": 0.0387,
+   "permutation_p_discourse": 0.3201
+  },
+  "REFORM": {
+   "silappatikaram": {
+    "R_action": 0.0068,
+    "R_action_ci95": [
+     0.0,
+     0.0167
+    ],
+    "R_discourse": 0.0155,
+    "R_discourse_ci95": [
+     0.0,
+     0.0344
+    ],
+    "n_enacted": 2,
+    "n_discussed": 4
+   },
+   "manimekalai": {
+    "R_action": 0.0253,
+    "R_action_ci95": [
+     0.0059,
+     0.0508
+    ],
+    "R_discourse": 0.0073,
+    "R_discourse_ci95": [
+     0.0,
+     0.0167
+    ],
+    "n_enacted": 8,
+    "n_discussed": 2
+   },
+   "SIL_minus_MAN_R_action": -0.0185,
+   "permutation_p": 0.2152,
+   "SIL_minus_MAN_R_discourse": 0.0082,
+   "permutation_p_discourse": 0.4361
+  }
+ },
+ "actor_profiles": {
+  "silappatikaram:kannaki": {
+   "n_events": 178,
+   "as_initiator": 0.376,
+   "as_target": 0.303,
+   "as_beneficiary": 0.118,
+   "as_addressee": 0.253,
+   "as_speaker_reported": 0.067,
+   "as_challenger": 10,
+   "CARE_initiated": 8,
+   "CARE_received": 15,
+   "CARE_initiation_rate": 0.136,
+   "CARE_initiation_rate_ci95": [
+    0.0217,
+    0.3
+   ],
+   "HARM_initiated": 2,
+   "HARM_received": 3,
+   "HARM_initiation_rate": 0.034,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0909
+   ],
+   "JUSTICE_initiated": 11,
+   "JUSTICE_received": 3,
+   "JUSTICE_initiation_rate": 0.186,
+   "JUSTICE_initiation_rate_ci95": [
+    0.06,
+    0.35
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 5,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "silappatikaram:kovalan": {
+   "n_events": 168,
+   "as_initiator": 0.452,
+   "as_target": 0.315,
+   "as_beneficiary": 0.083,
+   "as_addressee": 0.22,
+   "as_speaker_reported": 0.024,
+   "as_challenger": 0,
+   "CARE_initiated": 12,
+   "CARE_received": 10,
+   "CARE_initiation_rate": 0.171,
+   "CARE_initiation_rate_ci95": [
+    0.029,
+    0.3115
+   ],
+   "HARM_initiated": 3,
+   "HARM_received": 13,
+   "HARM_initiation_rate": 0.043,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.1404
+   ],
+   "JUSTICE_initiated": 4,
+   "JUSTICE_received": 7,
+   "JUSTICE_initiation_rate": 0.057,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0159,
+    0.0928
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "silappatikaram:madhavi": {
+   "n_events": 40,
+   "as_initiator": 0.525,
+   "as_target": 0.35,
+   "as_beneficiary": 0.05,
+   "as_addressee": 0.075,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 2,
+   "CARE_received": 2,
+   "CARE_initiation_rate": 0.105,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.2667
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 2,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 1,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "silappatikaram:pandiyan": {
+   "n_events": 44,
+   "as_initiator": 0.364,
+   "as_target": 0.545,
+   "as_beneficiary": 0.045,
+   "as_addressee": 0.182,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 1,
+   "CARE_received": 0,
+   "CARE_initiation_rate": 0.071,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.4
+   ],
+   "HARM_initiated": 1,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.071,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.4286
+   ],
+   "JUSTICE_initiated": 5,
+   "JUSTICE_received": 13,
+   "JUSTICE_initiation_rate": 0.357,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.5
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "silappatikaram:chenguttuvan": {
+   "n_events": 101,
+   "as_initiator": 0.515,
+   "as_target": 0.099,
+   "as_beneficiary": 0.03,
+   "as_addressee": 0.376,
+   "as_speaker_reported": 0.01,
+   "as_challenger": 0,
+   "CARE_initiated": 9,
+   "CARE_received": 3,
+   "CARE_initiation_rate": 0.184,
+   "CARE_initiation_rate_ci95": [
+    0.0714,
+    0.2609
+   ],
+   "HARM_initiated": 5,
+   "HARM_received": 1,
+   "HARM_initiation_rate": 0.102,
+   "HARM_initiation_rate_ci95": [
+    0.0233,
+    0.1556
+   ],
+   "JUSTICE_initiated": 3,
+   "JUSTICE_received": 3,
+   "JUSTICE_initiation_rate": 0.061,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.1515
+   ],
+   "REFORM_initiated": 5,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.102,
+   "REFORM_initiation_rate_ci95": [
+    0.0175,
+    0.2326
+   ]
+  },
+  "silappatikaram:kavunti": {
+   "n_events": 56,
+   "as_initiator": 0.643,
+   "as_target": 0.054,
+   "as_beneficiary": 0.0,
+   "as_addressee": 0.196,
+   "as_speaker_reported": 0.107,
+   "as_challenger": 0,
+   "CARE_initiated": 4,
+   "CARE_received": 0,
+   "CARE_initiation_rate": 0.138,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.2667
+   ],
+   "HARM_initiated": 1,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.034,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0741
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "silappatikaram:madari": {
+   "n_events": 25,
+   "as_initiator": 0.72,
+   "as_target": 0.04,
+   "as_beneficiary": 0.0,
+   "as_addressee": 0.24,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 2,
+   "CARE_initiated": 4,
+   "CARE_received": 0,
+   "CARE_initiation_rate": 0.235,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.4286
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 2,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.118,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.375
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "silappatikaram:manimekalai": {
+   "n_events": 9,
+   "as_initiator": 0.111,
+   "as_target": 0.889,
+   "as_beneficiary": 0.222,
+   "as_addressee": 0.0,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 0,
+   "CARE_received": 1,
+   "CARE_initiation_rate": 0.0,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:kannaki": {
+   "n_events": 14,
+   "as_initiator": 0.571,
+   "as_target": 0.357,
+   "as_beneficiary": 0.0,
+   "as_addressee": 0.214,
+   "as_speaker_reported": 0.429,
+   "as_challenger": 0,
+   "CARE_initiated": 0,
+   "CARE_received": 0,
+   "CARE_initiation_rate": 0.0,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "HARM_initiated": 3,
+   "HARM_received": 1,
+   "HARM_initiation_rate": 0.75,
+   "HARM_initiation_rate_ci95": [
+    0.6667,
+    1.0
+   ],
+   "JUSTICE_initiated": 1,
+   "JUSTICE_received": 1,
+   "JUSTICE_initiation_rate": 0.25,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.3333
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:kovalan": {
+   "n_events": 11,
+   "as_initiator": 0.455,
+   "as_target": 0.545,
+   "as_beneficiary": 0.0,
+   "as_addressee": 0.091,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 0,
+   "CARE_received": 0,
+   "CARE_initiation_rate": 0.0,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "HARM_initiated": 2,
+   "HARM_received": 1,
+   "HARM_initiation_rate": 0.667,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    1.0
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 1,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:madhavi": {
+   "n_events": 34,
+   "as_initiator": 0.412,
+   "as_target": 0.206,
+   "as_beneficiary": 0.029,
+   "as_addressee": 0.382,
+   "as_speaker_reported": 0.118,
+   "as_challenger": 0,
+   "CARE_initiated": 2,
+   "CARE_received": 1,
+   "CARE_initiation_rate": 0.154,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.3
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:manimekalai": {
+   "n_events": 309,
+   "as_initiator": 0.437,
+   "as_target": 0.294,
+   "as_beneficiary": 0.113,
+   "as_addressee": 0.311,
+   "as_speaker_reported": 0.039,
+   "as_challenger": 7,
+   "CARE_initiated": 21,
+   "CARE_received": 18,
+   "CARE_initiation_rate": 0.183,
+   "CARE_initiation_rate_ci95": [
+    0.1053,
+    0.2718
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 6,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 5,
+   "JUSTICE_received": 2,
+   "JUSTICE_initiation_rate": 0.043,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0083,
+    0.0849
+   ],
+   "REFORM_initiated": 3,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.026,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0541
+   ]
+  },
+  "manimekalai:udayakumaran": {
+   "n_events": 68,
+   "as_initiator": 0.412,
+   "as_target": 0.382,
+   "as_beneficiary": 0.015,
+   "as_addressee": 0.279,
+   "as_speaker_reported": 0.015,
+   "as_challenger": 0,
+   "CARE_initiated": 1,
+   "CARE_received": 5,
+   "CARE_initiation_rate": 0.043,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.1071
+   ],
+   "HARM_initiated": 2,
+   "HARM_received": 2,
+   "HARM_initiation_rate": 0.087,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.2857
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 2,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:sutamati": {
+   "n_events": 50,
+   "as_initiator": 0.32,
+   "as_target": 0.12,
+   "as_beneficiary": 0.08,
+   "as_addressee": 0.5,
+   "as_speaker_reported": 0.24,
+   "as_challenger": 0,
+   "CARE_initiated": 2,
+   "CARE_received": 4,
+   "CARE_initiation_rate": 0.133,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.2381
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 2,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:aravana_adigal": {
+   "n_events": 89,
+   "as_initiator": 0.258,
+   "as_target": 0.079,
+   "as_beneficiary": 0.022,
+   "as_addressee": 0.112,
+   "as_speaker_reported": 0.629,
+   "as_challenger": 0,
+   "CARE_initiated": 1,
+   "CARE_received": 1,
+   "CARE_initiation_rate": 0.091,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.25
+   ],
+   "HARM_initiated": 0,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.0,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:rajamadevi": {
+   "n_events": 41,
+   "as_initiator": 0.317,
+   "as_target": 0.049,
+   "as_beneficiary": 0.146,
+   "as_addressee": 0.659,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 1,
+   "CARE_received": 5,
+   "CARE_initiation_rate": 0.1,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.3333
+   ],
+   "HARM_initiated": 4,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.4,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.5714
+   ],
+   "JUSTICE_initiated": 1,
+   "JUSTICE_received": 2,
+   "JUSTICE_initiation_rate": 0.1,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.1429
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:aputtiran": {
+   "n_events": 75,
+   "as_initiator": 0.493,
+   "as_target": 0.333,
+   "as_beneficiary": 0.16,
+   "as_addressee": 0.293,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 4,
+   "CARE_received": 7,
+   "CARE_initiation_rate": 0.114,
+   "CARE_initiation_rate_ci95": [
+    0.0556,
+    0.25
+   ],
+   "HARM_initiated": 1,
+   "HARM_received": 8,
+   "HARM_initiation_rate": 0.029,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.0625
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 1,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "manimekalai:mavankilli": {
+   "n_events": 38,
+   "as_initiator": 0.5,
+   "as_target": 0.105,
+   "as_beneficiary": 0.026,
+   "as_addressee": 0.447,
+   "as_speaker_reported": 0.0,
+   "as_challenger": 0,
+   "CARE_initiated": 2,
+   "CARE_received": 1,
+   "CARE_initiation_rate": 0.118,
+   "CARE_initiation_rate_ci95": [
+    0.0,
+    0.2857
+   ],
+   "HARM_initiated": 3,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.176,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.4286
+   ],
+   "JUSTICE_initiated": 1,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.059,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.1667
+   ],
+   "REFORM_initiated": 2,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.118,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.3
+   ]
+  },
+  "manimekalai:manimekala_deity": {
+   "n_events": 51,
+   "as_initiator": 0.569,
+   "as_target": 0.02,
+   "as_beneficiary": 0.0,
+   "as_addressee": 0.059,
+   "as_speaker_reported": 0.373,
+   "as_challenger": 0,
+   "CARE_initiated": 7,
+   "CARE_received": 0,
+   "CARE_initiation_rate": 0.292,
+   "CARE_initiation_rate_ci95": [
+    0.1176,
+    0.4375
+   ],
+   "HARM_initiated": 2,
+   "HARM_received": 0,
+   "HARM_initiation_rate": 0.083,
+   "HARM_initiation_rate_ci95": [
+    0.0,
+    0.3158
+   ],
+   "JUSTICE_initiated": 0,
+   "JUSTICE_received": 0,
+   "JUSTICE_initiation_rate": 0.0,
+   "JUSTICE_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "REFORM_initiated": 0,
+   "REFORM_received": 0,
+   "REFORM_initiation_rate": 0.0,
+   "REFORM_initiation_rate_ci95": [
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

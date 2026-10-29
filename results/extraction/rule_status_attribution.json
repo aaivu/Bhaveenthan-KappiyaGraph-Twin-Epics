@@ -1,0 +1,136 @@
+{
+ "n": 1180,
+ "accuracy": 0.363,
+ "macro_f1": 0.202,
+ "majority_baseline": {
+  "label": "SPEECH_ACT",
+  "accuracy": 0.298
+ },
+ "binary_actual_vs_discourse_accuracy": 0.619,
+ "per_label": {
+  "NARRATED_EVENT": {
+   "n": 302,
+   "precision": 0.361,
+   "recall": 0.795,
+   "f1": 0.497
+  },
+  "REPORTED_EVENT": {
+   "n": 112,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0
+  },
+  "SPEECH_ACT": {
+   "n": 352,
+   "precision": 0.394,
+   "recall": 0.355,
+   "f1": 0.374
+  },
+  "BELIEF": {
+   "n": 23,
+   "precision": 0.125,
+   "recall": 0.174,
+   "f1": 0.145
+  },
+  "HYPOTHETICAL": {
+   "n": 18,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0
+  },
+  "PROPHECY": {
+   "n": 55,
+   "precision": 0.319,
+   "recall": 0.273,
+   "f1": 0.294
+  },
+  "DOCTRINAL": {
+   "n": 89,
+   "precision": 0.511,
+   "recall": 0.27,
+   "f1": 0.353
+  },
+  "EMBEDDED_PAST": {
+   "n": 224,
+   "precision": 0.541,
+   "recall": 0.089,
+   "f1": 0.153
+  },
+  "METAPHORICAL": {
+   "n": 5,
+   "precision": 0,
+   "recall": 0.0,
+   "f1": 0
+  }
+ },
+ "confusion": {
+  "NARRATED_EVENT": {
+   "NARRATED_EVENT": 240,
+   "SPEECH_ACT": 46,
+   "HYPOTHETICAL": 2,
+   "PROPHECY": 3,
+   "EMBEDDED_PAST": 3,
+   "BELIEF": 3,
+   "DOCTRINAL": 5
+  },
+  "REPORTED_EVENT": {
+   "NARRATED_EVENT": 82,
+   "EMBEDDED_PAST": 5,
+   "PROPHECY": 3,
+   "SPEECH_ACT": 17,
+   "BELIEF": 2,
+   "HYPOTHETICAL": 3
+  },
+  "SPEECH_ACT": {
+   "BELIEF": 18,
+   "PROPHECY": 4,
+   "NARRATED_EVENT": 171,
+   "SPEECH_ACT": 125,
+   "HYPOTHETICAL": 19,
+   "EMBEDDED_PAST": 4,
+   "DOCTRINAL": 11
+  },
+  "BELIEF": {
+   "NARRATED_EVENT": 5,
+   "BELIEF": 4,
+   "PROPHECY": 4,
+   "SPEECH_ACT": 8,
+   "HYPOTHETICAL": 1,
+   "DOCTRINAL": 1
+  },
+  "HYPOTHETICAL": {
+   "NARRATED_EVENT": 10,
+   "SPEECH_ACT": 5,
+   "PROPHECY": 3
+  },
+  "PROPHECY": {
+   "NARRATED_EVENT": 22,
+   "SPEECH_ACT": 13,
+   "PROPHECY": 15,
+   "REPORTED_EVENT": 1,
+   "EMBEDDED_PAST": 3,
+   "HYPOTHETICAL": 1
+  },
+  "DOCTRINAL": {
+   "NARRATED_EVENT": 35,
+   "SPEECH_ACT": 20,
+   "DOCTRINAL": 24,
+   "PROPHECY": 5,
+   "EMBEDDED_PAST": 2,
+   "HYPOTHETICAL": 3
+  },
+  "EMBEDDED_PAST": {
+   "EMBEDDED_PAST": 20,
+   "NARRATED_EVENT": 95,
+   "SPEECH_ACT": 83,
+   "BELIEF": 5,
+   "PROPHECY": 10,
+   "HYPOTHETICAL": 6,
+   "DOCTRINAL": 5
+  },
+  "METAPHORICAL": {
+   "NARRATED_EVENT": 4,
+   "DOCTRINAL": 1
+  }
+ }
+}

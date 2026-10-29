@@ -1,0 +1,4278 @@
+{
+ "adhimanthi": {
+  "id": "adhimanthi",
+  "type": null,
+  "gender": null,
+  "label": "adhimanthi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "afflicted": {
+  "id": "afflicted",
+  "type": null,
+  "gender": null,
+  "label": "afflicted",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "agastya": {
+  "id": "agastya",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Agastya",
+  "names": [
+   "அகத்திய"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "agni": {
+  "id": "agni",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "Agni (Fire god)",
+  "names": [
+   "அழல்\\s*கடவுள்",
+   "அங்கி\\s*தெய்வ",
+   "தீக்\\s*கடவுள்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "aimperunkuzhu": {
+  "id": "aimperunkuzhu",
+  "type": null,
+  "gender": null,
+  "label": "aimperunkuzhu",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "aiyai_kottam": {
+  "id": "aiyai_kottam",
+  "type": null,
+  "gender": null,
+  "label": "aiyai kottam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "aiyai_madari": {
+  "id": "aiyai_madari",
+  "type": null,
+  "gender": null,
+  "label": "aiyai madari",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ajivika_vadi": {
+  "id": "ajivika_vadi",
+  "type": null,
+  "gender": null,
+  "label": "ajivika vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "all_beings": {
+  "id": "all_beings",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "all living beings",
+  "names": [
+   "மன்\\s*உயிர்க்கு\\s*எல்லாம்",
+   "எல்லா\\s*உயிரு?ம்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "alumbil_vel": {
+  "id": "alumbil_vel",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Aḻumpil Vēḷ",
+  "names": [
+   "அழும்பில்\\s*வே"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "alumbil_vel_accountants": {
+  "id": "alumbil_vel_accountants",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "Aḻumpil Vēḷ and the accountants",
+  "names": [],
+  "epithets": [],
+  "members": [
+   "alumbil_vel",
+   "ayakkanakkar"
+  ],
+  "distinct_from": []
+ },
+ "amarasundari": {
+  "id": "amarasundari",
+  "type": null,
+  "gender": null,
+  "label": "amarasundari",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ambalam": {
+  "id": "ambalam",
+  "type": null,
+  "gender": null,
+  "label": "ambalam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "amudapati": {
+  "id": "amudapati",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Amutapati",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "amudasurabhi": {
+  "id": "amudasurabhi",
+  "type": "OBJECT",
+  "gender": "n",
+  "label": "Amutacurapi (the bowl)",
+  "names": [
+   "அமுதசுரபி"
+  ],
+  "epithets": [
+   {
+    "pattern": "பாத்திர",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      11,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "aputtiran": {
+  "id": "aputtiran",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Āputtiraṉ / Puṇṇiyarācaṉ",
+  "names": [
+   "ஆபுத்திர",
+   "புண்ணியராச"
+  ],
+  "epithets": [
+   {
+    "pattern": "சாவக\\s*மன்ன",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      24,
+      28
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "aputtiran_kingdom": {
+  "id": "aputtiran_kingdom",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Puṇṇiyarācaṉ's kingdom (Nākapuram)",
+  "names": [
+   "நாகபுர"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "aravana_adigal": {
+  "id": "aravana_adigal",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Aṟavaṇa Aṭikaḷ",
+  "names": [
+   "அறவண"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "aravor": {
+  "id": "aravor",
+  "type": null,
+  "gender": null,
+  "label": "aravor",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "army_generals": {
+  "id": "army_generals",
+  "type": null,
+  "gender": null,
+  "label": "army generals",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "arugan": {
+  "id": "arugan",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "the Arhat (Jain)",
+  "names": [
+   "அருக(ன|ற்)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "aryan_kings": {
+  "id": "aryan_kings",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the Aryan kings",
+  "names": [
+   "ஆரிய\\s*மன்னர்",
+   "ஆரியர்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "asariri": {
+  "id": "asariri",
+  "type": null,
+  "gender": null,
+  "label": "asariri",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "astrologer": {
+  "id": "astrologer",
+  "type": null,
+  "gender": null,
+  "label": "astrologer",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "atirai": {
+  "id": "atirai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Ātirai",
+  "names": [
+   "ஆதிரை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "attendants": {
+  "id": "attendants",
+  "type": null,
+  "gender": null,
+  "label": "attendants",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "attipati": {
+  "id": "attipati",
+  "type": null,
+  "gender": null,
+  "label": "attipati",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "audience": {
+  "id": "audience",
+  "type": null,
+  "gender": null,
+  "label": "audience",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ayakkanakkar": {
+  "id": "ayakkanakkar",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the revenue accountants (āyakkaṇakkar)",
+  "names": [
+   "ஆயக்\\s*கணக்க"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "aycciyar": {
+  "id": "aycciyar",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the herdswomen",
+  "names": [
+   "ஆய்ச்சியர்",
+   "ஆயர்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "bhuta_catukkam": {
+  "id": "bhuta_catukkam",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "the Bhūta crossroads",
+  "names": [
+   "பூத\\s*சதுக்க"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "bhuta_vadi": {
+  "id": "bhuta_vadi",
+  "type": null,
+  "gender": null,
+  "label": "bhuta vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "bodhisattva_ancestor": {
+  "id": "bodhisattva_ancestor",
+  "type": null,
+  "gender": null,
+  "label": "bodhisattva ancestor",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "brahma_vadi": {
+  "id": "brahma_vadi",
+  "type": null,
+  "gender": null,
+  "label": "brahma vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "brahmadharman": {
+  "id": "brahmadharman",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Piramatarumaṉ",
+  "names": [
+   "பிரம\\s*தரும"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "brahmin": {
+  "id": "brahmin",
+  "type": null,
+  "gender": null,
+  "label": "brahmin",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "brahmin_husband": {
+  "id": "brahmin_husband",
+  "type": null,
+  "gender": null,
+  "label": "brahmin husband",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "brahmin_teacher": {
+  "id": "brahmin_teacher",
+  "type": null,
+  "gender": null,
+  "label": "brahmin teacher",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "brahmin_wife": {
+  "id": "brahmin_wife",
+  "type": null,
+  "gender": null,
+  "label": "brahmin wife",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "buddha": {
+  "id": "buddha",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "the Buddha",
+  "names": [
+   "புத்த(ன|ர|னை|ற்)",
+   "பகவ(ன|ற்)",
+   "சுகத"
+  ],
+  "epithets": [
+   {
+    "pattern": "மன்\\s*உயிர்\\s*முதல்வ",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "அற\\s*ஆழி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "buddha_seat",
+   "bodhisattva_ancestor"
+  ]
+ },
+ "buddha_seat": {
+  "id": "buddha_seat",
+  "type": "OBJECT",
+  "gender": "n",
+  "label": "the Buddha seat (pīṭikai)",
+  "names": [
+   "பீடிகை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "caitya": {
+  "id": "caitya",
+  "type": null,
+  "gender": null,
+  "label": "caitya",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "captive_kings": {
+  "id": "captive_kings",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "captive kings",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "carana_sage": {
+  "id": "carana_sage",
+  "type": null,
+  "gender": null,
+  "label": "carana sage",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "cattle": {
+  "id": "cattle",
+  "type": null,
+  "gender": null,
+  "label": "cattle",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "cave_goddess": {
+  "id": "cave_goddess",
+  "type": null,
+  "gender": null,
+  "label": "cave goddess",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chakkaiyan": {
+  "id": "chakkaiyan",
+  "type": null,
+  "gender": null,
+  "label": "chakkaiyan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chakravala_monks": {
+  "id": "chakravala_monks",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "monks of the Cakravāḷa hall",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "champapati": {
+  "id": "champapati",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "Campāpati",
+  "names": [
+   "சம்பாபதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "charana_sages": {
+  "id": "charana_sages",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "charana sages",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "charanar": {
+  "id": "charanar",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "the Cāraṇar (Jain sage)",
+  "names": [
+   "சாரண"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "charity_house": {
+  "id": "charity_house",
+  "type": null,
+  "gender": null,
+  "label": "charity house",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chaste_wife_puhar": {
+  "id": "chaste_wife_puhar",
+  "type": null,
+  "gender": null,
+  "label": "chaste wife puhar",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chenguttuvan": {
+  "id": "chenguttuvan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Ceṅkuṭṭuvaṉ",
+  "names": [
+   "செங்குட்டுவ"
+  ],
+  "epithets": [
+   {
+    "pattern": "குட்டுவ",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      25,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "சேரன்",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      25,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "வானவன்",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      25,
+      30
+     ]
+    },
+    "note": "Chera title; in MAN = Indra"
+   },
+   {
+    "pattern": "வஞ்சி\\s*வேந்த",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      25,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "chera_army": {
+  "id": "chera_army",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the Chera army",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "chera_king": {
+  "id": "chera_king",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "an earlier Chera king (embedded tales)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "chera_nadu": {
+  "id": "chera_nadu",
+  "type": null,
+  "gender": null,
+  "label": "chera nadu",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chera_warriors": {
+  "id": "chera_warriors",
+  "type": null,
+  "gender": null,
+  "label": "chera warriors",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "children": {
+  "id": "children",
+  "type": null,
+  "gender": null,
+  "label": "children",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chinta_devi": {
+  "id": "chinta_devi",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "Cintātēvi",
+  "names": [
+   "சிந்தா\\s*தேவி",
+   "கலைப்\\s*பாவா"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "chitra_deity": {
+  "id": "chitra_deity",
+  "type": null,
+  "gender": null,
+  "label": "chitra deity",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chitrapati": {
+  "id": "chitrapati",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Cittirāpati",
+  "names": [
+   "சித்திராபதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "chola_ancestor": {
+  "id": "chola_ancestor",
+  "type": null,
+  "gender": null,
+  "label": "chola ancestor",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "chola_king": {
+  "id": "chola_king",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "the Chola king of Pukār (SIL)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "cholika_enadi": {
+  "id": "cholika_enadi",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Cōḻika Ēṉāti",
+  "names": [
+   "சோழிக\\s*ஏனாதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "city_deities": {
+  "id": "city_deities",
+  "type": null,
+  "gender": null,
+  "label": "city deities",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "co_wife_child": {
+  "id": "co_wife_child",
+  "type": null,
+  "gender": null,
+  "label": "co wife child",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "cook": {
+  "id": "cook",
+  "type": null,
+  "gender": null,
+  "label": "cook",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "courtesan": {
+  "id": "courtesan",
+  "type": null,
+  "gender": null,
+  "label": "courtesan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "courtesans": {
+  "id": "courtesans",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "courtesans",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "cow": {
+  "id": "cow",
+  "type": "ANIMAL",
+  "gender": "n",
+  "label": "a cow",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "cremation_ground": {
+  "id": "cremation_ground",
+  "type": null,
+  "gender": null,
+  "label": "cremation ground",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "dakshinan": {
+  "id": "dakshinan",
+  "type": null,
+  "gender": null,
+  "label": "dakshinan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "damayanti": {
+  "id": "damayanti",
+  "type": null,
+  "gender": null,
+  "label": "damayanti",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "dance_master": {
+  "id": "dance_master",
+  "type": null,
+  "gender": null,
+  "label": "dance master",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "dancers": {
+  "id": "dancers",
+  "type": null,
+  "gender": null,
+  "label": "dancers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "destitute": {
+  "id": "destitute",
+  "type": null,
+  "gender": null,
+  "label": "destitute",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "devanti": {
+  "id": "devanti",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Tēvanti",
+  "names": [
+   "தேவந்தி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "dharmadatta": {
+  "id": "dharmadatta",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Tarumatattaṉ",
+  "names": [
+   "தரும\\s*தத்த"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "dharmasavakan": {
+  "id": "dharmasavakan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Tarumacāvakaṉ",
+  "names": [
+   "தருமசாவக"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "dove": {
+  "id": "dove",
+  "type": null,
+  "gender": null,
+  "label": "dove",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "drunk_guard": {
+  "id": "drunk_guard",
+  "type": null,
+  "gender": null,
+  "label": "drunk guard",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "drunkard": {
+  "id": "drunkard",
+  "type": null,
+  "gender": null,
+  "label": "drunkard",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "drunkards": {
+  "id": "drunkards",
+  "type": null,
+  "gender": null,
+  "label": "drunkards",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "enemy_lands": {
+  "id": "enemy_lands",
+  "type": null,
+  "gender": null,
+  "label": "enemy lands",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "envoys": {
+  "id": "envoys",
+  "type": null,
+  "gender": null,
+  "label": "envoys",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ettikumaran": {
+  "id": "ettikumaran",
+  "type": null,
+  "gender": null,
+  "label": "ettikumaran",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "eyinar": {
+  "id": "eyinar",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "hunters (Eyiṉar)",
+  "names": [
+   "எயினர்",
+   "மறவர்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "false_witness": {
+  "id": "false_witness",
+  "type": null,
+  "gender": null,
+  "label": "false witness",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "false_witness_kin": {
+  "id": "false_witness_kin",
+  "type": null,
+  "gender": null,
+  "label": "false witness kin",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "false_witness_mother": {
+  "id": "false_witness_mother",
+  "type": null,
+  "gender": null,
+  "label": "false witness mother",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "famine_brahmin": {
+  "id": "famine_brahmin",
+  "type": null,
+  "gender": null,
+  "label": "famine brahmin",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "famine_victims": {
+  "id": "famine_victims",
+  "type": null,
+  "gender": null,
+  "label": "famine victims",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "forest_deity": {
+  "id": "forest_deity",
+  "type": null,
+  "gender": null,
+  "label": "forest deity",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "four_bhutas": {
+  "id": "four_bhutas",
+  "type": null,
+  "gender": null,
+  "label": "four bhutas",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "future_carers": {
+  "id": "future_carers",
+  "type": null,
+  "gender": null,
+  "label": "future carers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ganga": {
+  "id": "ganga",
+  "type": null,
+  "gender": null,
+  "label": "ganga",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "gift_seekers": {
+  "id": "gift_seekers",
+  "type": null,
+  "gender": null,
+  "label": "gift seekers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "gods": {
+  "id": "gods",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the gods",
+  "names": [
+   "தேவர்(?!\\s*கோ)",
+   "விண்ணவர்",
+   "அமரர்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "goldsmiths": {
+  "id": "goldsmiths",
+  "type": null,
+  "gender": null,
+  "label": "goldsmiths",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "gotami": {
+  "id": "gotami",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kōtamai",
+  "names": [
+   "கோதமை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "guests": {
+  "id": "guests",
+  "type": null,
+  "gender": null,
+  "label": "guests",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "hired_youth": {
+  "id": "hired_youth",
+  "type": null,
+  "gender": null,
+  "label": "hired youth",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "hungry_poor": {
+  "id": "hungry_poor",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the hungry and destitute",
+  "names": [
+   "பசிப்\\s*பிணி",
+   "பசி\\s*நோய்\\s*உற்றோர்",
+   "ஆற்றா\\s*மாக்கள்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "hunter": {
+  "id": "hunter",
+  "type": null,
+  "gender": null,
+  "label": "hunter",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "idavayam": {
+  "id": "idavayam",
+  "type": null,
+  "gender": null,
+  "label": "idavayam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "idavayam_citizens": {
+  "id": "idavayam_citizens",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "idavayam citizens",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ilambuti": {
+  "id": "ilambuti",
+  "type": null,
+  "gender": null,
+  "label": "ilambuti",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ilanci_manram": {
+  "id": "ilanci_manram",
+  "type": null,
+  "gender": null,
+  "label": "ilanci manram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ilango": {
+  "id": "ilango",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Iḷaṅkō Aṭikaḷ",
+  "names": [
+   "இளங்கோ"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [
+   "ilankilli"
+  ]
+ },
+ "ilankilli": {
+  "id": "ilankilli",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Iḷaṅkiḷḷi",
+  "names": [
+   "இளங்\\s*கிள்ளி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "ilanko_ventan": {
+  "id": "ilanko_ventan",
+  "type": null,
+  "gender": null,
+  "label": "ilanko ventan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "imayam": {
+  "id": "imayam",
+  "type": null,
+  "gender": null,
+  "label": "imayam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "imayam_king": {
+  "id": "imayam_king",
+  "type": null,
+  "gender": null,
+  "label": "imayam king",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "indra": {
+  "id": "indra",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "Indra",
+  "names": [
+   "இந்திர(ன|ற்|னு|ர்)"
+  ],
+  "epithets": [
+   {
+    "pattern": "ஆயிரம்\\s*கண்ணோ"
+   },
+   {
+    "pattern": "தேவர்\\s*கோ(ன|மா)"
+   },
+   {
+    "pattern": "வானவர்\\s*தலைவ",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "வாசவ"
+   },
+   {
+    "pattern": "வானவன்",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    },
+    "note": "Indra in MAN"
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "indra_festival"
+  ]
+ },
+ "indra_festival": {
+  "id": "indra_festival",
+  "type": null,
+  "gender": null,
+  "label": "indra festival",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "infant": {
+  "id": "infant",
+  "type": null,
+  "gender": null,
+  "label": "infant",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "jain_ascetic": {
+  "id": "jain_ascetic",
+  "type": null,
+  "gender": null,
+  "label": "jain ascetic",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "jain_monks": {
+  "id": "jain_monks",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "jain monks",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "jain_vadi": {
+  "id": "jain_vadi",
+  "type": null,
+  "gender": null,
+  "label": "jain vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "janamitran": {
+  "id": "janamitran",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Caṉamittiraṉ",
+  "names": [
+   "சனமித்திர"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kakantan": {
+  "id": "kakantan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Kākantaṉ",
+  "names": [
+   "காகந்த"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kakantan_son": {
+  "id": "kakantan_son",
+  "type": null,
+  "gender": null,
+  "label": "kakantan son",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kakantan_son2": {
+  "id": "kakantan_son2",
+  "type": null,
+  "gender": null,
+  "label": "kakantan son2",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kanaka_vijaya": {
+  "id": "kanaka_vijaya",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "Kaṉakaṉ and Vijayaṉ",
+  "names": [
+   "கனக\\s*விசய",
+   "கனகனும்\\s*விசயனும்"
+  ],
+  "epithets": [],
+  "members": [
+   "kanaka",
+   "vijaya"
+  ],
+  "distinct_from": []
+ },
+ "kanal": {
+  "id": "kanal",
+  "type": null,
+  "gender": null,
+  "label": "kanal",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kanam": {
+  "id": "kanam",
+  "type": null,
+  "gender": null,
+  "label": "kanam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kanchanan": {
+  "id": "kanchanan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Kāñcaṉaṉ",
+  "names": [
+   "காஞ்சன"
+  ],
+  "epithets": [
+   {
+    "pattern": "விஞ்சைய",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      20,
+      22
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "kanchi": {
+  "id": "kanchi",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Kāñci",
+  "names": [
+   "காஞ்சி",
+   "கச்சி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kanchi_people": {
+  "id": "kanchi_people",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "kanchi people",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kanchukan": {
+  "id": "kanchukan",
+  "type": null,
+  "gender": null,
+  "label": "kanchukan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kannaki": {
+  "id": "kannaki",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kaṇṇaki",
+  "names": [
+   "கண்ணகி"
+  ],
+  "epithets": [
+   {
+    "pattern": "பத்தினி(?!த்?\\s*கோட்ட|க்\\s*கோட்ட)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      24,
+      30
+     ]
+    },
+    "note": "Pattini, after deification"
+   },
+   {
+    "pattern": "மா\\s*பத்தினி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "கற்புக்\\s*கடவுள்",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      25,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "ஒரு\\s*மா\\s*மணி",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "kannaki_mother"
+  ]
+ },
+ "kannaki_companions": {
+  "id": "kannaki_companions",
+  "type": null,
+  "gender": null,
+  "label": "kannaki companions",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kannaki_maid": {
+  "id": "kannaki_maid",
+  "type": null,
+  "gender": null,
+  "label": "kannaki maid",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kannaki_mother": {
+  "id": "kannaki_mother",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kaṇṇaki's mother",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kannaki_temple": {
+  "id": "kannaki_temple",
+  "type": null,
+  "gender": null,
+  "label": "kannaki temple",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kantan": {
+  "id": "kantan",
+  "type": null,
+  "gender": null,
+  "label": "kantan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kantirpavai": {
+  "id": "kantirpavai",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "Kantiṟpāvai",
+  "names": [
+   "கந்திற்\\s*பாவை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "karikalan": {
+  "id": "karikalan",
+  "type": null,
+  "gender": null,
+  "label": "karikalan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "karttikai": {
+  "id": "karttikai",
+  "type": null,
+  "gender": null,
+  "label": "karttikai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kausikan": {
+  "id": "kausikan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Kaucikaṉ (MAN 5)",
+  "names": [
+   "கௌசிக"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kaval_bhutam": {
+  "id": "kaval_bhutam",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "the guardian Bhūta of Pukār",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [
+   "bhuta_catukkam"
+  ]
+ },
+ "kavalar": {
+  "id": "kavalar",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the guards",
+  "names": [
+   "காவலர்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kaviri": {
+  "id": "kaviri",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Kāviri river",
+  "names": [
+   "காவிரி(?!ப்\\s*(பூம்\\s*)?பட்டின)(?!ப்\\s*படப்பை)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kavunti": {
+  "id": "kavunti",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kavunti Aṭikaḷ",
+  "names": [
+   "கவுந்தி"
+  ],
+  "epithets": [
+   {
+    "pattern": "மா\\s*தவத்\\s*தாட்டி",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      10,
+      15
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "kayacandikai": {
+  "id": "kayacandikai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kāyacaṇṭikai",
+  "names": [
+   "காயசண்டிகை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kayavaku": {
+  "id": "kayavaku",
+  "type": null,
+  "gender": null,
+  "label": "kayavaku",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "keeranthai_wife": {
+  "id": "keeranthai_wife",
+  "type": null,
+  "gender": null,
+  "label": "keeranthai wife",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "killivalavan": {
+  "id": "killivalavan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Kiḷḷivaḷavaṉ (Cilappatikāram)",
+  "names": [],
+  "epithets": [
+   {
+    "pattern": "கிள்ளி\\s*வளவ",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "நெடு\\s*முடிக்?\\s*கிள்ளி",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "mavankilli",
+   "ilankilli"
+  ]
+ },
+ "kk_elders": {
+  "id": "kk_elders",
+  "type": null,
+  "gender": null,
+  "label": "kk elders",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kooni": {
+  "id": "kooni",
+  "type": null,
+  "gender": null,
+  "label": "kooni",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "koperundevi": {
+  "id": "koperundevi",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kōpperuntēvi",
+  "names": [
+   "கோப்பெருந்\\s*தேவி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "korravai": {
+  "id": "korravai",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "Koṟṟavai",
+  "names": [
+   "கொற்றவை",
+   "ஐயை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kosikan": {
+  "id": "kosikan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Kōcikaṉ (SIL 13)",
+  "names": [
+   "கோசிக"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kovalan": {
+  "id": "kovalan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Kōvalaṉ",
+  "names": [
+   "கோவல(?!ர்|ர)"
+  ],
+  "epithets": [
+   {
+    "pattern": "மாசாத்துவான்\\s*மகன்",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "கொடை\\s*கெழு\\s*தாதை",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      26,
+      26
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "kovalan_ancestor",
+   "aycciyar"
+  ]
+ },
+ "kovalan_ancestor": {
+  "id": "kovalan_ancestor",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "the elder Kōvalaṉ (ancestor)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kovalan_kannaki": {
+  "id": "kovalan_kannaki",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "Kōvalaṉ and Kaṇṇaki",
+  "names": [],
+  "epithets": [],
+  "members": [
+   "kovalan",
+   "kannaki"
+  ],
+  "distinct_from": []
+ },
+ "kovalan_kin": {
+  "id": "kovalan_kin",
+  "type": null,
+  "gender": null,
+  "label": "kovalan kin",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "kovalan_mother": {
+  "id": "kovalan_mother",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Kōvalaṉ's mother",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kovalan_parents": {
+  "id": "kovalan_parents",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "Kōvalaṉ's parents",
+  "names": [],
+  "epithets": [],
+  "members": [
+   "masattuvan",
+   "kovalan_mother"
+  ],
+  "distinct_from": []
+ },
+ "kuravar": {
+  "id": "kuravar",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "hill people (Kuravar)",
+  "names": [
+   "குறவர்",
+   "குன்றக்\\s*குரவ"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "kurumakan": {
+  "id": "kurumakan",
+  "type": null,
+  "gender": null,
+  "label": "kurumakan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "lotus_seat_shrine": {
+  "id": "lotus_seat_shrine",
+  "type": null,
+  "gender": null,
+  "label": "lotus seat shrine",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "mad_elephant": {
+  "id": "mad_elephant",
+  "type": "ANIMAL",
+  "gender": "n",
+  "label": "a rogue elephant",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "madalan": {
+  "id": "madalan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Māṭalaṉ",
+  "names": [
+   "மாடல"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [
+   "madalan_brahmin"
+  ]
+ },
+ "madalan_brahmin": {
+  "id": "madalan_brahmin",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "the Brahmin from Māṅkāṭu (SIL 11)",
+  "names": [],
+  "epithets": [
+   {
+    "pattern": "மாங்காட்டு\\s*மறைய",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      11
+     ]
+    }
+   },
+   {
+    "pattern": "மறையோ(ன|ற்)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      11
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "madari": {
+  "id": "madari",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Mātari",
+  "names": [
+   "மாதரி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "madhavi": {
+  "id": "madhavi",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Mātavi",
+  "names": [
+   "மாதவி(?!க்\\s*கொடி|ப்\\s*பந்தர்|ப்\\s*பூ)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [
+   "madhavi_creeper"
+  ]
+ },
+ "madhavi_creeper": {
+  "id": "madhavi_creeper",
+  "type": null,
+  "gender": null,
+  "label": "madhavi creeper",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "madurai": {
+  "id": "madurai",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Madurai",
+  "names": [
+   "மதுரை",
+   "மதுரா(?!பதி)"
+  ],
+  "epithets": [
+   {
+    "pattern": "கூடல்(?!\\s*வேந்த)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "madurai_citizens": {
+  "id": "madurai_citizens",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "madurai citizens",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "madurai_women": {
+  "id": "madurai_women",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "madurai women",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "madurapati": {
+  "id": "madurapati",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "Maturāpati",
+  "names": [
+   "மதுராபதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "malai": {
+  "id": "malai",
+  "type": null,
+  "gender": null,
+  "label": "malai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "malati": {
+  "id": "malati",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Mālati",
+  "names": [
+   "மாலதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "manaykan": {
+  "id": "manaykan",
+  "type": null,
+  "gender": null,
+  "label": "manaykan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "manimekala_deity": {
+  "id": "manimekala_deity",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "goddess Maṇimēkalā",
+  "names": [
+   "மணிமேகலா",
+   "மணிமேகலை\\s*த்?\\s*தெய்வ"
+  ],
+  "epithets": [
+   {
+    "pattern": "மா\\s*பெருந்\\s*தெய்வ",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      6,
+      10
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "manimekalai"
+  ]
+ },
+ "manimekalai": {
+  "id": "manimekalai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Maṇimēkalai",
+  "names": [
+   "மணிமேகலை(?!\\s*த்?\\s*தெய்வ)(?!யா)"
+  ],
+  "epithets": [
+   {
+    "pattern": "மாதவி\\s*(மட\\s*)?மகள்"
+   },
+   {
+    "pattern": "இளங்\\s*கொடி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      3,
+      30
+     ]
+    },
+    "note": "very frequent; also generic 'young creeper'"
+   },
+   {
+    "pattern": "பூங்\\s*கொடி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      3,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "மடக்\\s*கொடி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      3,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "கோவலன்\\s*மடந்தை",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "manimekala_deity"
+  ]
+ },
+ "manipallavam": {
+  "id": "manipallavam",
+  "type": null,
+  "gender": null,
+  "label": "manipallavam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "manmukha": {
+  "id": "manmukha",
+  "type": null,
+  "gender": null,
+  "label": "manmukha",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "mantra": {
+  "id": "mantra",
+  "type": null,
+  "gender": null,
+  "label": "mantra",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "manuneethi_cholan": {
+  "id": "manuneethi_cholan",
+  "type": null,
+  "gender": null,
+  "label": "manuneethi cholan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "manuneethi_son": {
+  "id": "manuneethi_son",
+  "type": null,
+  "gender": null,
+  "label": "manuneethi son",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "mara": {
+  "id": "mara",
+  "type": null,
+  "gender": null,
+  "label": "mara",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "marutavegan": {
+  "id": "marutavegan",
+  "type": null,
+  "gender": null,
+  "label": "marutavegan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "maruti": {
+  "id": "maruti",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Maruti",
+  "names": [
+   "மருதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "masattuvan": {
+  "id": "masattuvan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Mācāttuvāṉ",
+  "names": [
+   "மாசாத்துவா?ன"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "mavankilli": {
+  "id": "mavankilli",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Māvaṇkiḷḷi (Kiḷḷivaḷavaṉ, Neṭumuṭik Kiḷḷi)",
+  "names": [
+   "மாவண்\\s*கிள்ளி"
+  ],
+  "epithets": [
+   {
+    "pattern": "கிள்ளி(?!\\s*வளவ)",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      19,
+      23
+     ]
+    }
+   },
+   {
+    "pattern": "கிள்ளி\\s*வளவ",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   },
+   {
+    "pattern": "நெடு\\s*முடிக்?\\s*கிள்ளி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [],
+  "note": "Identified with Neṭumuṭik Kiḷḷi / Kiḷḷivaḷavaṉ following the expert review"
+ },
+ "mayavan": {
+  "id": "mayavan",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "Māyavaṉ (Viṣṇu)",
+  "names": [
+   "மாயவ",
+   "மாயோ(ன|ன்)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "merchants_nine": {
+  "id": "merchants_nine",
+  "type": null,
+  "gender": null,
+  "label": "merchants nine",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ministers": {
+  "id": "ministers",
+  "type": null,
+  "gender": null,
+  "label": "ministers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "monkey": {
+  "id": "monkey",
+  "type": null,
+  "gender": null,
+  "label": "monkey",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "munivar": {
+  "id": "munivar",
+  "type": null,
+  "gender": null,
+  "label": "munivar",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "murasu_drummer": {
+  "id": "murasu_drummer",
+  "type": null,
+  "gender": null,
+  "label": "murasu drummer",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "murugan": {
+  "id": "murugan",
+  "type": null,
+  "gender": null,
+  "label": "murugan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "musukundan": {
+  "id": "musukundan",
+  "type": null,
+  "gender": null,
+  "label": "musukundan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "naga_chief": {
+  "id": "naga_chief",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "the Nāga chief (MAN 16)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "naga_hills": {
+  "id": "naga_hills",
+  "type": null,
+  "gender": null,
+  "label": "naga hills",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "naga_kings": {
+  "id": "naga_kings",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "naga kings",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "naga_people": {
+  "id": "naga_people",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "naga people",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "naga_prince": {
+  "id": "naga_prince",
+  "type": null,
+  "gender": null,
+  "label": "naga prince",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "nala": {
+  "id": "nala",
+  "type": null,
+  "gender": null,
+  "label": "nala",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "narayana": {
+  "id": "narayana",
+  "type": null,
+  "gender": null,
+  "label": "narayana",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "naval_fruit": {
+  "id": "naval_fruit",
+  "type": "OBJECT",
+  "gender": "n",
+  "label": "the nāval fruit",
+  "names": [
+   "நாவல்\\s*கனி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "nedunkal_manram": {
+  "id": "nedunkal_manram",
+  "type": null,
+  "gender": null,
+  "label": "nedunkal manram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "neduvel_kunram": {
+  "id": "neduvel_kunram",
+  "type": null,
+  "gender": null,
+  "label": "neduvel kunram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "neelan": {
+  "id": "neelan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Nīlaṉ (envoy)",
+  "names": [
+   "நீலன்"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "neeli": {
+  "id": "neeli",
+  "type": null,
+  "gender": null,
+  "label": "neeli",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "neighbour_villages": {
+  "id": "neighbour_villages",
+  "type": null,
+  "gender": null,
+  "label": "neighbour villages",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "nilagiri": {
+  "id": "nilagiri",
+  "type": null,
+  "gender": null,
+  "label": "nilagiri",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "nine_kings": {
+  "id": "nine_kings",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "nine kings",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "northern_brahmins": {
+  "id": "northern_brahmins",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "northern brahmins",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "northern_kings": {
+  "id": "northern_kings",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the northern kings",
+  "names": [],
+  "epithets": [],
+  "members": [
+   "kanaka",
+   "vijaya"
+  ],
+  "distinct_from": []
+ },
+ "nurruvar_kannar": {
+  "id": "nurruvar_kannar",
+  "type": null,
+  "gender": null,
+  "label": "nurruvar kannar",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "officials": {
+  "id": "officials",
+  "type": null,
+  "gender": null,
+  "label": "officials",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "old_brahmin": {
+  "id": "old_brahmin",
+  "type": null,
+  "gender": null,
+  "label": "old brahmin",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "palace": {
+  "id": "palace",
+  "type": null,
+  "gender": null,
+  "label": "palace",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "palace_people": {
+  "id": "palace_people",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "palace people",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "panar": {
+  "id": "panar",
+  "type": null,
+  "gender": null,
+  "label": "panar",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "pandiya_nadu": {
+  "id": "pandiya_nadu",
+  "type": null,
+  "gender": null,
+  "label": "pandiya nadu",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "pandiyan": {
+  "id": "pandiyan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Neṭuñceḻiyaṉ (Pāṇṭiyaṉ)",
+  "names": [
+   "நெடுஞ்\\s*செழிய",
+   "(?<!வெற்றிவேற்\\s)(?<!வெற்றிவேல்\\s)செழிய"
+  ],
+  "epithets": [
+   {
+    "pattern": "பாண்டிய(ன|ன்|னை|ற்)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      22
+     ]
+    }
+   },
+   {
+    "pattern": "தென்னவ",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      22
+     ]
+    }
+   },
+   {
+    "pattern": "கூடல்\\s*வேந்த",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      22
+     ]
+    }
+   },
+   {
+    "pattern": "மீனவ",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      11,
+      22
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "vetrivel_celiyan",
+   "pandya_ancestor"
+  ]
+ },
+ "pandya_ancestor": {
+  "id": "pandya_ancestor",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "an earlier Pāṇṭiya king (embedded tales)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "parasaran": {
+  "id": "parasaran",
+  "type": null,
+  "gender": null,
+  "label": "parasaran",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "parattai_pair": {
+  "id": "parattai_pair",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "parattai pair",
+  "names": [],
+  "epithets": [],
+  "members": [
+   "parattai",
+   "parattai_companion"
+  ],
+  "distinct_from": [],
+  "stub": true
+ },
+ "pattini_husband": {
+  "id": "pattini_husband",
+  "type": null,
+  "gender": null,
+  "label": "pattini husband",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "pattini_women": {
+  "id": "pattini_women",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "pattini women",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "pavai_manram": {
+  "id": "pavai_manram",
+  "type": null,
+  "gender": null,
+  "label": "pavai manram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "people": {
+  "id": "people",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "people (generic)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "performers": {
+  "id": "performers",
+  "type": null,
+  "gender": null,
+  "label": "performers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "peymakal": {
+  "id": "peymakal",
+  "type": null,
+  "gender": null,
+  "label": "peymakal",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "pilivalai": {
+  "id": "pilivalai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Pīlivaḷai",
+  "names": [
+   "பீலிவளை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "pleasure_garden": {
+  "id": "pleasure_garden",
+  "type": null,
+  "gender": null,
+  "label": "pleasure garden",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "porkollan": {
+  "id": "porkollan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "the goldsmith",
+  "names": [
+   "பொற்\\s*கொல்ல",
+   "பொற்கொல்ல",
+   "கொல்ல(ன|னை|ன்)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "pothiyil": {
+  "id": "pothiyil",
+  "type": null,
+  "gender": null,
+  "label": "pothiyil",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "poykai": {
+  "id": "poykai",
+  "type": null,
+  "gender": null,
+  "label": "poykai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "prison": {
+  "id": "prison",
+  "type": "INSTITUTION",
+  "gender": "n",
+  "label": "the prison",
+  "names": [
+   "சிறைக்\\s*கோட்ட",
+   "சிறைக்கோட்ட"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "prison_guards": {
+  "id": "prison_guards",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "prison guards",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "prisoners": {
+  "id": "prisoners",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "prisoners",
+  "names": [
+   "சிறையோர்",
+   "சிறைக்\\s*கோட்ட"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "puhar": {
+  "id": "puhar",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Pukār (Kāvirippūmpaṭṭiṉam)",
+  "names": [
+   "புகார்",
+   "பூம்புகார்",
+   "காவிரிப்\\s*(பூம்\\s*)?பட்டின",
+   "பட்டினப்பாக்க"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "puhar_citizens": {
+  "id": "puhar_citizens",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "people of Pukār",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "puhar_street": {
+  "id": "puhar_street",
+  "type": null,
+  "gender": null,
+  "label": "puhar street",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "puhar_warriors": {
+  "id": "puhar_warriors",
+  "type": null,
+  "gender": null,
+  "label": "puhar warriors",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "puhar_women": {
+  "id": "puhar_women",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "puhar women",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "rajamadevi": {
+  "id": "rajamadevi",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Rājamātēvi",
+  "names": [
+   "இராசமாதேவி"
+  ],
+  "epithets": [
+   {
+    "pattern": "மா\\s*பெருந்\\s*தேவி|மாபெருந்தேவி",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      21,
+      24
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "rama": {
+  "id": "rama",
+  "type": null,
+  "gender": null,
+  "label": "rama",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "ravana": {
+  "id": "ravana",
+  "type": null,
+  "gender": null,
+  "label": "ravana",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "reborn_girls": {
+  "id": "reborn_girls",
+  "type": null,
+  "gender": null,
+  "label": "reborn girls",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "replica_manipallavam": {
+  "id": "replica_manipallavam",
+  "type": null,
+  "gender": null,
+  "label": "replica manipallavam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "royal_servants": {
+  "id": "royal_servants",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "royal servants",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "royal_teacher": {
+  "id": "royal_teacher",
+  "type": null,
+  "gender": null,
+  "label": "royal teacher",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sacrificial_cow": {
+  "id": "sacrificial_cow",
+  "type": null,
+  "gender": null,
+  "label": "sacrificial cow",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sadhucakra": {
+  "id": "sadhucakra",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Cātucakkaraṉ",
+  "names": [
+   "சாது\\s*சக்கர"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "sailors": {
+  "id": "sailors",
+  "type": null,
+  "gender": null,
+  "label": "sailors",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "saiva_vadi": {
+  "id": "saiva_vadi",
+  "type": null,
+  "gender": null,
+  "label": "saiva vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sali": {
+  "id": "sali",
+  "type": null,
+  "gender": null,
+  "label": "sali",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "salini": {
+  "id": "salini",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Cāliṉi (oracle)",
+  "names": [
+   "சாலினி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "samaya_debaters": {
+  "id": "samaya_debaters",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "samaya debaters",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sangadharman": {
+  "id": "sangadharman",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Caṅkatarumaṉ",
+  "names": [
+   "சங்க\\s*தரும"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "sangaman": {
+  "id": "sangaman",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Caṅkamaṉ",
+  "names": [
+   "சங்கம(ன|னை|ன்)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "sangaman_wife": {
+  "id": "sangaman_wife",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Nīli (Caṅkamaṉ's wife)",
+  "names": [
+   "நீலி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "sanjayan": {
+  "id": "sanjayan",
+  "type": null,
+  "gender": null,
+  "label": "sanjayan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sankhya_vadi": {
+  "id": "sankhya_vadi",
+  "type": null,
+  "gender": null,
+  "label": "sankhya vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sarngalan": {
+  "id": "sarngalan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Cārṅkalaṉ",
+  "names": [
+   "சார்ங்கல"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "sattan_deity": {
+  "id": "sattan_deity",
+  "type": "DEITY",
+  "gender": "m",
+  "label": "Cāttaṉ (deity)",
+  "names": [],
+  "epithets": [
+   {
+    "pattern": "சாத்த(ன|ற்)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      9,
+      9
+     ]
+    }
+   },
+   {
+    "pattern": "சாத்த(ன|ற்)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      30,
+      30
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "sattan_poet": {
+  "id": "sattan_poet",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Cīttalaic Cāttaṉ (poet)",
+  "names": [
+   "சீத்தலைச்\\s*சாத்த",
+   "தண்டமிழ்\\s*ஆசான்\\s*சாத்த"
+  ],
+  "epithets": [
+   {
+    "pattern": "சாத்த(ன|ற்)",
+    "scope": {
+     "epic": "silappatikaram",
+     "sections": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "pattern": "சாத்த(ன|ற்)",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      0,
+      0
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": [
+   "sattan_deity"
+  ]
+ },
+ "satuvan": {
+  "id": "satuvan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Cātuvaṉ",
+  "names": [
+   "சாதுவ"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "savaka_king": {
+  "id": "savaka_king",
+  "type": null,
+  "gender": null,
+  "label": "savaka king",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "savaka_people": {
+  "id": "savaka_people",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "savaka people",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "savakam": {
+  "id": "savakam",
+  "type": null,
+  "gender": null,
+  "label": "savakam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "savakar": {
+  "id": "savakar",
+  "type": null,
+  "gender": null,
+  "label": "savakar",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sayalan_wife": {
+  "id": "sayalan_wife",
+  "type": null,
+  "gender": null,
+  "label": "sayalan wife",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "scholars": {
+  "id": "scholars",
+  "type": null,
+  "gender": null,
+  "label": "scholars",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sea": {
+  "id": "sea",
+  "type": null,
+  "gender": null,
+  "label": "sea",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "seers": {
+  "id": "seers",
+  "type": null,
+  "gender": null,
+  "label": "seers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "seetha": {
+  "id": "seetha",
+  "type": null,
+  "gender": null,
+  "label": "seetha",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "servants": {
+  "id": "servants",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "servants",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "shipwreck_survivors": {
+  "id": "shipwreck_survivors",
+  "type": null,
+  "gender": null,
+  "label": "shipwreck survivors",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "shipwrecked_people": {
+  "id": "shipwrecked_people",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "shipwrecked people",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sibi": {
+  "id": "sibi",
+  "type": null,
+  "gender": null,
+  "label": "sibi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "silambu": {
+  "id": "silambu",
+  "type": "OBJECT",
+  "gender": "n",
+  "label": "the anklet",
+  "names": [
+   "சிலம்பு",
+   "சிலம்பி(ன|னை)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "singapura_citizens": {
+  "id": "singapura_citizens",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "singapura citizens",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "singapura_king": {
+  "id": "singapura_king",
+  "type": null,
+  "gender": null,
+  "label": "singapura king",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "singapuram": {
+  "id": "singapuram",
+  "type": null,
+  "gender": null,
+  "label": "singapuram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "siva": {
+  "id": "siva",
+  "type": null,
+  "gender": null,
+  "label": "siva",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "spared_innocents": {
+  "id": "spared_innocents",
+  "type": null,
+  "gender": null,
+  "label": "spared innocents",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "supplicants": {
+  "id": "supplicants",
+  "type": null,
+  "gender": null,
+  "label": "supplicants",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "suryan": {
+  "id": "suryan",
+  "type": null,
+  "gender": null,
+  "label": "suryan",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "sutamati": {
+  "id": "sutamati",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Sutamati",
+  "names": [
+   "சுதமதி"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "tarai_veerai": {
+  "id": "tarai_veerai",
+  "type": null,
+  "gender": null,
+  "label": "tarai veerai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "temple_priests": {
+  "id": "temple_priests",
+  "type": null,
+  "gender": null,
+  "label": "temple priests",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "thief": {
+  "id": "thief",
+  "type": null,
+  "gender": null,
+  "label": "thief",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "thieves": {
+  "id": "thieves",
+  "type": null,
+  "gender": null,
+  "label": "thieves",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "three_jewels": {
+  "id": "three_jewels",
+  "type": null,
+  "gender": null,
+  "label": "three jewels",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "tirumal": {
+  "id": "tirumal",
+  "type": null,
+  "gender": null,
+  "label": "tirumal",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "tirumal_kunram": {
+  "id": "tirumal_kunram",
+  "type": null,
+  "gender": null,
+  "label": "tirumal kunram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "tivatilakai": {
+  "id": "tivatilakai",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "Tīvatilakai",
+  "names": [
+   "தீவதிலகை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "travellers": {
+  "id": "travellers",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "travellers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "tuccayan": {
+  "id": "tuccayan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Tuccayaṉ",
+  "names": [
+   "துச்சய"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "udayakumaran": {
+  "id": "udayakumaran",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Udayakumāraṉ",
+  "names": [
+   "உதயகுமர"
+  ],
+  "epithets": [
+   {
+    "pattern": "மன்னவன்\\s*மக(ன|ற்)",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      3,
+      22
+     ]
+    }
+   },
+   {
+    "pattern": "அரசிளங்\\s*குமர",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      3,
+      22
+     ]
+    }
+   },
+   {
+    "pattern": "இளங்கோ(ன|வேந்த)",
+    "scope": {
+     "epic": "manimekalai",
+     "sections": [
+      3,
+      22
+     ]
+    }
+   }
+  ],
+  "members": [],
+  "distinct_from": []
+ },
+ "ulaka_aravi": {
+  "id": "ulaka_aravi",
+  "type": null,
+  "gender": null,
+  "label": "ulaka aravi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "uraiyur": {
+  "id": "uraiyur",
+  "type": null,
+  "gender": null,
+  "label": "uraiyur",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "urvasi": {
+  "id": "urvasi",
+  "type": null,
+  "gender": null,
+  "label": "urvasi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "uvavanam": {
+  "id": "uvavanam",
+  "type": null,
+  "gender": null,
+  "label": "uvavanam",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vada_nadu": {
+  "id": "vada_nadu",
+  "type": null,
+  "gender": null,
+  "label": "vada nadu",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vaisheshika_vadi": {
+  "id": "vaisheshika_vadi",
+  "type": null,
+  "gender": null,
+  "label": "vaisheshika vadi",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vaiyai": {
+  "id": "vaiyai",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Vaiyai river",
+  "names": [
+   "வையை(?!\\s*ய?\\s*தெய்வ)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vanacarini": {
+  "id": "vanacarini",
+  "type": "DEITY",
+  "gender": "f",
+  "label": "the forest goddess",
+  "names": [
+   "வனசாரிணி",
+   "வன\\s*தெய்வ"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vanji": {
+  "id": "vanji",
+  "type": "PLACE",
+  "gender": "n",
+  "label": "Vañci",
+  "names": [
+   "வஞ்சி(?=யுள்|யில்|யின்|\\s*மா\\s*நகர|\\s*மாநகர|\\s*நகர|\\s*மூதூர்|$|\\s)(?!\\s*வேந்த)"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vanji_women": {
+  "id": "vanji_women",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "vanji women",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vanjikon": {
+  "id": "vanjikon",
+  "type": null,
+  "gender": null,
+  "label": "vanjikon",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "varttikan": {
+  "id": "varttikan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Vārttikaṉ",
+  "names": [
+   "வார்த்திக"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vasantamalai": {
+  "id": "vasantamalai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Vacantamālai (SIL)",
+  "names": [
+   "வசந்த\\s*மாலை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vasantavai": {
+  "id": "vasantavai",
+  "type": null,
+  "gender": null,
+  "label": "vasantavai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vayantamalai": {
+  "id": "vayantamalai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Vayantamālai (MAN)",
+  "names": [
+   "வயந்த\\s*மாலை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vayilon": {
+  "id": "vayilon",
+  "type": null,
+  "gender": null,
+  "label": "vayilon",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vedic_brahmins": {
+  "id": "vedic_brahmins",
+  "type": "GROUP",
+  "gender": "pl",
+  "label": "the Vedic Brahmins (MAN 13)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vedic_logician": {
+  "id": "vedic_logician",
+  "type": null,
+  "gender": null,
+  "label": "vedic logician",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vedic_priest": {
+  "id": "vedic_priest",
+  "type": null,
+  "gender": null,
+  "label": "vedic priest",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vedic_priests": {
+  "id": "vedic_priests",
+  "type": null,
+  "gender": null,
+  "label": "vedic priests",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vedic_schools": {
+  "id": "vedic_schools",
+  "type": null,
+  "gender": null,
+  "label": "vedic schools",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "velliday_manram": {
+  "id": "velliday_manram",
+  "type": null,
+  "gender": null,
+  "label": "velliday manram",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "venmal": {
+  "id": "venmal",
+  "type": null,
+  "gender": null,
+  "label": "venmal",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vetrivel_celiyan": {
+  "id": "vetrivel_celiyan",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "Veṟṟivēṟceḻiyaṉ",
+  "names": [
+   "வெற்றிவே[ற்ல்]\\s*செழிய"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vidyadhara": {
+  "id": "vidyadhara",
+  "type": "PERSON",
+  "gender": "m",
+  "label": "a Vidyādhara (SIL 6)",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "vidyadhara_wife": {
+  "id": "vidyadhara_wife",
+  "type": null,
+  "gender": null,
+  "label": "vidyadhara wife",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "villavan_kothai": {
+  "id": "villavan_kothai",
+  "type": null,
+  "gender": null,
+  "label": "villavan kothai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "vindha_kadigai": {
+  "id": "vindha_kadigai",
+  "type": null,
+  "gender": null,
+  "label": "vindha kadigai",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "viruchika_sage": {
+  "id": "viruchika_sage",
+  "type": null,
+  "gender": null,
+  "label": "viruchika sage",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "visakai": {
+  "id": "visakai",
+  "type": "PERSON",
+  "gender": "f",
+  "label": "Vicākai",
+  "names": [
+   "விசாகை"
+  ],
+  "epithets": [],
+  "members": [],
+  "distinct_from": []
+ },
+ "visakai_mother": {
+  "id": "visakai_mother",
+  "type": null,
+  "gender": null,
+  "label": "visakai mother",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "weaver_son": {
+  "id": "weaver_son",
+  "type": null,
+  "gender": null,
+  "label": "weaver son",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "wrongdoers": {
+  "id": "wrongdoers",
+  "type": null,
+  "gender": null,
+  "label": "wrongdoers",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ },
+ "yazh": {
+  "id": "yazh",
+  "type": null,
+  "gender": null,
+  "label": "yazh",
+  "names": [],
+  "epithets": [],
+  "members": [],
+  "distinct_from": [],
+  "stub": true
+ }
+}
