@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/kappiyagraph/event.schema.json",
+  "title": "KāppiyaGraph event record",
+  "description": "One typed, directed, evidence-grounded event. Mirrors kg:Event in kappiyagraph.ttl.",
+  "type": "object",
+  "required": [
+    "event_id",
+    "epic",
+    "section_no",
+    "action",
+    "action_class",
+    "narrative_status",
+    "evidence",
+    "method"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "pattern": "^(SIL|MAN)-\\d{2}-E\\d{3,4}$"
+    },
+    "epic": {
+      "enum": [
+        "silappatikaram",
+        "manimekalai"
+      ]
+    },
+    "section_no": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 30
+    },
+    "action": {
+      "type": "string",
+      "description": "Tamil predicate (lemma or surface) as it appears in the evidence"
+    },
+    "gloss": {
+      "type": "string",
+      "description": "Short English gloss"
+    },
+    "action_class": {
+      "enum": [
+        "FEED",
+        "GIVE_ALMS",
+        "PROTECT",
+        "CONSOLE",
+        "HEAL",
+        "GIVE",
+        "RESCUE_RELEASE",
+        "KILL",
+        "WOUND_STRIKE",
+        "DECEIVE",
+        "FALSE_ACCUSE",
+        "DESTROY_BURN",
+        "IMPRISON",
+        "ABANDON",
+        "CURSE",
+        "WAR_CONQUER",
+        "JUDGE",
+        "PUNISH",
+        "CHALLENGE_VERDICT",
+        "PROVE_TESTIFY",
+        "ACKNOWLEDGE_WRONG",
+        "RETRIBUTION",
+        "TRANSFORM_INSTITUTION",
+        "ESTABLISH",
+        "REQUEST_REFORM",
+        "CONVERT",
+        "SPEAK",
+        "COMMAND",
+        "REQUEST",
+        "LAMENT",
+        "VOW",
+        "TEACH",
+        "DEBATE_QUESTION",
+        "WORSHIP",
+        "RENOUNCE",
+        "MARRY",
+        "SEPARATE",
+        "REUNITE",
+        "PURSUE_ROMANTICALLY",
+        "ACCOMPANY",
+        "PERFORM_ART",
+        "TRAVEL",
+        "PERCEIVE_LEARN",
+        "DIVINE_INTERVENTION",
+        "DIE",
+        "REBIRTH_RECOGNITION",
+        "FORGIVE",
+        "ABDUCT",
+        "BELIEF",
+        "OTHER"
+      ]
+    },
+    "moral_valence": {
+      "enum": [
+        "CARE",
+        "HARM",
+        "JUSTICE",
+        "REFORM",
+        "NONE"
+      ]
+    },
+    "layer": {
+      "enum": [
+        "SOCIAL",
+        "POLITICAL",
+        "MORAL",
+        "PHILOSOPHICAL",
+        "NARRATIVE"
+      ]
+    },
+    "initiator": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Entity id (lexicon) or null if unexpressed/unresolvable"
+    },
+    "target": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "beneficiary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "addressee": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "instrument": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "location": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outcome": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "event_id of the stated outcome"
+    },
+    "speaker": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Entity id of the voice asserting the event; null = narrator"
+    },
+    "narrative_status": {
+      "enum": [
+        "NARRATED_EVENT",
+        "REPORTED_EVENT",
+        "SPEECH_ACT",
+        "BELIEF",
+        "HYPOTHETICAL",
+        "PROPHECY",
+        "DOCTRINAL",
+        "EMBEDDED_PAST",
+        "METAPHORICAL"
+      ]
+    },
+    "polarity": {
+      "enum": [
+        "positive",
+        "negated"
+      ],
+      "default": "positive"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^(SIL|MAN)-\\d{2}-\\d{4}$"
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "method": {
+      "enum": [
+        "lexical-rule",
+        "llm-curated",
+        "human-gold"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

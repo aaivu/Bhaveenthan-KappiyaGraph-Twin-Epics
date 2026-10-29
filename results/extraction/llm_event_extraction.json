@@ -1,0 +1,505 @@
+{
+ "passages": [
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-22-0076",
+   "last": "SIL-22-0100",
+   "gold_events": 0
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-06-0076",
+   "last": "SIL-06-0100",
+   "gold_events": 0
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-03-0076",
+   "last": "SIL-03-0100",
+   "gold_events": 0
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-27-0226",
+   "last": "SIL-27-0250",
+   "gold_events": 1
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-15-0151",
+   "last": "SIL-15-0175",
+   "gold_events": 2
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-01-0026",
+   "last": "SIL-01-0050",
+   "gold_events": 1
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-17-0026",
+   "last": "SIL-17-0050",
+   "gold_events": 1
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-11-0026",
+   "last": "SIL-11-0050",
+   "gold_events": 2
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-04-0051",
+   "last": "SIL-04-0075",
+   "gold_events": 1
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-19-0001",
+   "last": "SIL-19-0025",
+   "gold_events": 4
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-14-0026",
+   "last": "SIL-14-0050",
+   "gold_events": 4
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-30-0076",
+   "last": "SIL-30-0100",
+   "gold_events": 3
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-27-0176",
+   "last": "SIL-27-0200",
+   "gold_events": 2
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-22-0101",
+   "last": "SIL-22-0125",
+   "gold_events": 3
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-29-0051",
+   "last": "SIL-29-0075",
+   "gold_events": 3
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-20-0051",
+   "last": "SIL-20-0075",
+   "gold_events": 8
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-11-0176",
+   "last": "SIL-11-0200",
+   "gold_events": 7
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-30-0176",
+   "last": "SIL-30-0200",
+   "gold_events": 7
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-09-0001",
+   "last": "SIL-09-0025",
+   "gold_events": 6
+  },
+  {
+   "epic": "silappatikaram",
+   "first": "SIL-16-0001",
+   "last": "SIL-16-0025",
+   "gold_events": 6
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-29-0101",
+   "last": "MAN-29-0125",
+   "gold_events": 0
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-29-0126",
+   "last": "MAN-29-0150",
+   "gold_events": 0
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-30-0201",
+   "last": "MAN-30-0225",
+   "gold_events": 0
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-12-0001",
+   "last": "MAN-12-0025",
+   "gold_events": 2
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-19-0001",
+   "last": "MAN-19-0025",
+   "gold_events": 2
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-03-0026",
+   "last": "MAN-03-0050",
+   "gold_events": 3
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-27-0201",
+   "last": "MAN-27-0225",
+   "gold_events": 1
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-27-0176",
+   "last": "MAN-27-0200",
+   "gold_events": 1
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-02-0001",
+   "last": "MAN-02-0025",
+   "gold_events": 2
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-03-0001",
+   "last": "MAN-03-0025",
+   "gold_events": 4
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-28-0101",
+   "last": "MAN-28-0125",
+   "gold_events": 3
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-18-0026",
+   "last": "MAN-18-0050",
+   "gold_events": 3
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-16-0051",
+   "last": "MAN-16-0075",
+   "gold_events": 3
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-10-0051",
+   "last": "MAN-10-0075",
+   "gold_events": 4
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-17-0026",
+   "last": "MAN-17-0050",
+   "gold_events": 3
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-11-0076",
+   "last": "MAN-11-0100",
+   "gold_events": 5
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-24-0076",
+   "last": "MAN-24-0100",
+   "gold_events": 5
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-26-0026",
+   "last": "MAN-26-0050",
+   "gold_events": 9
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-25-0101",
+   "last": "MAN-25-0125",
+   "gold_events": 6
+  },
+  {
+   "epic": "manimekalai",
+   "first": "MAN-12-0026",
+   "last": "MAN-12-0050",
+   "gold_events": 5
+  }
+ ],
+ "rule_cue_lexicon": {
+  "relaxed": {
+   "P": 0.306,
+   "R": 0.516,
+   "F1": 0.384
+  },
+  "strict": {
+   "P": 0.0,
+   "R": 0.0,
+   "F1": 0
+  },
+  "n_pred": 206,
+  "n_gold": 122,
+  "field_accuracy_on_relaxed_matches": {
+   "action_type": 0.444,
+   "initiator": 0.079,
+   "target_or_beneficiary": 0.429,
+   "status": 0.19,
+   "enacted_vs_discussed": 0.841,
+   "exact_record": 0.0,
+   "n": 63
+  },
+  "recall_by": {
+   "category:CARE": {
+    "recall": 0.154,
+    "n": 26
+   },
+   "category:HARM": {
+    "recall": 0.556,
+    "n": 18
+   },
+   "category:JUSTICE": {
+    "recall": 0.333,
+    "n": 12
+   },
+   "category:NONE": {
+    "recall": 0.682,
+    "n": 66
+   },
+   "epic:manimekalai": {
+    "recall": 0.623,
+    "n": 61
+   },
+   "epic:silappatikaram": {
+    "recall": 0.41,
+    "n": 61
+   },
+   "initiator:explicit": {
+    "recall": 0.64,
+    "n": 25
+   },
+   "initiator:implicit": {
+    "recall": 0.485,
+    "n": 97
+   },
+   "status:BELIEF": {
+    "recall": 0.5,
+    "n": 2
+   },
+   "status:DOCTRINAL": {
+    "recall": 0.5,
+    "n": 14
+   },
+   "status:EMBEDDED_PAST": {
+    "recall": 0.618,
+    "n": 34
+   },
+   "status:HYPOTHETICAL": {
+    "recall": 0.25,
+    "n": 4
+   },
+   "status:NARRATED_EVENT": {
+    "recall": 0.6,
+    "n": 20
+   },
+   "status:PROPHECY": {
+    "recall": 0.5,
+    "n": 2
+   },
+   "status:REPORTED_EVENT": {
+    "recall": 0.167,
+    "n": 6
+   },
+   "status:SPEECH_ACT": {
+    "recall": 0.475,
+    "n": 40
+   }
+  },
+  "precision_by_epic": {
+   "epic:silappatikaram": 0.294,
+   "epic:manimekalai": 0.314
+  },
+  "unmatched_predictions_by_category": {
+   "silappatikaram": {
+    "NONE": 26,
+    "CARE": 7,
+    "HARM": 23,
+    "JUSTICE": 2,
+    "REFORM": 2
+   },
+   "manimekalai": {
+    "JUSTICE": 5,
+    "CARE": 16,
+    "NONE": 46,
+    "REFORM": 1,
+    "HARM": 15
+   }
+  },
+  "gold_moral_in_sample": {
+   "silappatikaram": {
+    "CARE": 15,
+    "JUSTICE": 8,
+    "HARM": 7
+   },
+   "manimekalai": {
+    "CARE": 11,
+    "HARM": 11,
+    "JUSTICE": 4
+   }
+  }
+ },
+ "sonnet+lexicon": {
+  "relaxed": {
+   "P": 0.279,
+   "R": 0.738,
+   "F1": 0.404
+  },
+  "strict": {
+   "P": 0.146,
+   "R": 0.385,
+   "F1": 0.211
+  },
+  "n_pred": 323,
+  "n_gold": 122,
+  "field_accuracy_on_relaxed_matches": {
+   "action_type": 0.756,
+   "initiator": 0.689,
+   "target_or_beneficiary": 0.511,
+   "status": 0.633,
+   "enacted_vs_discussed": 0.933,
+   "exact_record": 0.422,
+   "n": 90
+  },
+  "recall_by": {
+   "category:CARE": {
+    "recall": 0.615,
+    "n": 26
+   },
+   "category:HARM": {
+    "recall": 0.5,
+    "n": 18
+   },
+   "category:JUSTICE": {
+    "recall": 0.25,
+    "n": 12
+   },
+   "category:NONE": {
+    "recall": 0.939,
+    "n": 66
+   },
+   "epic:manimekalai": {
+    "recall": 0.787,
+    "n": 61
+   },
+   "epic:silappatikaram": {
+    "recall": 0.689,
+    "n": 61
+   },
+   "initiator:explicit": {
+    "recall": 0.88,
+    "n": 25
+   },
+   "initiator:implicit": {
+    "recall": 0.701,
+    "n": 97
+   },
+   "status:BELIEF": {
+    "recall": 1.0,
+    "n": 2
+   },
+   "status:DOCTRINAL": {
+    "recall": 0.429,
+    "n": 14
+   },
+   "status:EMBEDDED_PAST": {
+    "recall": 0.882,
+    "n": 34
+   },
+   "status:HYPOTHETICAL": {
+    "recall": 0.25,
+    "n": 4
+   },
+   "status:NARRATED_EVENT": {
+    "recall": 0.9,
+    "n": 20
+   },
+   "status:PROPHECY": {
+    "recall": 1.0,
+    "n": 2
+   },
+   "status:REPORTED_EVENT": {
+    "recall": 0.833,
+    "n": 6
+   },
+   "status:SPEECH_ACT": {
+    "recall": 0.65,
+    "n": 40
+   }
+  },
+  "precision_by_epic": {
+   "epic:silappatikaram": 0.247,
+   "epic:manimekalai": 0.314
+  },
+  "unmatched_predictions_by_category": {
+   "silappatikaram": {
+    "NONE": 114,
+    "CARE": 7,
+    "HARM": 7
+   },
+   "manimekalai": {
+    "NONE": 99,
+    "HARM": 2,
+    "CARE": 2,
+    "REFORM": 1,
+    "JUSTICE": 1
+   }
+  },
+  "gold_moral_in_sample": {
+   "silappatikaram": {
+    "CARE": 15,
+    "JUSTICE": 8,
+    "HARM": 7
+   },
+   "manimekalai": {
+    "CARE": 11,
+    "HARM": 11,
+    "JUSTICE": 4
+   }
+  },
+  "cost": {
+   "calls": 40,
+   "usd": 2.25,
+   "seconds": 545.8,
+   "output_tokens": 67193,
+   "failed": 0
+  }
+ },
+ "candidate_omission_rate_by_category": {
+  "silappatikaram": {
+   "CARE": 0.467,
+   "HARM": 1.0,
+   "JUSTICE": 0.0,
+   "REFORM": 0.0
+  },
+  "manimekalai": {
+   "CARE": 0.182,
+   "HARM": 0.182,
+   "JUSTICE": 0.25,
+   "REFORM": 0.0
+  }
+ }
+}

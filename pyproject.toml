@@ -1,0 +1,20 @@
+[project]
+name = "kappiyagraph"
+version = "1.0.0"
+description = "KappiyaGraph: moral events of the Tamil twin epics, separating deed from discourse"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.20", "networkx>=3.2", "numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "pillow>=10.0", "openpyxl>=3.1"]
+
+[tool.ruff]
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "B", "I", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# question and lexicon tables are data; long lines keep one record per line
+"src/kappiyagraph/expert_questions.py" = ["E501"]
+"scripts/build_lexicon.py" = ["E501"]
+"src/kappiyagraph/events.py" = ["E501"]  # cue tables
+"src/kappiyagraph/plotting.py" = ["E501"]  # label tables

@@ -1,0 +1,36 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+19|19-0001,19-0002,19-0003,19-0004,19-0007,19-0008|கள்வனோ அல்லன் கணவன்|holding one anklet, Kannaki tells the chaste women of the unjust king's city that her husband was no thief but was killed for her anklet|PROVE_TESTIFY|kannaki|kovalan|kovalan|madurai_women|SPEECH_ACT||0.95
+19|19-0009,19-0010,19-0011,19-0012,19-0013,19-0014|காதற் கணவனைக் காண்பனே|she vows to see her husband before these women and hear a good word from him, or let them scorn her|VOW|kannaki|kovalan||madurai_women|SPEECH_ACT|conditional vow|0.85
+19|19-0015,19-0016,19-0017,19-0018,19-0019,19-0020,19-0021,19-0022|வளையாத செங்கோல் வளைந்த திதுவென்கொல்|the people of Madurai, distraught at her grief, ask how the unbending sceptre has bent and the Pandya's glory been ruined|CHALLENGE_VERDICT|madurai_citizens|pandiyan|||SPEECH_ACT|public condemnation|0.8
+19|19-0023,19-0024,19-0025,19-0026|வம்பப் பெருந்தெய்வம் வந்த திதுவென்கொல்|they wonder whether a new great goddess has come for their sake|WORSHIP|madurai_citizens|kannaki|||SPEECH_ACT||0.65
+19|19-0028,19-0029,19-0030|கணவனைத் தாங்காட்ட|the crowd, which spreads blame on the king, shows Kannaki her husband's body; she sees him but he cannot see her|OTHER|madurai_citizens|kovalan||kannaki|NARRATED_EVENT||0.85
+19|19-0031,19-0032,19-0033,19-0034|பூங்கொடியாள் பூசலிட ஒல்லென் ஒலிபடைத்த தூர்|at dusk she cries out and the city resounds|LAMENT|kannaki||||NARRATED_EVENT||0.9
+19|19-0035,19-0036,19-0037,19-0038|கண்டாள் அவன்றன்னை|she finds him lying in his blood and embraces him|LAMENT|kannaki|kovalan|||NARRATED_EVENT||0.9
+19|19-0045,19-0046,19-0049,19-0050|பார்மிகு பழிதூற்றப் பாண்டியன் தவறிழைப்ப|over the body she laments that the Pandya erred while the world slandered|CHALLENGE_VERDICT|kannaki|pandiyan||kovalan|SPEECH_ACT||0.9
+19|19-0051,19-0054,19-0057,19-0058,19-0059|தெய்வமும் உண்டுகொல்|she asks whether there are chaste women, worthy men or any god in the city where the king failed|DEBATE_QUESTION|kannaki|madurai|||SPEECH_ACT||0.85
+19|19-0060,19-0061,19-0062,19-0063|நின்றான் எழுந்து கண்ணீர்கை யான்மாற்ற|as she embraces him he rises and wipes her tears|CONSOLE|kovalan||kannaki|kannaki|NARRATED_EVENT|apparition after death|0.8
+19|19-0064,19-0065,19-0066,19-0067|இருந்தைக்க எனப்போனான் பல்லமரர் குழாத்துளான்|she clasps his feet; he rises whole, tells her to stay, and departs among the gods|DIVINE_INTERVENTION|kovalan|kannaki||kannaki|NARRATED_EVENT|apparition after death|0.85
+19|19-0068,19-0069|மாயங்கொல் மருட்டியதோர் தெய்வங்கொல்|she wonders whether it was illusion or a deluding god|BELIEF|kannaki|kovalan|||BELIEF||0.8
+19|19-0070,19-0071|காய்சினந் தணிந்தன்றிக் கணவனைக் கைகூடேன் தீவேந்தன் தனைக்கண்டு திறங்கேட்பல்|she vows not to rejoin her husband until her burning anger is quenched, and to confront the evil king|VOW|kannaki|pandiyan|||SPEECH_ACT||0.95
+19|19-0072,19-0073,19-0074,19-0075|சென்றால் அரசன் செழுங்கோயில் வாயில்முன்|recalling her evil dream and wiping her tears, she goes to the palace gate|TRAVEL|kannaki|palace|||NARRATED_EVENT||0.95
+20|20-0002,20-0003,20-0004,20-0005,20-0006,20-0007,20-0013,20-0014,20-0015|வருவதோர் துன்பமுண்டு|the queen has dreamt that the sceptre and umbrella fall, the gate bell trembles, darkness swallows the sun: a calamity is coming|OTHER||pandiyan|||PROPHECY|koperundevi|0.9
+20|20-0016|மன்னவற் கியாம் உரைத்துமென|the queen resolves to tell the king|SPEAK|koperundevi|||pandiyan|SPEECH_ACT||0.85
+20|20-0029,20-0030,20-0031,20-0032,20-0033,20-0034|தன் தீக்கனாத் திறமுரைப்ப|escorted by her retinue, the queen tells her evil dream to the king on his lion throne|SPEAK|koperundevi|||pandiyan|SPEECH_ACT||0.9
+20|20-0035,20-0036,20-0037|இறைமுறை பிழைத்தோன் வாயிலோயே|Kannaki addresses the gatekeeper of the king whose mind has lost wisdom and who erred in his rule|CHALLENGE_VERDICT|kannaki|pandiyan||vayilon|SPEECH_ACT||0.9
+20|20-0038,20-0039,20-0040|அறிவிப் பாயே|she tells him to announce a widow holding one anklet at the gate|REQUEST|kannaki|||vayilon|SPEECH_ACT||0.9
+20|20-0041,20-0045,20-0047,20-0051,20-0052,20-0053,20-0054|கணவனை இழந்தாள் கடையகத் தாளே|the gatekeeper hails the king and announces a furious woman, neither Korravai nor Kali, who has lost her husband|SPEAK|vayilon|kannaki||pandiyan|SPEECH_ACT||0.9
+20|20-0056,20-0057,20-0058|வருக மற்றவள் தருக ஈங்கென|the king orders her brought in and she approaches him|COMMAND|pandiyan|kannaki||vayilon|SPEECH_ACT||0.9
+20|20-0059,20-0060|யாரை யோநீ மடக்கொடி யோய்|the king asks who she is, coming before him in tears|DEBATE_QUESTION|pandiyan|||kannaki|SPEECH_ACT||0.95
+20|20-0061|தேரா மன்னா செப்புவ துடையேன்|she addresses him as "king who does not inquire" and says she has something to say|CHALLENGE_VERDICT|kannaki|pandiyan||pandiyan|SPEECH_ACT||0.98
+20|20-0062,20-0063|புள்ளுறு புன்கண் தீர்த்தோன்|she recalls the Chola king Sibi, who relieved a dove's distress|PROTECT|sibi|dove|dove||EMBEDDED_PAST|kannaki|0.85
+20|20-0064,20-0065,20-0066|அரும்பெறற் புதல்வனை ஆழியின் மடித்தோன்|and the Chola king who, moved by a cow's tears at his gate bell, crushed his own son under his chariot wheel|PUNISH|manuneethi_cholan|manuneethi_son|cow||EMBEDDED_PAST|kannaki|0.85
+20|20-0067,20-0068,20-0069,20-0070,20-0071,20-0072,20-0073,20-0074|கொலைக்களப் பட்ட கோவலன் மனைவி கண்ணகி யென்பதென் பெயரே|she declares she is Kannaki, wife of Kovalan of Puhar, son of Masattuvan, who came to sell her anklet and was killed|PROVE_TESTIFY|kannaki|kovalan|kovalan|pandiyan|SPEECH_ACT||0.98
+20|20-0074,20-0075,20-0076|கள்வனைக் கோறல் கடுங்கோ லன்று வெள்வேற் கொற்றங் காண்|the king replies that killing a thief is not tyranny but royal justice|JUDGE|pandiyan|kovalan||kannaki|SPEECH_ACT|defends verdict|0.95
+20|20-0076,20-0077,20-0078|என்காற் பொற்சிலம்பு மணியுடை அரியே|she says her anklet holds gems|PROVE_TESTIFY|kannaki|silambu||pandiyan|SPEECH_ACT||0.95
+20|20-0079,20-0080,20-0081|யாமுடைச் சிலம்பு முத்துடை அரியே தருகெனத் தந்து|the king says the queen's anklet holds pearls and has the seized anklet brought before her|COMMAND|pandiyan|silambu||attendants|SPEECH_ACT||0.9
+20|20-0082,20-0083|கண்ணகி அணிமணிக் காற்சிலம் புடைப்ப மன்னவன் வாய்முதல் தெறித்தது மணியே|Kannaki breaks the anklet and a gem flies to the king's mouth|PROVE_TESTIFY|kannaki|pandiyan||pandiyan|NARRATED_EVENT|decisive proof|0.98
+20|20-0083,20-0084,20-0085,20-0086|யானோ அரசன் யானே கள்வன்|seeing the gem, with lowered umbrella and faltering sceptre, the king says: am I a king, I who heeded the goldsmith? I am the thief|ACKNOWLEDGE_WRONG|pandiyan|kovalan||kannaki|SPEECH_ACT||0.99
+20|20-0087,20-0088|என்முதற் பிழைத்தது கெடுகவென் ஆயுளென|he says the guarding of the southern land first failed through him, and pronounces: let my life end|PUNISH|pandiyan|pandiyan|||SPEECH_ACT|self-sentence|0.85
+20|20-0089|மன்னவன் மயங்கிவீழ்ந் தனனே|the king faints and falls dead|DIE|pandiyan||||NARRATED_EVENT||0.98
+20|20-0090,20-0091,20-0092|கணவனை இழந்தோர்க்குக் காட்டுவ தில்லென்று இணையடி தொழுதுவீழ்ந் தனளே|the queen, trembling, says there is nothing to show one who has lost her husband, bows at his feet and falls dead|DIE|koperundevi||||NARRATED_EVENT||0.9
+20|20-0093,20-0094|அல்லவை செய்தார்க் கறங்கூற்ற மாமென்னும்|the closing verse: as the wise say, dharma becomes death to wrongdoers|RETRIBUTION||pandiyan|||DOCTRINAL||0.8

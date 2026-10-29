@@ -1,0 +1,817 @@
+{
+ "reference": {
+  "file": "annotation/reference_pilot_adjudicated.jsonl",
+  "n_lines": 100,
+  "n_mentions": 67,
+  "by_kind": {
+   "ZERO": 8,
+   "NAME": 13,
+   "GENERIC": 10,
+   "EPITHET": 31,
+   "PRONOUN": 5
+  },
+  "status": "expert-adjudicated"
+ },
+ "conditions": {
+  "lexical-names": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 38,
+   "precision": 1.0,
+   "recall": 0.136,
+   "f1": 0.24,
+   "precision_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall_ci95": [
+    0.049,
+    0.231
+   ],
+   "f1_ci95": [
+    0.093,
+    0.375
+   ],
+   "recall_by_kind": {
+    "EPITHET": {
+     "recall": 0.0,
+     "n": 31
+    },
+    "NAME": {
+     "recall": 0.462,
+     "n": 13
+    }
+   },
+   "errors": [
+    {
+     "uid": "SIL-12-0158",
+     "type": "FN",
+     "entity": "gods"
+    },
+    {
+     "uid": "SIL-12-0066",
+     "type": "FN",
+     "entity": "korravai"
+    },
+    {
+     "uid": "SIL-01-0024",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "SIL-11-0023",
+     "type": "FN",
+     "entity": "pandya_dynasty"
+    },
+    {
+     "uid": "SIL-15-0125",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "SIL-15-0125",
+     "type": "FN",
+     "entity": "kovalan"
+    },
+    {
+     "uid": "SIL-30-0178",
+     "type": "FN",
+     "entity": "chenguttuvan"
+    },
+    {
+     "uid": "SIL-07-0025",
+     "type": "FN",
+     "entity": "ganga"
+    },
+    {
+     "uid": "SIL-08-0083",
+     "type": "FN",
+     "entity": "madhavi"
+    },
+    {
+     "uid": "SIL-07-0100",
+     "type": "FN",
+     "entity": "anangu"
+    },
+    {
+     "uid": "SIL-29-0094",
+     "type": "FN",
+     "entity": "madurai"
+    },
+    {
+     "uid": "SIL-29-0094",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-08-0006",
+     "type": "FN",
+     "entity": "kama"
+    },
+    {
+     "uid": "SIL-29-0049",
+     "type": "FN",
+     "entity": "kannaki_friend"
+    },
+    {
+     "uid": "SIL-25-0087",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-24-0079",
+     "type": "FN",
+     "entity": "hill_god"
+    },
+    {
+     "uid": "SIL-16-0113",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-23-0113",
+     "type": "FN",
+     "entity": "pandya_ancestor"
+    },
+    {
+     "uid": "SIL-23-0027",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "MAN-04-0058",
+     "type": "FN",
+     "entity": "ettikumaran"
+    },
+    {
+     "uid": "MAN-09-0039",
+     "type": "FN",
+     "entity": "amudapati"
+    },
+    {
+     "uid": "MAN-09-0039",
+     "type": "FN",
+     "entity": "ravivarman"
+    },
+    {
+     "uid": "MAN-25-0007",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-05-0031",
+     "type": "FN",
+     "entity": "mavankilli"
+    },
+    {
+     "uid": "MAN-24-0060",
+     "type": "FN",
+     "entity": "naga_prince"
+    },
+    {
+     "uid": "MAN-06-0202",
+     "type": "FN",
+     "entity": "chakravala_kottam"
+    },
+    {
+     "uid": "MAN-21-0011",
+     "type": "FN",
+     "entity": "drishti_serpent"
+    },
+    {
+     "uid": "MAN-14-0029",
+     "type": "FN",
+     "entity": "indra_throne"
+    },
+    {
+     "uid": "MAN-25-0038",
+     "type": "FN",
+     "entity": "brahmadharman"
+    },
+    {
+     "uid": "MAN-28-0152",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-06-0026",
+     "type": "FN",
+     "entity": "champapati"
+    },
+    {
+     "uid": "MAN-24-0124",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-03-0150",
+     "type": "FN",
+     "entity": "madhavi"
+    },
+    {
+     "uid": "MAN-17-0083",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-03-0087",
+     "type": "FN",
+     "entity": "arugan"
+    },
+    {
+     "uid": "MAN-24-0050",
+     "type": "FN",
+     "entity": "carana_sage"
+    },
+    {
+     "uid": "MAN-08-0052",
+     "type": "FN",
+     "entity": "indra"
+    },
+    {
+     "uid": "MAN-25-0010",
+     "type": "FN",
+     "entity": "manimekalai"
+    }
+   ]
+  },
+  "lexical-full": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 36,
+   "precision": 1.0,
+   "recall": 0.182,
+   "f1": 0.308,
+   "precision_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall_ci95": [
+    0.056,
+    0.318
+   ],
+   "f1_ci95": [
+    0.105,
+    0.483
+   ],
+   "recall_by_kind": {
+    "EPITHET": {
+     "recall": 0.065,
+     "n": 31
+    },
+    "NAME": {
+     "recall": 0.462,
+     "n": 13
+    }
+   },
+   "errors": [
+    {
+     "uid": "SIL-12-0158",
+     "type": "FN",
+     "entity": "gods"
+    },
+    {
+     "uid": "SIL-12-0066",
+     "type": "FN",
+     "entity": "korravai"
+    },
+    {
+     "uid": "SIL-01-0024",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "SIL-11-0023",
+     "type": "FN",
+     "entity": "pandya_dynasty"
+    },
+    {
+     "uid": "SIL-15-0125",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "SIL-15-0125",
+     "type": "FN",
+     "entity": "kovalan"
+    },
+    {
+     "uid": "SIL-30-0178",
+     "type": "FN",
+     "entity": "chenguttuvan"
+    },
+    {
+     "uid": "SIL-07-0025",
+     "type": "FN",
+     "entity": "ganga"
+    },
+    {
+     "uid": "SIL-08-0083",
+     "type": "FN",
+     "entity": "madhavi"
+    },
+    {
+     "uid": "SIL-07-0100",
+     "type": "FN",
+     "entity": "anangu"
+    },
+    {
+     "uid": "SIL-29-0094",
+     "type": "FN",
+     "entity": "madurai"
+    },
+    {
+     "uid": "SIL-29-0094",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-08-0006",
+     "type": "FN",
+     "entity": "kama"
+    },
+    {
+     "uid": "SIL-29-0049",
+     "type": "FN",
+     "entity": "kannaki_friend"
+    },
+    {
+     "uid": "SIL-25-0087",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-24-0079",
+     "type": "FN",
+     "entity": "hill_god"
+    },
+    {
+     "uid": "SIL-16-0113",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-23-0113",
+     "type": "FN",
+     "entity": "pandya_ancestor"
+    },
+    {
+     "uid": "SIL-23-0027",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "MAN-04-0058",
+     "type": "FN",
+     "entity": "ettikumaran"
+    },
+    {
+     "uid": "MAN-09-0039",
+     "type": "FN",
+     "entity": "amudapati"
+    },
+    {
+     "uid": "MAN-09-0039",
+     "type": "FN",
+     "entity": "ravivarman"
+    },
+    {
+     "uid": "MAN-25-0007",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-05-0031",
+     "type": "FN",
+     "entity": "mavankilli"
+    },
+    {
+     "uid": "MAN-24-0060",
+     "type": "FN",
+     "entity": "naga_prince"
+    },
+    {
+     "uid": "MAN-06-0202",
+     "type": "FN",
+     "entity": "chakravala_kottam"
+    },
+    {
+     "uid": "MAN-21-0011",
+     "type": "FN",
+     "entity": "drishti_serpent"
+    },
+    {
+     "uid": "MAN-14-0029",
+     "type": "FN",
+     "entity": "indra_throne"
+    },
+    {
+     "uid": "MAN-25-0038",
+     "type": "FN",
+     "entity": "brahmadharman"
+    },
+    {
+     "uid": "MAN-06-0026",
+     "type": "FN",
+     "entity": "champapati"
+    },
+    {
+     "uid": "MAN-24-0124",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-03-0150",
+     "type": "FN",
+     "entity": "madhavi"
+    },
+    {
+     "uid": "MAN-17-0083",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-03-0087",
+     "type": "FN",
+     "entity": "arugan"
+    },
+    {
+     "uid": "MAN-24-0050",
+     "type": "FN",
+     "entity": "carana_sage"
+    },
+    {
+     "uid": "MAN-25-0010",
+     "type": "FN",
+     "entity": "manimekalai"
+    }
+   ]
+  },
+  "lexical-full_vs_all_referents": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 59,
+   "precision": 1.0,
+   "recall": 0.119,
+   "f1": 0.213,
+   "precision_ci95": [
+    1.0,
+    1.0
+   ],
+   "recall_ci95": [
+    0.033,
+    0.213
+   ],
+   "f1_ci95": [
+    0.065,
+    0.352
+   ],
+   "recall_by_kind": {
+    "EPITHET": {
+     "recall": 0.065,
+     "n": 31
+    },
+    "GENERIC": {
+     "recall": 0.0,
+     "n": 10
+    },
+    "NAME": {
+     "recall": 0.462,
+     "n": 13
+    },
+    "PRONOUN": {
+     "recall": 0.0,
+     "n": 5
+    },
+    "ZERO": {
+     "recall": 0.0,
+     "n": 8
+    }
+   },
+   "errors": [
+    {
+     "uid": "SIL-17-0046",
+     "type": "FN",
+     "entity": "aycciyar"
+    },
+    {
+     "uid": "SIL-14-0133",
+     "type": "FN",
+     "entity": "young_women"
+    },
+    {
+     "uid": "SIL-10-0056",
+     "type": "FN",
+     "entity": "learned_people"
+    },
+    {
+     "uid": "SIL-12-0158",
+     "type": "FN",
+     "entity": "gods"
+    },
+    {
+     "uid": "SIL-12-0066",
+     "type": "FN",
+     "entity": "korravai"
+    },
+    {
+     "uid": "SIL-12-0100",
+     "type": "FN",
+     "entity": "korravai"
+    },
+    {
+     "uid": "SIL-01-0024",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "SIL-05-0054",
+     "type": "FN",
+     "entity": "mahouts"
+    },
+    {
+     "uid": "SIL-11-0023",
+     "type": "FN",
+     "entity": "pandya_dynasty"
+    },
+    {
+     "uid": "SIL-15-0125",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "SIL-15-0125",
+     "type": "FN",
+     "entity": "kovalan"
+    },
+    {
+     "uid": "SIL-30-0178",
+     "type": "FN",
+     "entity": "chenguttuvan"
+    },
+    {
+     "uid": "SIL-07-0025",
+     "type": "FN",
+     "entity": "ganga"
+    },
+    {
+     "uid": "SIL-08-0083",
+     "type": "FN",
+     "entity": "madhavi"
+    },
+    {
+     "uid": "SIL-07-0100",
+     "type": "FN",
+     "entity": "anangu"
+    },
+    {
+     "uid": "SIL-29-0094",
+     "type": "FN",
+     "entity": "madurai"
+    },
+    {
+     "uid": "SIL-29-0094",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-01-0042",
+     "type": "FN",
+     "entity": "kovalan_kannaki_parents"
+    },
+    {
+     "uid": "SIL-08-0006",
+     "type": "FN",
+     "entity": "kama"
+    },
+    {
+     "uid": "SIL-29-0049",
+     "type": "FN",
+     "entity": "kannaki_friend"
+    },
+    {
+     "uid": "SIL-25-0087",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-24-0079",
+     "type": "FN",
+     "entity": "hill_god"
+    },
+    {
+     "uid": "SIL-26-0210",
+     "type": "FN",
+     "entity": "pey_women"
+    },
+    {
+     "uid": "SIL-16-0113",
+     "type": "FN",
+     "entity": "pandiyan"
+    },
+    {
+     "uid": "SIL-23-0113",
+     "type": "FN",
+     "entity": "pandya_ancestor"
+    },
+    {
+     "uid": "SIL-30-0115",
+     "type": "FN",
+     "entity": "elders"
+    },
+    {
+     "uid": "SIL-06-0058",
+     "type": "FN",
+     "entity": "avunar"
+    },
+    {
+     "uid": "SIL-23-0027",
+     "type": "FN",
+     "entity": "kannaki"
+    },
+    {
+     "uid": "MAN-04-0058",
+     "type": "FN",
+     "entity": "ettikumaran"
+    },
+    {
+     "uid": "MAN-09-0039",
+     "type": "FN",
+     "entity": "amudapati"
+    },
+    {
+     "uid": "MAN-09-0039",
+     "type": "FN",
+     "entity": "ravivarman"
+    },
+    {
+     "uid": "MAN-25-0007",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-15-0059",
+     "type": "FN",
+     "entity": "village_children"
+    },
+    {
+     "uid": "MAN-05-0031",
+     "type": "FN",
+     "entity": "mavankilli"
+    },
+    {
+     "uid": "MAN-24-0060",
+     "type": "FN",
+     "entity": "naga_prince"
+    },
+    {
+     "uid": "MAN-06-0202",
+     "type": "FN",
+     "entity": "chakravala_kottam"
+    },
+    {
+     "uid": "MAN-21-0011",
+     "type": "FN",
+     "entity": "drishti_serpent"
+    },
+    {
+     "uid": "MAN-14-0029",
+     "type": "FN",
+     "entity": "indra_throne"
+    },
+    {
+     "uid": "MAN-01-0048",
+     "type": "FN",
+     "entity": "gold_pillars"
+    },
+    {
+     "uid": "MAN-07-0028",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-25-0038",
+     "type": "FN",
+     "entity": "brahmadharman"
+    },
+    {
+     "uid": "MAN-16-0071",
+     "type": "FN",
+     "entity": "naga_chief"
+    },
+    {
+     "uid": "MAN-28-0209",
+     "type": "FN",
+     "entity": "buddha_seat"
+    },
+    {
+     "uid": "MAN-06-0026",
+     "type": "FN",
+     "entity": "champapati"
+    },
+    {
+     "uid": "MAN-05-0046",
+     "type": "FN",
+     "entity": "kausikan"
+    },
+    {
+     "uid": "MAN-24-0017",
+     "type": "FN",
+     "entity": "chitrapati"
+    },
+    {
+     "uid": "MAN-24-0124",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-28-0158",
+     "type": "FN",
+     "entity": "puhar_citizens"
+    },
+    {
+     "uid": "MAN-03-0150",
+     "type": "FN",
+     "entity": "madhavi"
+    },
+    {
+     "uid": "MAN-17-0083",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-03-0087",
+     "type": "FN",
+     "entity": "arugan"
+    },
+    {
+     "uid": "MAN-24-0050",
+     "type": "FN",
+     "entity": "carana_sage"
+    },
+    {
+     "uid": "MAN-04-0029",
+     "type": "FN",
+     "entity": "sailors"
+    },
+    {
+     "uid": "MAN-02-0048",
+     "type": "FN",
+     "entity": "chaste_women"
+    },
+    {
+     "uid": "MAN-03-0109",
+     "type": "FN",
+     "entity": "sutamati"
+    },
+    {
+     "uid": "MAN-20-0100",
+     "type": "FN",
+     "entity": "udayakumaran"
+    },
+    {
+     "uid": "MAN-04-0096",
+     "type": "FN",
+     "entity": "manimekalai"
+    },
+    {
+     "uid": "MAN-04-0050",
+     "type": "FN",
+     "entity": "udayakumaran"
+    },
+    {
+     "uid": "MAN-25-0010",
+     "type": "FN",
+     "entity": "manimekalai"
+    }
+   ]
+  },
+  "transformer": {
+   "status": "not run",
+   "script": "scripts/ner_transformer.py",
+   "reason": "no access to the Hugging Face hub from the build environment"
+  },
+  "llm": {
+   "status": "not run",
+   "script": "scripts/ner_llm.py",
+   "reason": "requires an API key; the adjudicated reference is ready for it"
+  }
+ },
+ "definitions": {
+  "strict": "names and epithets of specific referents (NAME, EPITHET)",
+  "all_referents": "also pronouns, zero (verb-agreement) referents and generic groups"
+ },
+ "corpus_mentions": {
+  "MAN-EPITHET": 156,
+  "MAN-NAME": 425,
+  "SIL-EPITHET": 70,
+  "SIL-NAME": 458
+ },
+ "initiator_explicitness": {
+  "named_name": 155,
+  "implicit": 933,
+  "named_epithet": 44,
+  "no_initiator": 48,
+  "share_implicit": 0.824
+ }
+}

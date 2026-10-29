@@ -1,0 +1,2503 @@
+[
+ {
+  "id": "Q01",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who falsely accuses Kōvalaṉ of stealing the queen's anklet?",
+  "graph_answer": "initiator=porkollan",
+  "answers": [
+   {
+    "initiator": "porkollan"
+   }
+  ],
+  "event_ids": [
+   "SIL-16-E035",
+   "SIL-16-E039"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-16-E035",
+    "uids": [
+     "SIL-16-0142",
+     "SIL-16-0143",
+     "SIL-16-0144",
+     "SIL-16-0145"
+    ],
+    "tamil": "கன்னக மின்றியும் கவைக்கோ லின்றியும் / துன்னிய மந்திரந் துணையெனக் கொண்டு",
+    "gloss": "he tells the king that the thief who stole the palace anklet, using spells to put the guards to sleep, is hiding in his hut"
+   },
+   {
+    "event_id": "SIL-16-E039",
+    "uids": [
+     "SIL-16-0158",
+     "SIL-16-0159",
+     "SIL-16-0160",
+     "SIL-16-0161"
+    ],
+    "tamil": "வலம்படு தானை மன்னவன் ஏவச் / சிலம்பு காணிய வந்தோர் இவரெனச்",
+    "gloss": "saying the king sent them to see the anklet, the false goldsmith points out its workmanship to the guards"
+   }
+  ]
+ },
+ {
+  "id": "Q02",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who actually kills Kōvalaṉ, as narrated in the event itself (not in later reports)?",
+  "graph_answer": "initiator=drunk_guard",
+  "answers": [
+   {
+    "initiator": "drunk_guard"
+   }
+  ],
+  "event_ids": [
+   "SIL-16-E045"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-16-E045",
+    "uids": [
+     "SIL-16-0212",
+     "SIL-16-0213"
+    ],
+    "tamil": "கல்லாக் களிமக னொருவன் கையில் / வெள்வாள் எறிந்தனன் விலங்கூ டறுத்தது",
+    "gloss": "an unlettered drunken guard hurls his sword and it cuts through Kovalan"
+   }
+  ]
+ },
+ {
+  "id": "Q03",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Whose failure to inquire (a JUDGE event) leads to Kōvalaṉ's execution?",
+  "graph_answer": "initiator=pandiyan",
+  "answers": [
+   {
+    "initiator": "pandiyan"
+   }
+  ],
+  "event_ids": [
+   "SIL-16-E036",
+   "SIL-20-E013"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-16-E036",
+    "uids": [
+     "SIL-16-0148",
+     "SIL-16-0149"
+    ],
+    "tamil": "வினைவிளை கால மாதலின் யாவதும் / சினையலர் வேம்பன் தேரான் ஆகி",
+    "gloss": "because the time of karmic fruition had come, the king does not inquire"
+   },
+   {
+    "event_id": "SIL-20-E013",
+    "uids": [
+     "SIL-20-0074",
+     "SIL-20-0075",
+     "SIL-20-0076"
+    ],
+    "tamil": "கண்ணகி யென்பதென் பெயரேயெனப்; பெண்ணணங்கே / கள்வனைக் கோறல் கடுங்கோ லன்று",
+    "gloss": "the king replies that killing a thief is not tyranny but royal justice"
+   }
+  ]
+ },
+ {
+  "id": "Q04",
+  "epic": "silappatikaram",
+  "type": "role",
+  "question": "Against whom does Kaṇṇaki direct her challenges to a verdict?",
+  "graph_answer": "target=pandiyan",
+  "answers": [
+   {
+    "target": "pandiyan"
+   }
+  ],
+  "event_ids": [
+   "SIL-09-E015",
+   "SIL-18-E009",
+   "SIL-19-E008",
+   "SIL-20-E004",
+   "SIL-20-E009",
+   "SIL-25-E006"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-09-E015",
+    "uids": [
+     "SIL-09-0049",
+     "SIL-09-0050"
+    ],
+    "tamil": "கோவலற்கு உற்றதுஓர் தீங்குஎன்று அதுகேட்டுக் / காவலன் முன்னர்யான் கட்டுரைத்தேன் காவலனோடு",
+    "gloss": "in the dream she argues her case before the king"
+   },
+   {
+    "event_id": "SIL-18-E009",
+    "uids": [
+     "SIL-18-0040",
+     "SIL-18-0041",
+     "SIL-18-0044",
+     "SIL-18-0045"
+    ],
+    "tamil": "மறனொடு திரியுங்கோல் மன்னவன் தவறிழைப்ப / அறனென்னும் மடவோய்யான் அவலங் கொண்டழிவலோ;",
+    "gloss": "she declares the Pandya's sceptre has strayed from justice and the king has erred"
+   },
+   {
+    "event_id": "SIL-19-E008",
+    "uids": [
+     "SIL-19-0045",
+     "SIL-19-0046",
+     "SIL-19-0049",
+     "SIL-19-0050"
+    ],
+    "tamil": "பார்மிகு பழிதூற்றப் பாண்டியன் தவறிழைப்ப / ஈர்வதோர் வினைகாணா இதுவென உரையாரோ",
+    "gloss": "over the body she laments that the Pandya erred while the world slandered"
+   },
+   {
+    "event_id": "SIL-20-E004",
+    "uids": [
+     "SIL-20-0035",
+     "SIL-20-0036",
+     "SIL-20-0037"
+    ],
+    "tamil": "வாயி லோயே வாயி லோயே / அறிவறை போகிய பொறியறு நெஞ்சத்து",
+    "gloss": "Kannaki addresses the gatekeeper of the king whose mind has lost wisdom and who erred in his rule"
+   }
+  ]
+ },
+ {
+  "id": "Q05",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who acknowledges wrongdoing toward Kōvalaṉ after Kaṇṇaki's proof?",
+  "graph_answer": "initiator=pandiyan",
+  "answers": [
+   {
+    "initiator": "pandiyan"
+   }
+  ],
+  "event_ids": [
+   "SIL-20-E017"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-20-E017",
+    "uids": [
+     "SIL-20-0083",
+     "SIL-20-0084",
+     "SIL-20-0085",
+     "SIL-20-0086"
+    ],
+    "tamil": "மன்னவன் வாய்முதல் தெறித்தது மணியே, மணி கண்டு / தாழ்ந்த குடையன் தளர்ந்தசெங் கோலன்",
+    "gloss": "seeing the gem, with lowered umbrella and faltering sceptre, the king says: am I a king, I who heeded the goldsmith? I am the thief"
+   }
+  ]
+ },
+ {
+  "id": "Q06",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who burns Madurai in the narrated action of canto 21?",
+  "graph_answer": "initiator=kannaki; initiator=agni",
+  "answers": [
+   {
+    "initiator": "kannaki"
+   },
+   {
+    "initiator": "agni"
+   }
+  ],
+  "event_ids": [
+   "SIL-21-E007",
+   "SIL-21-E010"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-21-E007",
+    "uids": [
+     "SIL-21-0043",
+     "SIL-21-0044",
+     "SIL-21-0045",
+     "SIL-21-0046"
+    ],
+    "tamil": "இடமுலை கையால் திருகி மதுரை / வலமுறை மும்முறை வாரா அலமந்து",
+    "gloss": "she twists off her left breast, circles Madurai three times and flings it into the street"
+   },
+   {
+    "event_id": "SIL-21-E010",
+    "uids": [
+     "SIL-21-0055",
+     "SIL-21-0056",
+     "SIL-21-0057"
+    ],
+    "tamil": "தீத்திறத்தார் பக்கமே சேர்கென்று காய்த்திய / பொற்றொடி ஏவப் புகையழல் மண்டிற்றே",
+    "gloss": "at the furious woman's command, smoke and flame engulf Koodal"
+   }
+  ]
+ },
+ {
+  "id": "Q07",
+  "epic": "silappatikaram",
+  "type": "role",
+  "question": "Which entities does Ceṅkuṭṭuvaṉ release from captivity?",
+  "graph_answer": "target=aryan_kings, beneficiary=aryan_kings; target=None, beneficiary=prisoners",
+  "answers": [
+   {
+    "target": "aryan_kings",
+    "beneficiary": "aryan_kings"
+   },
+   {
+    "target": null,
+    "beneficiary": "prisoners"
+   }
+  ],
+  "event_ids": [
+   "SIL-27-E030",
+   "SIL-28-E013",
+   "SIL-28-E016"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-27-E030",
+    "uids": [
+     "SIL-27-0177",
+     "SIL-27-0178"
+    ],
+    "tamil": "ஆரிய மன்னர் ஐயிரு பதின்மரைச் / சீர்கெழு நன்னாட்டுச் செல்கவென் றேவித்",
+    "gloss": "he sends the captive Aryan kings back to their own lands"
+   },
+   {
+    "event_id": "SIL-28-E013",
+    "uids": [
+     "SIL-28-0195",
+     "SIL-28-0196",
+     "SIL-28-0197",
+     "SIL-28-0198"
+    ],
+    "tamil": "ஆரிய அரசரை அருஞ்சிறை நீக்கிப் / பேரிசை வஞ்சி மூதூர்ப் புறத்துத்",
+    "gloss": "he releases the Aryan kings from prison and lodges them in the Velavikko mansion outside Vanji"
+   },
+   {
+    "event_id": "SIL-28-E016",
+    "uids": [
+     "SIL-28-0203",
+     "SIL-28-0204"
+    ],
+    "tamil": "சிறையோர் கோட்டஞ் சீமின் யாங்கணும் / கறைகெழு நல்லூர்க் கறைவீடு செய்ம்மென",
+    "gloss": "the prisoners are set free"
+   }
+  ]
+ },
+ {
+  "id": "Q08",
+  "epic": "silappatikaram",
+  "type": "role",
+  "question": "Whom does Ceṅkuṭṭuvaṉ honour by establishing a temple and rites?",
+  "graph_answer": "target=kannaki",
+  "answers": [
+   {
+    "target": "kannaki"
+   }
+  ],
+  "event_ids": [
+   "SIL-26-E027",
+   "SIL-28-E020",
+   "SIL-28-E022",
+   "SIL-30-E016"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-26-E027",
+    "uids": [
+     "SIL-26-0251",
+     "SIL-26-0252",
+     "SIL-26-0253",
+     "SIL-26-0254"
+    ],
+    "tamil": "வில்லவன் கோதையொடு வென்றுவினை முடித்த / பல்வேற் றானைப் படைபல ஏவிப்",
+    "gloss": "sending forces with Villavan Kothai, he takes from the Himalaya the stone for the matchless Pattini"
+   },
+   {
+    "event_id": "SIL-28-E020",
+    "uids": [
+     "SIL-28-0222",
+     "SIL-28-0223",
+     "SIL-28-0224",
+     "SIL-28-0225"
+    ],
+    "tamil": "அறக்களத் தந்தணர் ஆசான் பெருங்கணி / சிறப்புடைக் கம்மியர் தம்மொடுஞ் சென்று",
+    "gloss": "with priests, astrologer and master craftsmen the king worships the goddess in the newly built Pattini temple"
+   },
+   {
+    "event_id": "SIL-28-E022",
+    "uids": [
+     "SIL-28-0232",
+     "SIL-28-0233",
+     "SIL-28-0234"
+    ],
+    "tamil": "வேள்வியும் விழாவும் நாடொறும் வகுத்துக் / கடவுள் மங்கலம் செய்கென ஏவினன்",
+    "gloss": "he ordains daily rites and festivals for the goddess"
+   },
+   {
+    "event_id": "SIL-30-E016",
+    "uids": [
+     "SIL-30-0148",
+     "SIL-30-0149",
+     "SIL-30-0150",
+     "SIL-30-0151"
+    ],
+    "tamil": "பாடல்சால் சிறப்பிற் பாண்டிநன் னாட்டுக் / கலிகெழு கூடல் கதழெரி மண்ட",
+    "gloss": "the king endows the Pattini temple and orders a daily festival"
+   }
+  ]
+ },
+ {
+  "id": "Q09",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Which institution does Ceṅkuṭṭuvaṉ transform, and for whom?",
+  "graph_answer": "target=prison, beneficiary=prisoners",
+  "answers": [
+   {
+    "target": "prison",
+    "beneficiary": "prisoners"
+   }
+  ],
+  "event_ids": [
+   "SIL-28-E015"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-28-E015",
+    "uids": [
+     "SIL-28-0203",
+     "SIL-28-0204",
+     "SIL-28-0205",
+     "SIL-28-0206"
+    ],
+    "tamil": "சிறையோர் கோட்டஞ் சீமின் யாங்கணும் / கறைகெழு நல்லூர்க் கறைவீடு செய்ம்மென",
+    "gloss": "through Alumbil Vel and the revenue accountants he orders every prison opened and all dues remitted"
+   }
+  ]
+ },
+ {
+  "id": "Q10",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Whom does Kavunti curse in the forest journey?",
+  "graph_answer": "target=parattai_pair",
+  "answers": [
+   {
+    "target": "parattai_pair"
+   }
+  ],
+  "event_ids": [
+   "SIL-10-E023"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-10-E023",
+    "uids": [
+     "SIL-10-0231",
+     "SIL-10-0232",
+     "SIL-10-0233",
+     "SIL-10-0234"
+    ],
+    "tamil": "எள்ளுநர் போலும்இவர் என்பூங் கோதையை / முள்உடைக் காட்டின் முதுநரி ஆகெனக்",
+    "gloss": "Kavunti curses them to become old jackals in a thorny forest; the curse takes effect"
+   }
+  ]
+ },
+ {
+  "id": "Q11",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who rescues the Brahmin from the rogue elephant?",
+  "graph_answer": "initiator=kovalan",
+  "answers": [
+   {
+    "initiator": "kovalan"
+   }
+  ],
+  "event_ids": [
+   "SIL-15-E008",
+   "SIL-30-E012"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-15-E008",
+    "uids": [
+     "SIL-15-0048",
+     "SIL-15-0049",
+     "SIL-15-0050",
+     "SIL-15-0051"
+    ],
+    "tamil": "ஓய்யெனத் தெழித்தாங் குயர்பிறப் பாளனைக் / கையகத் தொழித்ததன் கையகம் புக்குப்",
+    "gloss": "Kovalan leapt in, freed the Brahmin from its trunk and mastered the elephant, \"compassionate hero\""
+   },
+   {
+    "event_id": "SIL-30-E012",
+    "uids": [
+     "SIL-30-0119",
+     "SIL-30-0120",
+     "SIL-30-0121",
+     "SIL-30-0122"
+    ],
+    "tamil": "முந்நூன் மார்பன் முன்னிய துரைப்போன் / மறையோன் உற்ற வான்துயர் நீங்க",
+    "gloss": "Madalan explains that Kovalan, who entered the elephant's trunk to save the Brahmin, gained a divine form"
+   }
+  ]
+ },
+ {
+  "id": "Q12",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who forgives the Pāṇṭiyaṉ king after the burning of Madurai?",
+  "graph_answer": "initiator=kannaki",
+  "answers": [
+   {
+    "initiator": "kannaki"
+   }
+  ],
+  "event_ids": [
+   "SIL-29-E009"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-29-E009",
+    "uids": [
+     "SIL-29-0087",
+     "SIL-29-0088"
+    ],
+    "tamil": "தென்னவன் தீதிலன் தேவர்கோன் றன்கோயில் / நல்விருந் தாயினான் நானவன் றன்மகள்",
+    "gloss": "the goddess declares: the Pandya is blameless, he is an honoured guest in Indra's palace, and I am his daughter"
+   }
+  ]
+ },
+ {
+  "id": "Q13",
+  "epic": "silappatikaram",
+  "type": "role",
+  "question": "Who punishes Kaṉakaṉ and Vijayaṉ, and in which cantos?",
+  "graph_answer": "initiator=chenguttuvan, section_no=27",
+  "answers": [
+   {
+    "initiator": "chenguttuvan",
+    "section_no": 27
+   }
+  ],
+  "event_ids": [
+   "SIL-27-E001",
+   "SIL-27-E031"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-27-E001",
+    "uids": [
+     "SIL-27-0001",
+     "SIL-27-0002",
+     "SIL-27-0003",
+     "SIL-27-0004"
+    ],
+    "tamil": "வடபே ரிமயத்து வான்றகு சிறப்பிற் / கடவுட் பத்தினிக் கற்கால் கொண்டபின்",
+    "gloss": "having taken the stone, the king makes Kanaka and Vijaya carry it on their crowned heads"
+   },
+   {
+    "event_id": "SIL-27-E031",
+    "uids": [
+     "SIL-27-0179",
+     "SIL-27-0187",
+     "SIL-27-0188",
+     "SIL-27-0189"
+    ],
+    "tamil": "தாபத வேடத் துயிருய்ந்து பிழைத்த / எஞ்சா மன்னர் இறைமொழி மறுக்கும்",
+    "gloss": "he orders a thousand officials to parade Kanaka and Vijaya, who fought without knowing Tamil strength, before the Chola and Pandya kings"
+   }
+  ]
+ },
+ {
+  "id": "Q14",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who sacrifices a thousand goldsmiths to Pattiṉi?",
+  "graph_answer": "initiator=vetrivel_celiyan",
+  "answers": [
+   {
+    "initiator": "vetrivel_celiyan"
+   }
+  ],
+  "event_ids": [
+   "SIL-27-E024"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-27-E024",
+    "uids": [
+     "SIL-27-0127",
+     "SIL-27-0128",
+     "SIL-27-0129",
+     "SIL-27-0130"
+    ],
+    "tamil": "கொற்கையி லிருந்த வெற்றிவேற் செழியன் / பொற்றொழிற் கொல்லர் ஈரைஞ் ஞூற்றுவர்",
+    "gloss": "Vetrivel Celiyan of Korkai sacrificed a thousand goldsmiths to the one-breasted Pattini in a single day"
+   }
+  ]
+ },
+ {
+  "id": "Q15",
+  "epic": "silappatikaram",
+  "type": "role",
+  "question": "Which actors challenge Ceṅkuṭṭuvaṉ's conduct?",
+  "graph_answer": "initiator=chola_king; initiator=vetrivel_celiyan; initiator=madalan",
+  "answers": [
+   {
+    "initiator": "chola_king"
+   },
+   {
+    "initiator": "vetrivel_celiyan"
+   },
+   {
+    "initiator": "madalan"
+   }
+  ],
+  "event_ids": [
+   "SIL-28-E004",
+   "SIL-28-E005",
+   "SIL-28-E008"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-28-E004",
+    "uids": [
+     "SIL-28-0090",
+     "SIL-28-0091",
+     "SIL-28-0092",
+     "SIL-28-0093"
+    ],
+    "tamil": "நீளம ரழுவத்து நெடும்பே ராண்மையொடு / வாளுங் குடையும் மறக்களத் தொழித்துக்",
+    "gloss": "the Chola said that capturing men who threw down sword and umbrella and saved their lives in harmless guise is no victory"
+   },
+   {
+    "event_id": "SIL-28-E005",
+    "uids": [
+     "SIL-28-0096",
+     "SIL-28-0097",
+     "SIL-28-0101",
+     "SIL-28-0102"
+    ],
+    "tamil": "ஆங்குநின் றகன்றபின் அறக்கோல் வேந்தே / ஓங்குசீர் மதுரை மன்னவற் காண",
+    "gloss": "the Pandya said that raging against men who had taken the ascetic's guise is a new kind of conquest"
+   },
+   {
+    "event_id": "SIL-28-E008",
+    "uids": [
+     "SIL-28-0129",
+     "SIL-28-0130",
+     "SIL-28-0131",
+     "SIL-28-0132"
+    ],
+    "tamil": "வையங் காவல் பூண்டநின் நல்யாண்டு / ஐயைந் திரட்டிச் சென்றதற் பின்னும்",
+    "gloss": "he tells the king that in fifty years of rule he has performed only sacrifices of war, never sacrifices of dharma"
+   }
+  ]
+ },
+ {
+  "id": "Q16",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who, in a past birth, falsely denounced the merchant Caṅkamaṉ?",
+  "graph_answer": "initiator=kovalan",
+  "answers": [
+   {
+    "initiator": "kovalan"
+   }
+  ],
+  "event_ids": [
+   "SIL-23-E023"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-23-E023",
+    "uids": [
+     "SIL-23-0152",
+     "SIL-23-0153",
+     "SIL-23-0154",
+     "SIL-23-0155"
+    ],
+    "tamil": "முந்தைப் பிறப்பிற் பைந்தொடி கணவன் / வெந்திறல் வேந்தற்குக் கோத்தொழில் செய்வோன்",
+    "gloss": "in his previous birth Kovalan, as the king's officer Bharatan, seized Sangaman as a spy"
+   }
+  ]
+ },
+ {
+  "id": "Q17",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who cursed Kōvalaṉ and Kaṇṇaki in that past life?",
+  "graph_answer": "initiator=neeli",
+  "answers": [
+   {
+    "initiator": "neeli"
+   }
+  ],
+  "event_ids": [
+   "SIL-23-E027"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-23-E027",
+    "uids": [
+     "SIL-23-0167",
+     "SIL-23-0168",
+     "SIL-23-0169",
+     "SIL-23-0170"
+    ],
+    "tamil": "எம்முறு துயரம் செய்தோ ரியாவதும் / தம்முறு துயரமிற் றாகுக வென்றே",
+    "gloss": "falling, she cursed that those who caused their suffering should suffer the same; that curse now binds them"
+   }
+  ]
+ },
+ {
+  "id": "Q18",
+  "epic": "silappatikaram",
+  "type": "role",
+  "question": "Which earlier Pāṇṭiya king (embedded tale) opened the prisons and to whose benefit?",
+  "graph_answer": "initiator=pandya_ancestor, beneficiary=prisoners",
+  "answers": [
+   {
+    "initiator": "pandya_ancestor",
+    "beneficiary": "prisoners"
+   }
+  ],
+  "event_ids": [
+   "SIL-23-E019"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-23-E019",
+    "uids": [
+     "SIL-23-0126",
+     "SIL-23-0127",
+     "SIL-23-0128",
+     "SIL-23-0129"
+    ],
+    "tamil": "சிறைப்படு கோட்டஞ் சீமின் யாவதுங் / கறைப்படு மாக்கள் கறைவீடு செய்ம்மின்",
+    "gloss": "by drum on an elephant the king proclaimed: open the prisons, release the guilty, remit dues and let finders keep treasure"
+   }
+  ]
+ },
+ {
+  "id": "Q19",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who confesses to having wronged Kaṇṇaki?",
+  "graph_answer": "initiator=kovalan",
+  "answers": [
+   {
+    "initiator": "kovalan"
+   }
+  ],
+  "event_ids": [
+   "SIL-14-E002",
+   "SIL-16-E014"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-14-E002",
+    "uids": [
+     "SIL-14-0017",
+     "SIL-14-0018",
+     "SIL-14-0019",
+     "SIL-14-0020"
+    ],
+    "tamil": "நெறியின் நீங்கியோர் நீர்மையே னாகி / நறுமலர் மேனி நடுங்குதுய ரெய்த",
+    "gloss": "Kovalan confesses that, having strayed from the right path, he made his tender wife suffer in a strange land"
+   },
+   {
+    "event_id": "SIL-16-E014",
+    "uids": [
+     "SIL-16-0063",
+     "SIL-16-0064",
+     "SIL-16-0065",
+     "SIL-16-0066"
+    ],
+    "tamil": "வறுமொழி யாளரொடு வம்பப் பரத்தரொடு / குறுமொழி கோட்டி நெடுநகை புக்குப்",
+    "gloss": "he confesses that in idle company he disobeyed his parents and wronged her"
+   }
+  ]
+ },
+ {
+  "id": "Q20",
+  "epic": "silappatikaram",
+  "type": "lookup",
+  "question": "Who sentences himself after realising his error?",
+  "graph_answer": "target=pandiyan",
+  "answers": [
+   {
+    "target": "pandiyan"
+   }
+  ],
+  "event_ids": [
+   "SIL-20-E018"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-20-E018",
+    "uids": [
+     "SIL-20-0087",
+     "SIL-20-0088"
+    ],
+    "tamil": "மன்பதை காக்குந் தென்புலங் காவல் / என்முதற் பிழைத்தது கெடுகவென் ஆயுளென",
+    "gloss": "he says the guarding of the southern land first failed through him, and pronounces: let my life end"
+   }
+  ]
+ },
+ {
+  "id": "Q21",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who kills Udayakumāraṉ?",
+  "graph_answer": "initiator=kanchanan",
+  "answers": [
+   {
+    "initiator": "kanchanan"
+   }
+  ],
+  "event_ids": [
+   "MAN-20-E012"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-20-E012",
+    "uids": [
+     "MAN-20-0102",
+     "MAN-20-0103",
+     "MAN-20-0104",
+     "MAN-20-0105"
+    ],
+    "tamil": "ஆங்கு முன் இருந்த அலர் தார் விஞ்சையன் / 'ஈங்கு இவன் வந்தனன் இவள்பால்' என்றே",
+    "gloss": "the Vidyadhara, thinking he has come to her, rises in rage like a cobra and slashes through the prince's shoulder with his sword"
+   }
+  ]
+ },
+ {
+  "id": "Q22",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who asks the king to turn the prison into a place of dharma?",
+  "graph_answer": "initiator=manimekalai",
+  "answers": [
+   {
+    "initiator": "manimekalai"
+   }
+  ],
+  "event_ids": [
+   "MAN-19-E019"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-19-E019",
+    "uids": [
+     "MAN-19-0157",
+     "MAN-19-0158"
+    ],
+    "tamil": "'சிறையோர் கோட்டம் சீத்து அருள் நெஞ்சத்து / அறவோர்க்கு ஆக்குமது வாழியர்!' என",
+    "gloss": "she answers: clear out the prison and, with a compassionate heart, make it a house for the virtuous"
+   }
+  ]
+ },
+ {
+  "id": "Q23",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who carries out the transformation of the prison, and for whom?",
+  "graph_answer": "initiator=mavankilli, beneficiary=aravor",
+  "answers": [
+   {
+    "initiator": "mavankilli",
+    "beneficiary": "aravor"
+   }
+  ],
+  "event_ids": [
+   "MAN-19-E021"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-19-E021",
+    "uids": [
+     "MAN-19-0159",
+     "MAN-19-0160",
+     "MAN-19-0161",
+     "MAN-19-0162"
+    ],
+    "tamil": "அருஞ் சிறை விட்டு ஆங்கு ஆய் இழை உரைத்த / பெருந் தவர் தம்மால் பெரும் பொருள் எய்த",
+    "gloss": "so that the great ascetics she spoke of might gain great merit, the king made the prison, now emptied of offenders, into a house of dharma for the virtuous"
+   }
+  ]
+ },
+ {
+  "id": "Q24",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who imprisons Maṇimēkalai in canto 22?",
+  "graph_answer": "initiator=mavankilli",
+  "answers": [
+   {
+    "initiator": "mavankilli"
+   }
+  ],
+  "event_ids": [
+   "MAN-22-E035"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-22-E035",
+    "uids": [
+     "MAN-22-0214",
+     "MAN-22-0215"
+    ],
+    "tamil": "கணிகை மகளையும் காவல் செய்க' என்றனன் / அணி கிளர் நெடு முடி அரசு ஆள் வேந்து என்",
+    "gloss": "and he orders the courtesan's daughter imprisoned"
+   }
+  ]
+ },
+ {
+  "id": "Q25",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who locks Maṇimēkalai in a stifling cell to starve her?",
+  "graph_answer": "initiator=rajamadevi",
+  "answers": [
+   {
+    "initiator": "rajamadevi"
+   }
+  ],
+  "event_ids": [
+   "MAN-23-E012"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-23-E012",
+    "uids": [
+     "MAN-23-0058",
+     "MAN-23-0059",
+     "MAN-23-0060"
+    ],
+    "tamil": "'மகனை நோய் செய்தாளை வைப்பது என்?' என்று / 'உய்யா நோயின் ஊண் ஒழிந்தனள்' என",
+    "gloss": "asking why she should keep the woman who harmed her son, the queen feigns that Manimekalai is fatally ill and refuses food, and shuts her in a stifling cell to starve"
+   }
+  ]
+ },
+ {
+  "id": "Q26",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who acknowledges having wronged Maṇimēkalai, and whom does she then forgive?",
+  "graph_answer": "action_class=ACKNOWLEDGE_WRONG, initiator=rajamadevi, target=manimekalai; action_class=FORGIVE, initiator=manimekalai, target=rajamadevi",
+  "answers": [
+   {
+    "action_class": "ACKNOWLEDGE_WRONG",
+    "initiator": "rajamadevi",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "FORGIVE",
+    "initiator": "manimekalai",
+    "target": "rajamadevi"
+   }
+  ],
+  "event_ids": [
+   "MAN-23-E014",
+   "MAN-23-E028"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-23-E014",
+    "uids": [
+     "MAN-23-0063",
+     "MAN-23-0064",
+     "MAN-23-0065",
+     "MAN-23-0066"
+    ],
+    "tamil": "ஐயென விம்மி ஆய் இழை நடுங்கி / செய் தவத்தாட்டியைச் சிறுமை செய்தேன்",
+    "gloss": "the queen, trembling and sobbing, says she wronged an ascetic because she could not bear her son's fate, and asks forgiveness with joined hands"
+   },
+   {
+    "event_id": "MAN-23-E028",
+    "uids": [
+     "MAN-23-0144",
+     "MAN-23-0145",
+     "MAN-23-0146",
+     "MAN-23-0147"
+    ],
+    "tamil": "ஆங்கு அவள் தொழுதலும் ஆய் இழை பொறாஅள் / தான் தொழுது ஏத்தி 'தகுதி செய்திலை'",
+    "gloss": "unable to bear it, Manimekalai bows back, saying it is not fitting: the queen is the mother of her beloved and the king's chief queen"
+   }
+  ]
+ },
+ {
+  "id": "Q27",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who gave Āputtiraṉ the inexhaustible bowl?",
+  "graph_answer": "initiator=chinta_devi",
+  "answers": [
+   {
+    "initiator": "chinta_devi"
+   }
+  ],
+  "event_ids": [
+   "MAN-14-E003",
+   "MAN-25-E026"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-14-E003",
+    "uids": [
+     "MAN-14-0009",
+     "MAN-14-0010",
+     "MAN-14-0011",
+     "MAN-14-0012"
+    ],
+    "tamil": "\"கேள் இது மாதோ கெடுக நின் தீது\" என / யாவரும் ஏத்தும் இருங் கலை நியமத்துத்",
+    "gloss": "the goddess Chintadevi appeared and gave him her bowl, which would never run dry even in famine"
+   },
+   {
+    "event_id": "MAN-25-E026",
+    "uids": [
+     "MAN-25-0142",
+     "MAN-25-0143",
+     "MAN-25-0144",
+     "MAN-25-0145"
+    ],
+    "tamil": "இரந்தூண் வாழ்க்கை என்பால் வந்தோர்க்கு / அருந்து ஊண் காணாது அழுங்குவேன் கையில்",
+    "gloss": "Cintadevi had given him the inexhaustible bowl, saying it would never run dry even if the land did"
+   }
+  ]
+ },
+ {
+  "id": "Q28",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who cursed Kāyacaṇṭikai?",
+  "graph_answer": "initiator=viruchika_sage",
+  "answers": [
+   {
+    "initiator": "viruchika_sage"
+   }
+  ],
+  "event_ids": [
+   "MAN-15-E014",
+   "MAN-17-E006"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-15-E014",
+    "uids": [
+     "MAN-15-0081",
+     "MAN-15-0082",
+     "MAN-15-0083",
+     "MAN-15-0084"
+    ],
+    "tamil": "வட திசை விஞ்சை மா நகர்த் தோன்றித் / தென் திசைப் பொதியில் ஓர் சிற்றியாற்று அடைகரை",
+    "gloss": "Kayacandikai, a woman from the northern Vidyadhara city, was cursed by a sage by a stream near Pothiyil and wanders with insatiable hunger"
+   },
+   {
+    "event_id": "MAN-17-E006",
+    "uids": [
+     "MAN-17-0035",
+     "MAN-17-0036",
+     "MAN-17-0037",
+     "MAN-17-0038"
+    ],
+    "tamil": "உண்டல் வேட்கையின் வரூஉம் விருச்சிகன் / கண்டனன் என்னைக் கருங் கனிச் சிதைவுடன்",
+    "gloss": "the sage, who ate only once in twelve years, cursed her to lose her sky-flying mantra and suffer elephant-fire hunger until he ate the fruit again"
+   }
+  ]
+ },
+ {
+  "id": "Q29",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who cursed the city of Pukār to be swallowed by the sea?",
+  "graph_answer": "initiator=manimekala_deity",
+  "answers": [
+   {
+    "initiator": "manimekala_deity"
+   }
+  ],
+  "event_ids": [
+   "MAN-25-E038"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-25-E038",
+    "uids": [
+     "MAN-25-0198",
+     "MAN-25-0199",
+     "MAN-25-0200"
+    ],
+    "tamil": "மணிமேகலா தெய்வம் மற்று அது பொறாஅள் / \"அணி நகர் தன்னை அலை கடல் கொள்க\" என",
+    "gloss": "the goddess Manimekala, unable to bear this, cursed the city to be taken by the sea, and so it happened"
+   }
+  ]
+ },
+ {
+  "id": "Q30",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who rescued the shipwrecked ancestor of the Buddha (Bodhisattva)?",
+  "graph_answer": "initiator=manimekala_deity",
+  "answers": [
+   {
+    "initiator": "manimekala_deity"
+   }
+  ],
+  "event_ids": [
+   "MAN-29-E003"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-29-E003",
+    "uids": [
+     "MAN-29-0013",
+     "MAN-29-0014",
+     "MAN-29-0015",
+     "MAN-29-0016"
+    ],
+    "tamil": "தன் விழாத் தவிர்தலின் வானவர் தலைவன் / நின் உயிர்த் தந்தை நெடுங் குலத்து உதித்த",
+    "gloss": "long ago, when her father's ancestor, the future Buddha, was shipwrecked and kept his vows for seven days at sea, Indra's throne shook and he sent the goddess Manimekala, who lifted him out of the sea"
+   }
+  ]
+ },
+ {
+  "id": "Q31",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who saves the sacrificial cow, and how is he punished socially?",
+  "graph_answer": "action_class=RESCUE_RELEASE, initiator=aputtiran, target=sacrificial_cow; action_class=FALSE_ACCUSE, initiator=vedic_brahmins, target=aputtiran",
+  "answers": [
+   {
+    "action_class": "RESCUE_RELEASE",
+    "initiator": "aputtiran",
+    "target": "sacrificial_cow"
+   },
+   {
+    "action_class": "FALSE_ACCUSE",
+    "initiator": "vedic_brahmins",
+    "target": "aputtiran"
+   }
+  ],
+  "event_ids": [
+   "MAN-13-E007",
+   "MAN-13-E011",
+   "MAN-13-E013",
+   "MAN-13-E016"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-13-E007",
+    "uids": [
+     "MAN-13-0035",
+     "MAN-13-0036",
+     "MAN-13-0037",
+     "MAN-13-0038"
+    ],
+    "tamil": "\"கள்ள வினையின் கடுந் துயர் பாழ்பட / நள் இருள் கொண்டு நடக்குவன்\" என்னும்",
+    "gloss": "resolving to end its suffering by stealth, he led the cow away at midnight"
+   },
+   {
+    "event_id": "MAN-13-E011",
+    "uids": [
+     "MAN-13-0057",
+     "MAN-13-0058",
+     "MAN-13-0059",
+     "MAN-13-0060"
+    ],
+    "tamil": "\"பொன் அணி நேமி வலம் கொள் சக்கரக் கை / மன் உயிர் முதல்வன் மகன் எமக்கு அருளிய",
+    "gloss": "the Brahmins say he scorns the holy Veda and is fit to be a cow's son"
+   },
+   {
+    "event_id": "MAN-13-E013",
+    "uids": [
+     "MAN-13-0070",
+     "MAN-13-0071",
+     "MAN-13-0089",
+     "MAN-13-0090"
+    ],
+    "tamil": "ஆங்கு அவர் தம்முள் ஓர் அந்தணன் உரைக்கும் / \"ஈங்கு இவன் தன் பிறப்பு யான் அறிகுவன்\" என",
+    "gloss": "one Brahmin reveals the boy's birth from Sali's confession and tells the others not to touch the base-born boy"
+   },
+   {
+    "event_id": "MAN-13-E016",
+    "uids": [
+     "MAN-13-0102",
+     "MAN-13-0103"
+    ],
+    "tamil": "\"ஆ கவர் கள்வன்\" என்று அந்தணர் உறைதரும் / கிராமம் எங்கணும் கடிஞையில் கல் இட",
+    "gloss": "calling him a cow-thief, Brahmins in every village put stones in his begging bowl"
+   }
+  ]
+ },
+ {
+  "id": "Q32",
+  "epic": "manimekalai",
+  "type": "role",
+  "question": "Whose rebirth does the Buddha-seat reveal?",
+  "graph_answer": "target=manimekalai; target=aputtiran",
+  "answers": [
+   {
+    "target": "manimekalai"
+   },
+   {
+    "target": "aputtiran"
+   }
+  ],
+  "event_ids": [
+   "MAN-25-E008",
+   "MAN-25-E024"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-25-E008",
+    "uids": [
+     "MAN-25-0034",
+     "MAN-25-0035",
+     "MAN-25-0036"
+    ],
+    "tamil": "பிணிப்பு அறு மாதவன் பீடிகை காண்டலும் / தொழுது வலம் கொள்ள அத் தூ மணிப்பீடிகைப்",
+    "gloss": "seeing the Buddha's seat she worships and circles it, and it reveals her past birth"
+   },
+   {
+    "event_id": "MAN-25-E024",
+    "uids": [
+     "MAN-25-0134",
+     "MAN-25-0135",
+     "MAN-25-0136",
+     "MAN-25-0137"
+    ],
+    "tamil": "வலம் கொண்டு ஏத்தினன் மன்னவன் மன்னவற்கு / உலந்த பிறவியை உயர் மணிப் பீடிகை",
+    "gloss": "he worships and circles the seat, and it shows him his past life like a mirror"
+   }
+  ]
+ },
+ {
+  "id": "Q33",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who commands Maṇimēkalai to go to Kāñci and protect it?",
+  "graph_answer": "initiator=masattuvan",
+  "answers": [
+   {
+    "initiator": "masattuvan"
+   }
+  ],
+  "event_ids": [
+   "MAN-28-E017"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-28-E017",
+    "uids": [
+     "MAN-28-0160",
+     "MAN-28-0161",
+     "MAN-28-0162"
+    ],
+    "tamil": "ஆர் உயிர் மருந்தே! அந் நாட்டு அகவயின் / கார் எனத் தோன்றிக் காத்தல் நின் கடன்' என",
+    "gloss": "he says it is her duty, as the medicine of life, to appear in that land like a raincloud and protect it"
+   }
+  ]
+ },
+ {
+  "id": "Q34",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who establishes the lotus-seat shrine at Kāñci?",
+  "graph_answer": "initiator=manimekalai",
+  "answers": [
+   {
+    "initiator": "manimekalai"
+   }
+  ],
+  "event_ids": [
+   "MAN-28-E028"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-28-E028",
+    "uids": [
+     "MAN-28-0207",
+     "MAN-28-0208",
+     "MAN-28-0209",
+     "MAN-28-0210"
+    ],
+    "tamil": "தீவகம் போன்ற காஅகம் பொருந்திக் / கண்டு உளம் சிறந்த காரிகை நல்லாள்",
+    "gloss": "delighted, she identifies it with the seat that showed her past birth; a lotus seat is made, and a shrine fit for worshipping Tivatilakai and Manimekala"
+   }
+  ]
+ },
+ {
+  "id": "Q35",
+  "epic": "manimekalai",
+  "type": "role",
+  "question": "Whom does Maṇimēkalai feed at Kāñci?",
+  "graph_answer": "beneficiary=all_beings; beneficiary=hungry_poor",
+  "answers": [
+   {
+    "beneficiary": "all_beings"
+   },
+   {
+    "beneficiary": "hungry_poor"
+   }
+  ],
+  "event_ids": [
+   "MAN-28-E030",
+   "MAN-28-E031"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-28-E030",
+    "uids": [
+     "MAN-28-0216",
+     "MAN-28-0217",
+     "MAN-28-0218",
+     "MAN-28-0219"
+    ],
+    "tamil": "தொழுதகை மாதர் தொழுதனள் ஏத்திப் / பங்கயப் பீடிகை பசிப் பிணி மருந்து எனும்",
+    "gloss": "she worships, sets the Amudasurabhi on the lotus seat, and calls out \"let all living beings come\""
+   },
+   {
+    "event_id": "MAN-28-E031",
+    "uids": [
+     "MAN-28-0220",
+     "MAN-28-0221",
+     "MAN-28-0222",
+     "MAN-28-0223"
+    ],
+    "tamil": "பைத்து அரவு அல்குல் பாவை தன் கிளவியின் / மொய்த்த மூ அறு பாடை மாக்களில்",
+    "gloss": "people of eighteen tongues gather (the blind, the deaf, the lame, the sick, ascetics, the hungry and the poor) with hundreds of thousands of animals, and the bowl becomes life-giving food for everyone who eats"
+   }
+  ]
+ },
+ {
+  "id": "Q36",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who kills his own son for pursuing a woman, in the embedded tale of canto 22?",
+  "graph_answer": "initiator=kakantan",
+  "answers": [
+   {
+    "initiator": "kakantan"
+   }
+  ],
+  "event_ids": [
+   "MAN-22-E011"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-22-E011",
+    "uids": [
+     "MAN-22-0078",
+     "MAN-22-0079"
+    ],
+    "tamil": "பூதம் உரைத்த நாளால் ஆங்கு அவன் / தாதை வாளால் தடியவும் பட்டனன்",
+    "gloss": "on the day the Bhuta named, the youth was cut down by his father's sword"
+   }
+  ]
+ },
+ {
+  "id": "Q37",
+  "epic": "manimekalai",
+  "type": "role",
+  "question": "Who is falsely slandered in Maṇimēkalai's embedded tales?",
+  "graph_answer": "target=aputtiran; target=visakai; target=sangaman",
+  "answers": [
+   {
+    "target": "aputtiran"
+   },
+   {
+    "target": "visakai"
+   },
+   {
+    "target": "sangaman"
+   }
+  ],
+  "event_ids": [
+   "MAN-13-E011",
+   "MAN-13-E013",
+   "MAN-13-E016",
+   "MAN-22-E012",
+   "MAN-26-E005"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-13-E011",
+    "uids": [
+     "MAN-13-0057",
+     "MAN-13-0058",
+     "MAN-13-0059",
+     "MAN-13-0060"
+    ],
+    "tamil": "\"பொன் அணி நேமி வலம் கொள் சக்கரக் கை / மன் உயிர் முதல்வன் மகன் எமக்கு அருளிய",
+    "gloss": "the Brahmins say he scorns the holy Veda and is fit to be a cow's son"
+   },
+   {
+    "event_id": "MAN-13-E013",
+    "uids": [
+     "MAN-13-0070",
+     "MAN-13-0071",
+     "MAN-13-0089",
+     "MAN-13-0090"
+    ],
+    "tamil": "ஆங்கு அவர் தம்முள் ஓர் அந்தணன் உரைக்கும் / \"ஈங்கு இவன் தன் பிறப்பு யான் அறிகுவன்\" என",
+    "gloss": "one Brahmin reveals the boy's birth from Sali's confession and tells the others not to touch the base-born boy"
+   },
+   {
+    "event_id": "MAN-13-E016",
+    "uids": [
+     "MAN-13-0102",
+     "MAN-13-0103"
+    ],
+    "tamil": "\"ஆ கவர் கள்வன்\" என்று அந்தணர் உறைதரும் / கிராமம் எங்கணும் கடிஞையில் கல் இட",
+    "gloss": "calling him a cow-thief, Brahmins in every village put stones in his begging bowl"
+   },
+   {
+    "event_id": "MAN-22-E012",
+    "uids": [
+     "MAN-22-0082",
+     "MAN-22-0083",
+     "MAN-22-0084",
+     "MAN-22-0085"
+    ],
+    "tamil": "தருமதத்தனும் தன் மாமன் மகள் / பெரு மதர் மழைக் கண் விசாகையும் பேணித்",
+    "gloss": "when Dharmadatta and his beautiful cousin Visakai grew up, the whole city gossiped that as cousins they had secretly married"
+   }
+  ]
+ },
+ {
+  "id": "Q38",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "To whom does Maṇimēkalai finally convert by taking refuge?",
+  "graph_answer": "target=three_jewels",
+  "answers": [
+   {
+    "target": "three_jewels"
+   }
+  ],
+  "event_ids": [
+   "MAN-30-E001"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-30-E001",
+    "uids": [
+     "MAN-30-0001",
+     "MAN-30-0002",
+     "MAN-30-0003",
+     "MAN-30-0004"
+    ],
+    "tamil": "தானம் தாங்கிச் சீலம் தலைநின்று / போன பிறப்பில் புகுந்ததை உணர்ந்தோள்",
+    "gloss": "she who knew her past birth through giving and virtue bows three times to the Three Jewels and takes refuge"
+   }
+  ]
+ },
+ {
+  "id": "Q39",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who challenges King Puṇṇiyarācaṉ (Āputtiraṉ) when he wants to renounce?",
+  "graph_answer": "initiator=janamitran",
+  "answers": [
+   {
+    "initiator": "janamitran"
+   }
+  ],
+  "event_ids": [
+   "MAN-25-E020"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-25-E020",
+    "uids": [
+     "MAN-25-0116",
+     "MAN-25-0117",
+     "MAN-25-0118"
+    ],
+    "tamil": "தன் உயிர்க்கு இரங்கான் பிற உயிர் ஓம்பும் / மன் உயிர் முதல்வன் அறமும் ஈது அன்றால்",
+    "gloss": "even the Buddha's dharma, which protects others before oneself, is not this; the king has erred"
+   }
+  ]
+ },
+ {
+  "id": "Q40",
+  "epic": "manimekalai",
+  "type": "lookup",
+  "question": "Who, in Rāhulaṉ's past life, was killed by the prince?",
+  "graph_answer": "target=cook",
+  "answers": [
+   {
+    "target": "cook"
+   }
+  ],
+  "event_ids": [
+   "MAN-21-E009"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-21-E009",
+    "uids": [
+     "MAN-21-0053",
+     "MAN-21-0054",
+     "MAN-21-0055",
+     "MAN-21-0056"
+    ],
+    "tamil": "மாலை நீங்க மனம் மகிழ்வு எய்தி / காலை தோன்ற வேலையின் வரூஉ",
+    "gloss": "when the cook slipped and broke the vessels, Rahulan, angry that the ascetics' meal was late, cut off his head and shoulders with a sword; that karma returned"
+   }
+  ]
+ },
+ {
+  "id": "Q41",
+  "epic": "silappatikaram",
+  "type": "attribution",
+  "question": "Is the burning of Madurai in canto 18 an enacted event or a prophecy?",
+  "graph_answer": "narrative_status=PROPHECY",
+  "answers": [
+   {
+    "narrative_status": "PROPHECY"
+   }
+  ],
+  "event_ids": [
+   "SIL-18-E012"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-18-E012",
+    "uids": [
+     "SIL-18-0053"
+    ],
+    "tamil": "ஒள்ளெரி உண்ணுமிவ் வூரென்ற தொருகுரல்.",
+    "gloss": "the voice foretells that bright fire will consume this city"
+   }
+  ]
+ },
+ {
+  "id": "Q42",
+  "epic": "silappatikaram",
+  "type": "attribution",
+  "question": "In canto 9, is Kaṇṇaki's challenge to the king enacted or dreamt/foretold?",
+  "graph_answer": "narrative_status=PROPHECY",
+  "answers": [
+   {
+    "narrative_status": "PROPHECY"
+   }
+  ],
+  "event_ids": [
+   "SIL-09-E015"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-09-E015",
+    "uids": [
+     "SIL-09-0049",
+     "SIL-09-0050"
+    ],
+    "tamil": "கோவலற்கு உற்றதுஓர் தீங்குஎன்று அதுகேட்டுக் / காவலன் முன்னர்யான் கட்டுரைத்தேன் காவலனோடு",
+    "gloss": "in the dream she argues her case before the king"
+   }
+  ]
+ },
+ {
+  "id": "Q43",
+  "epic": "manimekalai",
+  "type": "attribution",
+  "question": "Is Maṇimēkalai's imprisonment in canto 21 narrated or foretold?",
+  "graph_answer": "narrative_status=PROPHECY",
+  "answers": [
+   {
+    "narrative_status": "PROPHECY"
+   }
+  ],
+  "event_ids": [
+   "MAN-21-E011"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-21-E011",
+    "uids": [
+     "MAN-21-0072",
+     "MAN-21-0073",
+     "MAN-21-0074",
+     "MAN-21-0075"
+    ],
+    "tamil": "இன்னும் கேளாய் இளங் கொடி நல்லாய்! / மன்னவன் மகற்கு வருந்து துயர் எய்தி",
+    "gloss": "it foretells that the king, grieving for his son and heeding the monks, will imprison her"
+   }
+  ]
+ },
+ {
+  "id": "Q44",
+  "epic": "manimekalai",
+  "type": "attribution",
+  "question": "Is the slander of Maṇimēkalai in canto 23 carried out or only planned?",
+  "graph_answer": "narrative_status=HYPOTHETICAL",
+  "answers": [
+   {
+    "narrative_status": "HYPOTHETICAL"
+   }
+  ],
+  "event_ids": [
+   "MAN-23-E009"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-23-E009",
+    "uids": [
+     "MAN-23-0046",
+     "MAN-23-0047"
+    ],
+    "tamil": "புணர் குறி செய்து \"பொருந்தினள்\" என்னும் / பான்மைக் கட்டுரை பலர்க்கு உரை' என்றே",
+    "gloss": "the plan includes slandering her as unchaste"
+   }
+  ]
+ },
+ {
+  "id": "Q45",
+  "epic": "manimekalai",
+  "type": "attribution",
+  "question": "In canto 25, is 'dharma is food, clothing and shelter for all' an action or a teaching?",
+  "graph_answer": "narrative_status=DOCTRINAL",
+  "answers": [
+   {
+    "narrative_status": "DOCTRINAL"
+   }
+  ],
+  "event_ids": [
+   "MAN-25-E047"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-25-E047",
+    "uids": [
+     "MAN-25-0228",
+     "MAN-25-0229",
+     "MAN-25-0230",
+     "MAN-25-0231"
+    ],
+    "tamil": "\"அறம் எனப்படுவது யாது?\" எனக் கேட்பின் / மறவாது இது கேள் மன் உயிர்க்கு எல்லாம்",
+    "gloss": "she teaches that dharma is nothing but giving food, clothing and shelter to all living beings"
+   }
+  ]
+ },
+ {
+  "id": "Q46",
+  "epic": "manimekalai",
+  "type": "attribution",
+  "question": "Is the prohibition on killing in Maṇimēkalai enacted or doctrinal?",
+  "graph_answer": "section_no=6, narrative_status=DOCTRINAL; section_no=16, narrative_status=DOCTRINAL; section_no=24, narrative_status=DOCTRINAL",
+  "answers": [
+   {
+    "section_no": 6,
+    "narrative_status": "DOCTRINAL"
+   },
+   {
+    "section_no": 16,
+    "narrative_status": "DOCTRINAL"
+   },
+   {
+    "section_no": 24,
+    "narrative_status": "DOCTRINAL"
+   }
+  ],
+  "event_ids": [
+   "MAN-06-E015",
+   "MAN-16-E019",
+   "MAN-24-E018"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-06-E015",
+    "uids": [
+     "MAN-06-0162",
+     "MAN-06-0163",
+     "MAN-06-0164",
+     "MAN-06-0165"
+    ],
+    "tamil": "'கொலை அறம் ஆம்' எனும் தொழில் மாக்கள் / அவலப் படிற்று உரை ஆங்கு அது மடவாய்",
+    "gloss": "she added that the claim of those who say killing is dharma is a cruel lie"
+   },
+   {
+    "event_id": "MAN-16-E019",
+    "uids": [
+     "MAN-16-0116",
+     "MAN-16-0117"
+    ],
+    "tamil": "மூத்து விளி மா ஒழித்து எவ் உயிர்மாட்டும் / தீத்திறம் ஒழிக!\" எனச் சிறுமகன் உரைப்போன்",
+    "gloss": "and, except for old animals already dying, cease harming any living being"
+   },
+   {
+    "event_id": "MAN-24-E018",
+    "uids": [
+     "MAN-24-0123",
+     "MAN-24-0124",
+     "MAN-24-0125",
+     "MAN-24-0126"
+    ],
+    "tamil": "\"தீவினை என்பது யாது?\" என வினவின் / ஆய் தொடி நல்லாய்! ஆங்கு அது கேளாய்",
+    "gloss": "he lists the ten evil deeds of body, speech and mind (killing, theft, lust; lies, slander, harsh and idle words; greed, anger, false views), which lead to rebirth as animals, ghosts or hell-beings"
+   }
+  ]
+ },
+ {
+  "id": "Q47",
+  "epic": "silappatikaram",
+  "type": "attribution",
+  "question": "Are the moral injunctions of canto 30 (do not kill, do not bear false witness) events?",
+  "graph_answer": "action_class=TEACH, narrative_status=DOCTRINAL; action_class=KILL, narrative_status=DOCTRINAL; action_class=GIVE_ALMS, narrative_status=DOCTRINAL; action_class=FALSE_ACCUSE, narrative_status=DOCTRINAL; action_class=PROTECT, narrative_status=DOCTRINAL",
+  "answers": [
+   {
+    "action_class": "TEACH",
+    "narrative_status": "DOCTRINAL"
+   },
+   {
+    "action_class": "KILL",
+    "narrative_status": "DOCTRINAL"
+   },
+   {
+    "action_class": "GIVE_ALMS",
+    "narrative_status": "DOCTRINAL"
+   },
+   {
+    "action_class": "FALSE_ACCUSE",
+    "narrative_status": "DOCTRINAL"
+   },
+   {
+    "action_class": "PROTECT",
+    "narrative_status": "DOCTRINAL"
+   }
+  ],
+  "event_ids": [
+   "SIL-30-E015",
+   "SIL-30-E022",
+   "SIL-30-E023",
+   "SIL-30-E024",
+   "SIL-30-E025",
+   "SIL-30-E026",
+   "SIL-30-E027"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-30-E015",
+    "uids": [
+     "SIL-30-0136",
+     "SIL-30-0137",
+     "SIL-30-0138",
+     "SIL-30-0139"
+    ],
+    "tamil": "நற்றிறம் புரிந்தோர் பொற்படி யெய்தலும் / அற்புளஞ் சிறந்தோர் பற்றுவழிச் சேறலும்",
+    "gloss": "that the good reach heaven, the loving follow their attachments, and good and evil deeds bear fruit is nothing new"
+   },
+   {
+    "event_id": "SIL-30-E022",
+    "uids": [
+     "SIL-30-0187"
+    ],
+    "tamil": "தெய்வந் தெளிமின்; தெளிந்தோர்ப் பேணுமின்;",
+    "gloss": "the poet's closing teaching: trust in the divine and honour the wise"
+   },
+   {
+    "event_id": "SIL-30-E023",
+    "uids": [
+     "SIL-30-0189"
+    ],
+    "tamil": "ஊனூண் துறமின்; உயிர்க்கொலை நீங்குமின்;",
+    "gloss": "give up meat and give up killing"
+   },
+   {
+    "event_id": "SIL-30-E024",
+    "uids": [
+     "SIL-30-0190"
+    ],
+    "tamil": "தானஞ் செய்ம்மின்; தவம்பல தாங்குமின் ;",
+    "gloss": "give alms and perform penance"
+   }
+  ]
+ },
+ {
+  "id": "Q48",
+  "epic": "manimekalai",
+  "type": "negative",
+  "question": "Does Maṇimēkalai ever initiate an enacted HARM event?",
+  "graph_answer": "no",
+  "answers": [],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q49",
+  "epic": "silappatikaram",
+  "type": "negative",
+  "question": "Does Kaṇṇaki initiate any REFORM event?",
+  "graph_answer": "no",
+  "answers": [],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q50",
+  "epic": "silappatikaram",
+  "type": "negative",
+  "question": "Does Mātavi initiate any enacted JUSTICE event in Silappatikāram?",
+  "graph_answer": "no",
+  "answers": [],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q51",
+  "epic": "manimekalai",
+  "type": "negative",
+  "question": "Does Udayakumāraṉ initiate any enacted CARE event toward Maṇimēkalai?",
+  "graph_answer": "no",
+  "answers": [],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q52",
+  "epic": "silappatikaram",
+  "type": "multihop",
+  "question": "After the false accusation of Kōvalaṉ, which JUSTICE events have him as target and who initiates them?",
+  "graph_answer": "action_class=ACKNOWLEDGE_WRONG, initiator=kovalan, section_no=16; action_class=JUDGE, initiator=pandiyan, section_no=16; action_class=PROVE_TESTIFY, initiator=suryan, section_no=18; action_class=PROVE_TESTIFY, initiator=kannaki, section_no=19; action_class=CHALLENGE_VERDICT, initiator=kannaki, section_no=19; action_class=PROVE_TESTIFY, initiator=kannaki, section_no=20; action_class=JUDGE, initiator=pandiyan, section_no=20; action_class=ACKNOWLEDGE_WRONG, initiator=pandiyan, section_no=20",
+  "answers": [
+   {
+    "action_class": "ACKNOWLEDGE_WRONG",
+    "initiator": "kovalan",
+    "section_no": 16
+   },
+   {
+    "action_class": "JUDGE",
+    "initiator": "pandiyan",
+    "section_no": 16
+   },
+   {
+    "action_class": "PROVE_TESTIFY",
+    "initiator": "suryan",
+    "section_no": 18
+   },
+   {
+    "action_class": "PROVE_TESTIFY",
+    "initiator": "kannaki",
+    "section_no": 19
+   },
+   {
+    "action_class": "CHALLENGE_VERDICT",
+    "initiator": "kannaki",
+    "section_no": 19
+   },
+   {
+    "action_class": "PROVE_TESTIFY",
+    "initiator": "kannaki",
+    "section_no": 20
+   },
+   {
+    "action_class": "JUDGE",
+    "initiator": "pandiyan",
+    "section_no": 20
+   },
+   {
+    "action_class": "ACKNOWLEDGE_WRONG",
+    "initiator": "pandiyan",
+    "section_no": 20
+   }
+  ],
+  "event_ids": [
+   "SIL-16-E014",
+   "SIL-16-E036",
+   "SIL-18-E011",
+   "SIL-19-E001",
+   "SIL-19-E008",
+   "SIL-20-E012",
+   "SIL-20-E013",
+   "SIL-20-E017"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-16-E014",
+    "uids": [
+     "SIL-16-0063",
+     "SIL-16-0064",
+     "SIL-16-0065",
+     "SIL-16-0066"
+    ],
+    "tamil": "வறுமொழி யாளரொடு வம்பப் பரத்தரொடு / குறுமொழி கோட்டி நெடுநகை புக்குப்",
+    "gloss": "he confesses that in idle company he disobeyed his parents and wronged her"
+   },
+   {
+    "event_id": "SIL-16-E036",
+    "uids": [
+     "SIL-16-0148",
+     "SIL-16-0149"
+    ],
+    "tamil": "வினைவிளை கால மாதலின் யாவதும் / சினையலர் வேம்பன் தேரான் ஆகி",
+    "gloss": "because the time of karmic fruition had come, the king does not inquire"
+   },
+   {
+    "event_id": "SIL-18-E011",
+    "uids": [
+     "SIL-18-0052"
+    ],
+    "tamil": "கள்வனோ அல்லன் கருங்கயற்கண் மாதராய்",
+    "gloss": "a voice from the Sun answers that he is no thief"
+   },
+   {
+    "event_id": "SIL-19-E001",
+    "uids": [
+     "SIL-19-0001",
+     "SIL-19-0002",
+     "SIL-19-0003",
+     "SIL-19-0004"
+    ],
+    "tamil": "என்றனன் வெய்யோன் இலங்கீர் வளைத்தோளி / நின்றிலள் நின்ற சிலம்பொன்று கையேந்தி",
+    "gloss": "holding one anklet, Kannaki tells the chaste women of the unjust king's city that her husband was no thief but was killed for her anklet"
+   }
+  ]
+ },
+ {
+  "id": "Q53",
+  "epic": "manimekalai",
+  "type": "multihop",
+  "question": "Trace the prison reform chain in canto 19: request, release, transformation.",
+  "graph_answer": "action_class=REQUEST_REFORM, initiator=manimekalai, target=prison, beneficiary=prisoners; action_class=RESCUE_RELEASE, initiator=mavankilli, target=prisoners, beneficiary=prisoners; action_class=TRANSFORM_INSTITUTION, initiator=mavankilli, target=prison, beneficiary=aravor",
+  "answers": [
+   {
+    "action_class": "REQUEST_REFORM",
+    "initiator": "manimekalai",
+    "target": "prison",
+    "beneficiary": "prisoners"
+   },
+   {
+    "action_class": "RESCUE_RELEASE",
+    "initiator": "mavankilli",
+    "target": "prisoners",
+    "beneficiary": "prisoners"
+   },
+   {
+    "action_class": "TRANSFORM_INSTITUTION",
+    "initiator": "mavankilli",
+    "target": "prison",
+    "beneficiary": "aravor"
+   }
+  ],
+  "event_ids": [
+   "MAN-19-E019",
+   "MAN-19-E020",
+   "MAN-19-E021"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-19-E019",
+    "uids": [
+     "MAN-19-0157",
+     "MAN-19-0158"
+    ],
+    "tamil": "'சிறையோர் கோட்டம் சீத்து அருள் நெஞ்சத்து / அறவோர்க்கு ஆக்குமது வாழியர்!' என",
+    "gloss": "she answers: clear out the prison and, with a compassionate heart, make it a house for the virtuous"
+   },
+   {
+    "event_id": "MAN-19-E020",
+    "uids": [
+     "MAN-19-0159"
+    ],
+    "tamil": "அருஞ் சிறை விட்டு ஆங்கு ஆய் இழை உரைத்த",
+    "gloss": "the king releases the prisoners from their harsh confinement"
+   },
+   {
+    "event_id": "MAN-19-E021",
+    "uids": [
+     "MAN-19-0159",
+     "MAN-19-0160",
+     "MAN-19-0161",
+     "MAN-19-0162"
+    ],
+    "tamil": "அருஞ் சிறை விட்டு ஆங்கு ஆய் இழை உரைத்த / பெருந் தவர் தம்மால் பெரும் பொருள் எய்த",
+    "gloss": "so that the great ascetics she spoke of might gain great merit, the king made the prison, now emptied of offenders, into a house of dharma for the virtuous"
+   }
+  ]
+ },
+ {
+  "id": "Q54",
+  "epic": "silappatikaram",
+  "type": "multihop",
+  "question": "What chain of events follows Kaṇṇaki's curse-like vow in canto 21?",
+  "graph_answer": "action_class=RETRIBUTION, initiator=None, target=None; action_class=RETRIBUTION, initiator=kannaki, target=madurai; action_class=DESTROY_BURN, initiator=kannaki, target=madurai; action_class=DESTROY_BURN, initiator=agni, target=madurai",
+  "answers": [
+   {
+    "action_class": "RETRIBUTION",
+    "initiator": null,
+    "target": null
+   },
+   {
+    "action_class": "RETRIBUTION",
+    "initiator": "kannaki",
+    "target": "madurai"
+   },
+   {
+    "action_class": "DESTROY_BURN",
+    "initiator": "kannaki",
+    "target": "madurai"
+   },
+   {
+    "action_class": "DESTROY_BURN",
+    "initiator": "agni",
+    "target": "madurai"
+   }
+  ],
+  "event_ids": [
+   "SIL-21-E002",
+   "SIL-21-E006",
+   "SIL-21-E007",
+   "SIL-21-E010"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-21-E002",
+    "uids": [
+     "SIL-21-0003",
+     "SIL-21-0004"
+    ],
+    "tamil": "முற்பகற் செய்தான் பிறன்கேடு தன்கேடு / பிற்பகற் காண்குறூஉம் பெற்றியகாண் நற்பகலே",
+    "gloss": "she says that whoever harms another in the morning meets his own ruin by afternoon"
+   },
+   {
+    "event_id": "SIL-21-E006",
+    "uids": [
+     "SIL-21-0039",
+     "SIL-21-0040",
+     "SIL-21-0041",
+     "SIL-21-0042"
+    ],
+    "tamil": "நான்மாடக் கூடல் மகளிரு மைந்தரும் / வானக் கடவளரும் மாதவருங் கேட்டீமின்",
+    "gloss": "she calls on the men and women of Madurai, the gods and the ascetics: I rage against the royal city that wronged my beloved; I am blameless"
+   },
+   {
+    "event_id": "SIL-21-E007",
+    "uids": [
+     "SIL-21-0043",
+     "SIL-21-0044",
+     "SIL-21-0045",
+     "SIL-21-0046"
+    ],
+    "tamil": "இடமுலை கையால் திருகி மதுரை / வலமுறை மும்முறை வாரா அலமந்து",
+    "gloss": "she twists off her left breast, circles Madurai three times and flings it into the street"
+   },
+   {
+    "event_id": "SIL-21-E010",
+    "uids": [
+     "SIL-21-0055",
+     "SIL-21-0056",
+     "SIL-21-0057"
+    ],
+    "tamil": "தீத்திறத்தார் பக்கமே சேர்கென்று காய்த்திய / பொற்றொடி ஏவப் புகையழல் மண்டிற்றே",
+    "gloss": "at the furious woman's command, smoke and flame engulf Koodal"
+   }
+  ]
+ },
+ {
+  "id": "Q55",
+  "epic": "manimekalai",
+  "type": "multihop",
+  "question": "How does Rājamātēvi move from harm to reconciliation in canto 23?",
+  "graph_answer": "action_class=CONSOLE, initiator=vasantavai, target=None; action_class=CONSOLE, initiator=vasantavai, target=udayakumaran; action_class=DECEIVE, initiator=rajamadevi, target=manimekalai; action_class=RESCUE_RELEASE, initiator=mavankilli, target=manimekalai; action_class=WOUND_STRIKE, initiator=rajamadevi, target=manimekalai; action_class=FALSE_ACCUSE, initiator=rajamadevi, target=manimekalai; action_class=IMPRISON, initiator=rajamadevi, target=manimekalai; action_class=ACKNOWLEDGE_WRONG, initiator=rajamadevi, target=manimekalai; action_class=RETRIBUTION, initiator=None, target=udayakumaran; action_class=PROVE_TESTIFY, initiator=manimekalai, target=rajamadevi; action_class=CONSOLE, initiator=manimekalai, target=None; action_class=FORGIVE, initiator=manimekalai, target=rajamadevi",
+  "answers": [
+   {
+    "action_class": "CONSOLE",
+    "initiator": "vasantavai",
+    "target": null
+   },
+   {
+    "action_class": "CONSOLE",
+    "initiator": "vasantavai",
+    "target": "udayakumaran"
+   },
+   {
+    "action_class": "DECEIVE",
+    "initiator": "rajamadevi",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "RESCUE_RELEASE",
+    "initiator": "mavankilli",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "WOUND_STRIKE",
+    "initiator": "rajamadevi",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "FALSE_ACCUSE",
+    "initiator": "rajamadevi",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "IMPRISON",
+    "initiator": "rajamadevi",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "ACKNOWLEDGE_WRONG",
+    "initiator": "rajamadevi",
+    "target": "manimekalai"
+   },
+   {
+    "action_class": "RETRIBUTION",
+    "initiator": null,
+    "target": "udayakumaran"
+   },
+   {
+    "action_class": "PROVE_TESTIFY",
+    "initiator": "manimekalai",
+    "target": "rajamadevi"
+   },
+   {
+    "action_class": "CONSOLE",
+    "initiator": "manimekalai",
+    "target": null
+   },
+   {
+    "action_class": "FORGIVE",
+    "initiator": "manimekalai",
+    "target": "rajamadevi"
+   }
+  ],
+  "event_ids": [
+   "MAN-23-E001",
+   "MAN-23-E002",
+   "MAN-23-E003",
+   "MAN-23-E005",
+   "MAN-23-E006",
+   "MAN-23-E007",
+   "MAN-23-E008",
+   "MAN-23-E009",
+   "MAN-23-E012",
+   "MAN-23-E014",
+   "MAN-23-E017",
+   "MAN-23-E019",
+   "MAN-23-E020",
+   "MAN-23-E026",
+   "MAN-23-E028"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-23-E001",
+    "uids": [
+     "MAN-23-0001",
+     "MAN-23-0002",
+     "MAN-23-0006",
+     "MAN-23-0007"
+    ],
+    "tamil": "மன்னவன் அருளால் வாசந்தவை எனும் / நல் நெடுங் கூந்தல் நரை மூதாட்டி",
+    "gloss": "by the king's grace, the old counsellor Vasantavai, skilled in words that heal sorrow, hurries to Queen Rajamadevi and greets her"
+   },
+   {
+    "event_id": "MAN-23-E002",
+    "uids": [
+     "MAN-23-0011",
+     "MAN-23-0012",
+     "MAN-23-0013",
+     "MAN-23-0014"
+    ],
+    "tamil": "'கொற்றம் கொண்டு குடி புறங்காத்து / செற்றத் தெவ்வர் தேஎம் தமது ஆக்கியும்",
+    "gloss": "she tells the queen that kings of this line die in battle or on the sacred grass, but her son died neither defending his land nor conquering another, so she must not grieve before the king"
+   },
+   {
+    "event_id": "MAN-23-E003",
+    "uids": [
+     "MAN-23-0021",
+     "MAN-23-0022",
+     "MAN-23-0023"
+    ],
+    "tamil": "கையாற்று உள்ளம் கரந்து அகத்து அடக்கி / பொய்யாற்று ஒழுக்கம் கொண்டு புறம் மறைத்து",
+    "gloss": "the queen hides her grief behind a false manner and resolves to work treachery on Manimekalai"
+   },
+   {
+    "event_id": "MAN-23-E005",
+    "uids": [
+     "MAN-23-0031",
+     "MAN-23-0032",
+     "MAN-23-0033",
+     "MAN-23-0034"
+    ],
+    "tamil": "'சிறப்பின் பாலார் மக்கள் அல்லார் / மறப்பின் பாலார் மன்னர்க்கு' என்பது",
+    "gloss": "the king, citing the maxim that kings should forget offences, tells her to end the girl's imprisonment"
+   }
+  ]
+ },
+ {
+  "id": "Q56",
+  "epic": "silappatikaram",
+  "type": "multihop",
+  "question": "Which kings across Silappatikāram release prisoners or captives?",
+  "graph_answer": "initiator=chola_king, narrative_status=NARRATED_EVENT, section_no=5; initiator=pandya_ancestor, narrative_status=EMBEDDED_PAST, section_no=23; initiator=chenguttuvan, narrative_status=NARRATED_EVENT, section_no=27; initiator=chenguttuvan, narrative_status=HYPOTHETICAL, section_no=27; initiator=chenguttuvan, narrative_status=NARRATED_EVENT, section_no=28",
+  "answers": [
+   {
+    "initiator": "chola_king",
+    "narrative_status": "NARRATED_EVENT",
+    "section_no": 5
+   },
+   {
+    "initiator": "pandya_ancestor",
+    "narrative_status": "EMBEDDED_PAST",
+    "section_no": 23
+   },
+   {
+    "initiator": "chenguttuvan",
+    "narrative_status": "NARRATED_EVENT",
+    "section_no": 27
+   },
+   {
+    "initiator": "chenguttuvan",
+    "narrative_status": "HYPOTHETICAL",
+    "section_no": 27
+   },
+   {
+    "initiator": "chenguttuvan",
+    "narrative_status": "NARRATED_EVENT",
+    "section_no": 28
+   }
+  ],
+  "event_ids": [
+   "SIL-05-E012",
+   "SIL-23-E019",
+   "SIL-27-E030",
+   "SIL-27-E032",
+   "SIL-28-E013",
+   "SIL-28-E016"
+  ],
+  "evidence": [
+   {
+    "event_id": "SIL-05-E012",
+    "uids": [
+     "SIL-05-0182",
+     "SIL-05-0183"
+    ],
+    "tamil": "கொடித்தேர் வேந்தனொடு கூடா மன்னர் / அடித்தளை நீக்க அருள்சிறந்து ஒருபால்,",
+    "gloss": "out of grace the fetters of kings hostile to the Chola are removed"
+   },
+   {
+    "event_id": "SIL-23-E019",
+    "uids": [
+     "SIL-23-0126",
+     "SIL-23-0127",
+     "SIL-23-0128",
+     "SIL-23-0129"
+    ],
+    "tamil": "சிறைப்படு கோட்டஞ் சீமின் யாவதுங் / கறைப்படு மாக்கள் கறைவீடு செய்ம்மின்",
+    "gloss": "by drum on an elephant the king proclaimed: open the prisons, release the guilty, remit dues and let finders keep treasure"
+   },
+   {
+    "event_id": "SIL-27-E030",
+    "uids": [
+     "SIL-27-0177",
+     "SIL-27-0178"
+    ],
+    "tamil": "ஆரிய மன்னர் ஐயிரு பதின்மரைச் / சீர்கெழு நன்னாட்டுச் செல்கவென் றேவித்",
+    "gloss": "he sends the captive Aryan kings back to their own lands"
+   },
+   {
+    "event_id": "SIL-27-E032",
+    "uids": [
+     "SIL-27-0225",
+     "SIL-27-0226",
+     "SIL-27-0227",
+     "SIL-27-0228"
+    ],
+    "tamil": "வடதிசை மன்னர் மன்னெயின் முருக்கிக் / கவடி வித்திய கழுதையே ருழவன்",
+    "gloss": "ploughmen sing that the Chera's return will bring the white festival that frees kings from their fetters"
+   }
+  ]
+ },
+ {
+  "id": "Q57",
+  "epic": "manimekalai",
+  "type": "multihop",
+  "question": "Which kings in Maṇimēkalai establish institutions or shrines, and at whose prompting?",
+  "graph_answer": "initiator=mavankilli, target=prison, section_no=19; initiator=mavankilli, target=charity_house, section_no=20; initiator=kovalan_ancestor, target=caitya, section_no=28; initiator=ilankilli, target=caitya, section_no=28; initiator=ilankilli, target=replica_manipallavam, section_no=28; initiator=manimekalai, target=lotus_seat_shrine, section_no=28",
+  "answers": [
+   {
+    "initiator": "mavankilli",
+    "target": "prison",
+    "section_no": 19
+   },
+   {
+    "initiator": "mavankilli",
+    "target": "charity_house",
+    "section_no": 20
+   },
+   {
+    "initiator": "kovalan_ancestor",
+    "target": "caitya",
+    "section_no": 28
+   },
+   {
+    "initiator": "ilankilli",
+    "target": "caitya",
+    "section_no": 28
+   },
+   {
+    "initiator": "ilankilli",
+    "target": "replica_manipallavam",
+    "section_no": 28
+   },
+   {
+    "initiator": "manimekalai",
+    "target": "lotus_seat_shrine",
+    "section_no": 28
+   }
+  ],
+  "event_ids": [
+   "MAN-19-E021",
+   "MAN-20-E001",
+   "MAN-28-E011",
+   "MAN-28-E021",
+   "MAN-28-E027",
+   "MAN-28-E028"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-19-E021",
+    "uids": [
+     "MAN-19-0159",
+     "MAN-19-0160",
+     "MAN-19-0161",
+     "MAN-19-0162"
+    ],
+    "tamil": "அருஞ் சிறை விட்டு ஆங்கு ஆய் இழை உரைத்த / பெருந் தவர் தம்மால் பெரும் பொருள் எய்த",
+    "gloss": "so that the great ascetics she spoke of might gain great merit, the king made the prison, now emptied of offenders, into a house of dharma for the virtuous"
+   },
+   {
+    "event_id": "MAN-20-E001",
+    "uids": [
+     "MAN-20-0001",
+     "MAN-20-0002",
+     "MAN-20-0005",
+     "MAN-20-0006"
+    ],
+    "tamil": "அரசன் ஆணையின் ஆய் இழை அருளால் / நிரயக் கொடுஞ் சிறை நீக்கிய கோட்டம்",
+    "gloss": "by the king's order and Manimekalai's grace, the former prison is furnished with a Buddha temple, a monastery, kitchens and dining halls"
+   },
+   {
+    "event_id": "MAN-28-E011",
+    "uids": [
+     "MAN-28-0130",
+     "MAN-28-0131",
+     "MAN-28-0132"
+    ],
+    "tamil": "தொழு தவம் புரிந்தோன் சுகதற்கு இயற்றிய / வான் ஓங்கு சிமையத்து வால் ஒளிச் சயித்தம்",
+    "gloss": "the tall white caitya he built for the Buddha, to end the suffering of all"
+   },
+   {
+    "event_id": "MAN-28-E021",
+    "uids": [
+     "MAN-28-0172",
+     "MAN-28-0173",
+     "MAN-28-0174"
+    ],
+    "tamil": "தொடு கழல் கிள்ளி துணை இளங் கிள்ளி / செம் பொன் மாச் சினைத் திருமணிப் பாசடைப்",
+    "gloss": "Ilankilli, the king's brother, had built the caitya"
+   }
+  ]
+ },
+ {
+  "id": "Q58",
+  "epic": "manimekalai",
+  "type": "multihop",
+  "question": "Who protects Maṇimēkalai from harm, and from whom?",
+  "graph_answer": "initiator=madhavi, section_no=2; initiator=sutamati, section_no=3; initiator=sutamati, section_no=4; initiator=manimekala_deity, section_no=6; initiator=manimekala_deity, section_no=7; initiator=manimekala_deity, section_no=10; initiator=manimekala_deity, section_no=18; initiator=manimekalai, section_no=18; initiator=chitra_deity, section_no=19; initiator=manimekalai, section_no=19; initiator=kantirpavai, section_no=20; initiator=chakravala_monks, section_no=22; initiator=manimekalai, section_no=23; initiator=rajamadevi, section_no=24",
+  "answers": [
+   {
+    "initiator": "madhavi",
+    "section_no": 2
+   },
+   {
+    "initiator": "sutamati",
+    "section_no": 3
+   },
+   {
+    "initiator": "sutamati",
+    "section_no": 4
+   },
+   {
+    "initiator": "manimekala_deity",
+    "section_no": 6
+   },
+   {
+    "initiator": "manimekala_deity",
+    "section_no": 7
+   },
+   {
+    "initiator": "manimekala_deity",
+    "section_no": 10
+   },
+   {
+    "initiator": "manimekala_deity",
+    "section_no": 18
+   },
+   {
+    "initiator": "manimekalai",
+    "section_no": 18
+   },
+   {
+    "initiator": "chitra_deity",
+    "section_no": 19
+   },
+   {
+    "initiator": "manimekalai",
+    "section_no": 19
+   },
+   {
+    "initiator": "kantirpavai",
+    "section_no": 20
+   },
+   {
+    "initiator": "chakravala_monks",
+    "section_no": 22
+   },
+   {
+    "initiator": "manimekalai",
+    "section_no": 23
+   },
+   {
+    "initiator": "rajamadevi",
+    "section_no": 24
+   }
+  ],
+  "event_ids": [
+   "MAN-02-E007",
+   "MAN-03-E007",
+   "MAN-04-E009",
+   "MAN-06-E004",
+   "MAN-07-E003",
+   "MAN-10-E009",
+   "MAN-18-E009",
+   "MAN-18-E020",
+   "MAN-19-E001",
+   "MAN-19-E003",
+   "MAN-20-E014",
+   "MAN-22-E002",
+   "MAN-23-E010",
+   "MAN-24-E011"
+  ],
+  "evidence": [
+   {
+    "event_id": "MAN-02-E007",
+    "uids": [
+     "MAN-02-0055",
+     "MAN-02-0056",
+     "MAN-02-0057"
+    ],
+    "tamil": "மா பெரும் பத்தினி மகள் மணிமேகலை / அருந் தவப் படுத்தல் அல்லது யாவதும்",
+    "gloss": "she declares that Manimekalai, daughter of that great Pattini, will be given to penance and never to the evil trade"
+   },
+   {
+    "event_id": "MAN-03-E007",
+    "uids": [
+     "MAN-03-0042",
+     "MAN-03-0043",
+     "MAN-03-0044",
+     "MAN-03-0045"
+    ],
+    "tamil": "மணிப் பூங் கொம்பர் மணிமேகலை தான் / தனித்து அலர் கொய்யும் தகைமையள் அல்லள்",
+    "gloss": "she warns that Manimekalai must not pick flowers alone, for other groves have royal guards or dangerous spirits"
+   },
+   {
+    "event_id": "MAN-04-E009",
+    "uids": [
+     "MAN-04-0086",
+     "MAN-04-0087",
+     "MAN-04-0088",
+     "MAN-04-0089"
+    ],
+    "tamil": "சுதமதி கேட்டுத் துளக்குறு மயில் போல் / பளிக்கறை மண்டபம் பாவையைப் 'புகுக' என்று",
+    "gloss": "Sutamati hides her in the crystal pavilion, bolts it and stands guard outside"
+   },
+   {
+    "event_id": "MAN-06-E004",
+    "uids": [
+     "MAN-06-0021",
+     "MAN-06-0022",
+     "MAN-06-0023",
+     "MAN-06-0024"
+    ],
+    "tamil": "பெருந் தெரு ஒழித்து இப்பெரு வனம் சூழ்ந்த / திருந்து எயில் குடபால் சிறு புழை போகி",
+    "gloss": "she tells them to slip out by a small western gate to the Chakravala shrine, where they will be safe through the night"
+   }
+  ]
+ },
+ {
+  "id": "Q59",
+  "epic": "both",
+  "type": "comparative",
+  "question": "Which epic enacts JUSTICE events at a higher rate?",
+  "graph_answer": "Silappatikāram (R_action SIL 0.0909 [0.0543, 0.1351] vs MAN 0.0422 [0.0152, 0.0733]; permutation p=0.0772)",
+  "answers": [
+   {
+    "SIL": 0.0909,
+    "MAN": 0.0422,
+    "p": 0.0772
+   }
+  ],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q60",
+  "epic": "both",
+  "type": "comparative",
+  "question": "Which epic presents CARE more through discussion (doctrine, prophecy, belief) than enactment?",
+  "graph_answer": "Maṇimēkalai (R_discourse SIL 0.0725 [0.0149, 0.141] vs MAN 0.1538 [0.0932, 0.2174])",
+  "answers": [
+   {
+    "SIL": 0.0725,
+    "MAN": 0.1538,
+    "p": null
+   }
+  ],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q61",
+  "epic": "both",
+  "type": "comparative",
+  "question": "Do the epics differ in the enacted rate of HARM?",
+  "graph_answer": "Silappatikāram (R_action SIL 0.093 [0.0598, 0.1228] vs MAN 0.0907 [0.0562, 0.1318]; permutation p=0.926)",
+  "answers": [
+   {
+    "SIL": 0.093,
+    "MAN": 0.0907,
+    "p": 0.926
+   }
+  ],
+  "event_ids": [],
+  "evidence": []
+ },
+ {
+  "id": "Q62",
+  "epic": "both",
+  "type": "comparative",
+  "question": "Which epic enacts REFORM at a higher rate, and is the difference reliable?",
+  "graph_answer": "Maṇimēkalai (R_action SIL 0.0124 [0.0019, 0.0274] vs MAN 0.019 [0.0041, 0.0384]; permutation p=0.5925)",
+  "answers": [
+   {
+    "SIL": 0.0124,
+    "MAN": 0.019,
+    "p": 0.5925
+   }
+  ],
+  "event_ids": [],
+  "evidence": []
+ }
+]

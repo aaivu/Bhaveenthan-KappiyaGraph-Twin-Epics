@@ -1,0 +1,12 @@
+# Keep text files with LF line endings on every system
+* text=auto eol=lf
+
+# The Project Madurai e-texts must stay byte-identical (their SHA-256 is checked)
+data/raw/*.html -text
+
+# Binary files
+*.png binary
+*.pdf binary
+*.xlsx binary
+*.ttf binary
+*.graphml text eol=lf

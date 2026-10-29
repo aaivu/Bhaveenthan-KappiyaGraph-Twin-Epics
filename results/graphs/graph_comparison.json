@@ -1,0 +1,157 @@
+{
+ "silappatikaram": {
+  "cooccurrence": {
+   "nodes": 49,
+   "edges": 132,
+   "edge_precision_vs_event_graph": 0.136,
+   "edge_recall_of_event_graph": 0.157,
+   "direction_accuracy": null
+  },
+  "simple_triples": {
+   "nodes": 33,
+   "edges": 38,
+   "edge_precision_vs_event_graph": 0.132,
+   "edge_recall_of_event_graph": 0.041,
+   "direction_accuracy": 0.625
+  },
+  "event_graph": {
+   "nodes": 108,
+   "edges": 121,
+   "edge_precision_vs_event_graph": 1.0,
+   "edge_recall_of_event_graph": 1.0,
+   "direction_accuracy": 1.0
+  },
+  "agency_distortion": {
+   "actors": [
+    "kannaki",
+    "kovalan",
+    "madhavi",
+    "pandiyan",
+    "chenguttuvan",
+    "kavunti",
+    "madari",
+    "manimekalai",
+    "manimekala_deity"
+   ],
+   "cooccurrence_weighted_degree": {
+    "kannaki": 69,
+    "kovalan": 149,
+    "madhavi": 93,
+    "pandiyan": 53,
+    "chenguttuvan": 41,
+    "kavunti": 56,
+    "madari": 21,
+    "manimekalai": 5,
+    "manimekala_deity": 0
+   },
+   "moral_initiations_event_graph": {
+    "kannaki": 21,
+    "kovalan": 19,
+    "madhavi": 2,
+    "pandiyan": 7,
+    "chenguttuvan": 22,
+    "kavunti": 5,
+    "madari": 6,
+    "manimekalai": 0,
+    "manimekala_deity": 1
+   },
+   "spearman": 0.45,
+   "top5_cooccurrence": [
+    "kovalan",
+    "madhavi",
+    "kannaki",
+    "kavunti",
+    "pandiyan"
+   ],
+   "top5_initiators": [
+    "chenguttuvan",
+    "kannaki",
+    "kovalan",
+    "pandiyan",
+    "madari"
+   ]
+  }
+ },
+ "manimekalai": {
+  "cooccurrence": {
+   "nodes": 57,
+   "edges": 155,
+   "edge_precision_vs_event_graph": 0.142,
+   "edge_recall_of_event_graph": 0.21,
+   "direction_accuracy": null
+  },
+  "simple_triples": {
+   "nodes": 47,
+   "edges": 77,
+   "edge_precision_vs_event_graph": 0.117,
+   "edge_recall_of_event_graph": 0.081,
+   "direction_accuracy": 0.529
+  },
+  "event_graph": {
+   "nodes": 96,
+   "edges": 111,
+   "edge_precision_vs_event_graph": 1.0,
+   "edge_recall_of_event_graph": 1.0,
+   "direction_accuracy": 1.0
+  },
+  "agency_distortion": {
+   "actors": [
+    "kannaki",
+    "kovalan",
+    "madhavi",
+    "chenguttuvan",
+    "manimekalai",
+    "udayakumaran",
+    "sutamati",
+    "aravana_adigal",
+    "rajamadevi",
+    "aputtiran",
+    "mavankilli",
+    "manimekala_deity"
+   ],
+   "cooccurrence_weighted_degree": {
+    "kannaki": 12,
+    "kovalan": 28,
+    "madhavi": 146,
+    "chenguttuvan": 4,
+    "manimekalai": 379,
+    "udayakumaran": 77,
+    "sutamati": 67,
+    "aravana_adigal": 119,
+    "rajamadevi": 13,
+    "aputtiran": 71,
+    "mavankilli": 5,
+    "manimekala_deity": 66
+   },
+   "moral_initiations_event_graph": {
+    "kannaki": 4,
+    "kovalan": 2,
+    "madhavi": 2,
+    "chenguttuvan": 2,
+    "manimekalai": 29,
+    "udayakumaran": 3,
+    "sutamati": 2,
+    "aravana_adigal": 1,
+    "rajamadevi": 6,
+    "aputtiran": 5,
+    "mavankilli": 8,
+    "manimekala_deity": 9
+   },
+   "spearman": -0.057,
+   "top5_cooccurrence": [
+    "manimekalai",
+    "madhavi",
+    "aravana_adigal",
+    "udayakumaran",
+    "aputtiran"
+   ],
+   "top5_initiators": [
+    "manimekalai",
+    "manimekala_deity",
+    "mavankilli",
+    "rajamadevi",
+    "aputtiran"
+   ]
+  }
+ }
+}

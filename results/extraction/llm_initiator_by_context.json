@@ -1,0 +1,83 @@
+{
+ "n_test_events": 141,
+ "rules": {
+  "L1": {
+   "recency:all": 0.092,
+   "recency:implicit": 0.0,
+   "recency+PNG:all": 0.092,
+   "recency+PNG:implicit": 0.0,
+   "oracle:all": 0.149,
+   "oracle:implicit": 0.0,
+   "recency:explicit": 0.619,
+   "recency+PNG:explicit": 0.619,
+   "oracle:explicit": 1.0,
+   "n": 141
+  },
+  "L2": {
+   "recency:all": 0.128,
+   "recency:implicit": 0.042,
+   "recency+PNG:all": 0.128,
+   "recency+PNG:implicit": 0.05,
+   "oracle:all": 0.326,
+   "oracle:implicit": 0.208,
+   "recency:explicit": 0.619,
+   "recency+PNG:explicit": 0.571,
+   "oracle:explicit": 1.0,
+   "n": 141
+  },
+  "L3": {
+   "recency:all": 0.128,
+   "recency:implicit": 0.042,
+   "recency+PNG:all": 0.142,
+   "recency+PNG:implicit": 0.067,
+   "oracle:all": 0.532,
+   "oracle:implicit": 0.45,
+   "recency:explicit": 0.619,
+   "recency+PNG:explicit": 0.571,
+   "oracle:explicit": 1.0,
+   "n": 141
+  }
+ },
+ "sonnet": {
+  "accuracy": {
+   "L1": {
+    "all": 0.787,
+    "explicit": 0.952,
+    "implicit": 0.758
+   },
+   "L2": {
+    "all": 0.681,
+    "explicit": 0.667,
+    "implicit": 0.683
+   },
+   "L3": {
+    "all": 0.787,
+    "explicit": 0.857,
+    "implicit": 0.775
+   }
+  },
+  "cost": {
+   "calls": 74,
+   "usd": 4.36,
+   "seconds": 833.4,
+   "output_tokens": 48883,
+   "failed": 0
+  }
+ },
+ "sonnet+lexicon": {
+  "accuracy": {
+   "L1": {
+    "all": 0.759,
+    "explicit": 0.857,
+    "implicit": 0.742
+   }
+  },
+  "cost": {
+   "calls": 13,
+   "usd": 0.71,
+   "seconds": 247.6,
+   "output_tokens": 19897,
+   "failed": 0
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "n_resolution_set": 141,
+ "n_implicit": 120,
+ "model": "claude-sonnet-5-5",
+ "batch_size": 24,
+ "context_l2_lines": 20,
+ "prompts": {
+  "P1": "Identify the INITIATOR of each event: the character or group who performs the action. The subject may be named, given by an epithet or pronoun, or shown only by the verb ending, so use the context.",
+  "P2": "For every event below, say who carries out the action described. In this verse the doer is often not named: it may be an epithet, a pronoun, or only the person-number-gender ending of the verb.",
+  "P3": "Each event below is an action taken from the epic. Decide which character or group is its agent (the one who acts, not the one acted upon). Look at the verb ending and at who is being spoken of."
+ },
+ "prompt_tail": "Choose each answer from this entity list (use the id before the colon). If no entity fits, answer \"NONE\".\n\nENTITIES\n{entities}\n\n{blocks}\n\nReturn a JSON object mapping each event id to the chosen entity id, e.g. {{\"SIL-01-E003\": \"kannaki\"}}.",
+ "system_prompt": "You annotate classical Tamil narrative verse (Cilappatikaram, Manimekalai) for a research\ndataset. Read the Tamil carefully, including epithets, pronouns and subjects that are expressed only\nby the verb ending. Answer only with the JSON requested, without commentary.",
+ "sampling": "default settings of the Claude Code command line (temperature not exposed)",
+ "levels": {
+  "L0": {
+   "runs": 9,
+   "mean": 0.652,
+   "sd": 0.027,
+   "min": 0.617,
+   "max": 0.681,
+   "implicit_mean": 0.656,
+   "implicit_sd": 0.028,
+   "by_prompt": {
+    "P1": 0.681,
+    "P2": 0.657,
+    "P3": 0.619
+   },
+   "cost": {
+    "calls": 63,
+    "usd": 2.46,
+    "seconds": 1439.0,
+    "output_tokens": 163986,
+    "failed": 0
+   }
+  },
+  "L1": {
+   "runs": 9,
+   "mean": 0.742,
+   "sd": 0.064,
+   "min": 0.589,
+   "max": 0.801,
+   "implicit_mean": 0.719,
+   "implicit_sd": 0.065,
+   "by_prompt": {
+    "P1": 0.683,
+    "P2": 0.775,
+    "P3": 0.768
+   },
+   "cost": {
+    "calls": 63,
+    "usd": 2.45,
+    "seconds": 1225.2,
+    "output_tokens": 135899,
+    "failed": 0
+   }
+  },
+  "L2": {
+   "runs": 9,
+   "mean": 0.665,
+   "sd": 0.119,
+   "min": 0.496,
+   "max": 0.823,
+   "implicit_mean": 0.66,
+   "implicit_sd": 0.118,
+   "by_prompt": {
+    "P1": 0.563,
+    "P2": 0.801,
+    "P3": 0.631
+   },
+   "cost": {
+    "calls": 63,
+    "usd": 4.46,
+    "seconds": 766.7,
+    "output_tokens": 79914,
+    "failed": 0
+   }
+  },
+  "L3": {
+   "runs": 3,
+   "mean": 0.79,
+   "sd": 0.039,
+   "min": 0.745,
+   "max": 0.816,
+   "implicit_mean": 0.767,
+   "implicit_sd": 0.036,
+   "by_prompt": {
+    "P1": 0.79
+   },
+   "cost": {
+    "calls": 72,
+    "usd": 2.43,
+    "seconds": 504.2,
+    "output_tokens": 35453,
+    "failed": 0
+   }
+  }
+ },
+ "baselines": {
+  "canto_most_frequent_initiator": 0.277,
+  "canto_protagonist": 0.17
+ },
+ "mcnemar_L1_vs_L2_majority_vote": {
+  "only_first_correct": 30,
+  "only_second_correct": 12,
+  "p": 0.0079
+ },
+ "mcnemar_L1_vs_L2_paired_runs_p": [
+  0.0,
+  0.0001,
+  0.0004,
+  0.0119,
+  0.0614,
+  0.0652,
+  0.1078,
+  0.5413,
+  0.5966
+ ],
+ "mcnemar_L0_vs_L1_majority_vote": {
+  "only_first_correct": 8,
+  "only_second_correct": 20,
+  "p": 0.0357
+ },
+ "dates": [
+  "2026-10-25"
+ ],
+ "total_cost": {
+  "calls": 261,
+  "usd": 11.81,
+  "seconds": 3935.1,
+  "output_tokens": 415252,
+  "failed": 0
+ }
+}

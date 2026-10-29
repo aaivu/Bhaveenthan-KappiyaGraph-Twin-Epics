@@ -1,0 +1,448 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="long"/>
+<graph edgedefault="undirected"><node id="kovalan"/>
+<node id="madhavi"/>
+<node id="puhar"/>
+<node id="kannaki"/>
+<node id="buddha_seat"/>
+<node id="indra"/>
+<node id="gods"/>
+<node id="kaviri"/>
+<node id="mayavan"/>
+<node id="vasantamalai"/>
+<node id="malati"/>
+<node id="sattan_deity"/>
+<node id="madurai"/>
+<node id="silambu"/>
+<node id="kavunti"/>
+<node id="korravai"/>
+<node id="charanar"/>
+<node id="satuvan"/>
+<node id="madalan_brahmin"/>
+<node id="pandiyan"/>
+<node id="salini"/>
+<node id="eyinar"/>
+<node id="sangaman_wife"/>
+<node id="porkollan"/>
+<node id="maruti"/>
+<node id="kausikan"/>
+<node id="kosikan"/>
+<node id="madalan"/>
+<node id="manimekalai"/>
+<node id="aycciyar"/>
+<node id="madari"/>
+<node id="koperundevi"/>
+<node id="kavalar"/>
+<node id="vaiyai"/>
+<node id="kanchi"/>
+<node id="madurapati"/>
+<node id="varttikan"/>
+<node id="sangaman"/>
+<node id="ilango"/>
+<node id="vanji"/>
+<node id="chenguttuvan"/>
+<node id="alumbil_vel"/>
+<node id="kanaka_vijaya"/>
+<node id="aryan_kings"/>
+<node id="neelan"/>
+<node id="ayakkanakkar"/>
+<node id="prisoners"/>
+<node id="masattuvan"/>
+<node id="devanti"/>
+<edge source="kovalan" target="madhavi">
+  <data key="d0">32</data>
+</edge>
+<edge source="kovalan" target="kannaki">
+  <data key="d0">18</data>
+</edge>
+<edge source="kovalan" target="vasantamalai">
+  <data key="d0">6</data>
+</edge>
+<edge source="kovalan" target="kaviri">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="korravai">
+  <data key="d0">6</data>
+</edge>
+<edge source="kovalan" target="madalan_brahmin">
+  <data key="d0">9</data>
+</edge>
+<edge source="kovalan" target="madurai">
+  <data key="d0">15</data>
+</edge>
+<edge source="kovalan" target="kavunti">
+  <data key="d0">20</data>
+</edge>
+<edge source="kovalan" target="kausikan">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="pandiyan">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="madalan">
+  <data key="d0">2</data>
+</edge>
+<edge source="kovalan" target="aycciyar">
+  <data key="d0">1</data>
+</edge>
+<edge source="kovalan" target="madari">
+  <data key="d0">5</data>
+</edge>
+<edge source="kovalan" target="koperundevi">
+  <data key="d0">1</data>
+</edge>
+<edge source="kovalan" target="porkollan">
+  <data key="d0">3</data>
+</edge>
+<edge source="kovalan" target="silambu">
+  <data key="d0">11</data>
+</edge>
+<edge source="kovalan" target="sangaman">
+  <data key="d0">3</data>
+</edge>
+<edge source="kovalan" target="gods">
+  <data key="d0">4</data>
+</edge>
+<edge source="kovalan" target="masattuvan">
+  <data key="d0">1</data>
+</edge>
+<edge source="madhavi" target="puhar">
+  <data key="d0">2</data>
+</edge>
+<edge source="madhavi" target="kannaki">
+  <data key="d0">6</data>
+</edge>
+<edge source="madhavi" target="gods">
+  <data key="d0">3</data>
+</edge>
+<edge source="madhavi" target="indra">
+  <data key="d0">1</data>
+</edge>
+<edge source="madhavi" target="vasantamalai">
+  <data key="d0">7</data>
+</edge>
+<edge source="madhavi" target="kaviri">
+  <data key="d0">4</data>
+</edge>
+<edge source="madhavi" target="kausikan">
+  <data key="d0">3</data>
+</edge>
+<edge source="madhavi" target="kosikan">
+  <data key="d0">3</data>
+</edge>
+<edge source="madhavi" target="madurai">
+  <data key="d0">6</data>
+</edge>
+<edge source="madhavi" target="pandiyan">
+  <data key="d0">3</data>
+</edge>
+<edge source="madhavi" target="kavunti">
+  <data key="d0">1</data>
+</edge>
+<edge source="madhavi" target="manimekalai">
+  <data key="d0">5</data>
+</edge>
+<edge source="madhavi" target="madalan">
+  <data key="d0">7</data>
+</edge>
+<edge source="madhavi" target="kanaka_vijaya">
+  <data key="d0">4</data>
+</edge>
+<edge source="madhavi" target="devanti">
+  <data key="d0">3</data>
+</edge>
+<edge source="madhavi" target="korravai">
+  <data key="d0">3</data>
+</edge>
+<edge source="puhar" target="kaviri">
+  <data key="d0">8</data>
+</edge>
+<edge source="puhar" target="mayavan">
+  <data key="d0">2</data>
+</edge>
+<edge source="puhar" target="devanti">
+  <data key="d0">4</data>
+</edge>
+<edge source="puhar" target="gods">
+  <data key="d0">5</data>
+</edge>
+<edge source="kannaki" target="gods">
+  <data key="d0">3</data>
+</edge>
+<edge source="kannaki" target="kavunti">
+  <data key="d0">2</data>
+</edge>
+<edge source="kannaki" target="aycciyar">
+  <data key="d0">4</data>
+</edge>
+<edge source="kannaki" target="mayavan">
+  <data key="d0">4</data>
+</edge>
+<edge source="kannaki" target="silambu">
+  <data key="d0">6</data>
+</edge>
+<edge source="kannaki" target="porkollan">
+  <data key="d0">2</data>
+</edge>
+<edge source="kannaki" target="madurai">
+  <data key="d0">5</data>
+</edge>
+<edge source="kannaki" target="kanchi">
+  <data key="d0">2</data>
+</edge>
+<edge source="kannaki" target="kanaka_vijaya">
+  <data key="d0">3</data>
+</edge>
+<edge source="kannaki" target="vanji">
+  <data key="d0">3</data>
+</edge>
+<edge source="kannaki" target="masattuvan">
+  <data key="d0">3</data>
+</edge>
+<edge source="kannaki" target="chenguttuvan">
+  <data key="d0">5</data>
+</edge>
+<edge source="kannaki" target="indra">
+  <data key="d0">3</data>
+</edge>
+<edge source="buddha_seat" target="indra">
+  <data key="d0">4</data>
+</edge>
+<edge source="buddha_seat" target="porkollan">
+  <data key="d0">1</data>
+</edge>
+<edge source="buddha_seat" target="kanchi">
+  <data key="d0">5</data>
+</edge>
+<edge source="buddha_seat" target="kanaka_vijaya">
+  <data key="d0">1</data>
+</edge>
+<edge source="buddha_seat" target="madalan">
+  <data key="d0">3</data>
+</edge>
+<edge source="buddha_seat" target="ilango">
+  <data key="d0">2</data>
+</edge>
+<edge source="indra" target="chenguttuvan">
+  <data key="d0">3</data>
+</edge>
+<edge source="gods" target="kaviri">
+  <data key="d0">6</data>
+</edge>
+<edge source="gods" target="malati">
+  <data key="d0">2</data>
+</edge>
+<edge source="gods" target="sattan_deity">
+  <data key="d0">3</data>
+</edge>
+<edge source="gods" target="eyinar">
+  <data key="d0">3</data>
+</edge>
+<edge source="gods" target="madalan">
+  <data key="d0">4</data>
+</edge>
+<edge source="kaviri" target="mayavan">
+  <data key="d0">1</data>
+</edge>
+<edge source="kaviri" target="kavunti">
+  <data key="d0">8</data>
+</edge>
+<edge source="mayavan" target="aycciyar">
+  <data key="d0">5</data>
+</edge>
+<edge source="malati" target="madalan">
+  <data key="d0">2</data>
+</edge>
+<edge source="madurai" target="silambu">
+  <data key="d0">6</data>
+</edge>
+<edge source="madurai" target="korravai">
+  <data key="d0">9</data>
+</edge>
+<edge source="madurai" target="pandiyan">
+  <data key="d0">20</data>
+</edge>
+<edge source="madurai" target="kavunti">
+  <data key="d0">11</data>
+</edge>
+<edge source="madurai" target="madalan">
+  <data key="d0">4</data>
+</edge>
+<edge source="madurai" target="madurapati">
+  <data key="d0">1</data>
+</edge>
+<edge source="madurai" target="varttikan">
+  <data key="d0">2</data>
+</edge>
+<edge source="madurai" target="madari">
+  <data key="d0">2</data>
+</edge>
+<edge source="madurai" target="aryan_kings">
+  <data key="d0">4</data>
+</edge>
+<edge source="madurai" target="devanti">
+  <data key="d0">4</data>
+</edge>
+<edge source="madurai" target="masattuvan">
+  <data key="d0">1</data>
+</edge>
+<edge source="madurai" target="vaiyai">
+  <data key="d0">6</data>
+</edge>
+<edge source="silambu" target="korravai">
+  <data key="d0">4</data>
+</edge>
+<edge source="silambu" target="porkollan">
+  <data key="d0">12</data>
+</edge>
+<edge source="silambu" target="koperundevi">
+  <data key="d0">3</data>
+</edge>
+<edge source="silambu" target="kavalar">
+  <data key="d0">4</data>
+</edge>
+<edge source="silambu" target="madari">
+  <data key="d0">4</data>
+</edge>
+<edge source="kavunti" target="charanar">
+  <data key="d0">7</data>
+</edge>
+<edge source="kavunti" target="madalan_brahmin">
+  <data key="d0">1</data>
+</edge>
+<edge source="kavunti" target="pandiyan">
+  <data key="d0">4</data>
+</edge>
+<edge source="kavunti" target="madalan">
+  <data key="d0">2</data>
+</edge>
+<edge source="korravai" target="salini">
+  <data key="d0">2</data>
+</edge>
+<edge source="korravai" target="sangaman_wife">
+  <data key="d0">5</data>
+</edge>
+<edge source="korravai" target="eyinar">
+  <data key="d0">2</data>
+</edge>
+<edge source="korravai" target="porkollan">
+  <data key="d0">2</data>
+</edge>
+<edge source="korravai" target="aycciyar">
+  <data key="d0">4</data>
+</edge>
+<edge source="korravai" target="madari">
+  <data key="d0">5</data>
+</edge>
+<edge source="korravai" target="pandiyan">
+  <data key="d0">3</data>
+</edge>
+<edge source="korravai" target="varttikan">
+  <data key="d0">4</data>
+</edge>
+<edge source="korravai" target="vaiyai">
+  <data key="d0">5</data>
+</edge>
+<edge source="korravai" target="devanti">
+  <data key="d0">8</data>
+</edge>
+<edge source="korravai" target="chenguttuvan">
+  <data key="d0">2</data>
+</edge>
+<edge source="charanar" target="satuvan">
+  <data key="d0">5</data>
+</edge>
+<edge source="pandiyan" target="madalan">
+  <data key="d0">1</data>
+</edge>
+<edge source="pandiyan" target="porkollan">
+  <data key="d0">6</data>
+</edge>
+<edge source="pandiyan" target="koperundevi">
+  <data key="d0">9</data>
+</edge>
+<edge source="pandiyan" target="neelan">
+  <data key="d0">3</data>
+</edge>
+<edge source="salini" target="eyinar">
+  <data key="d0">2</data>
+</edge>
+<edge source="eyinar" target="sangaman_wife">
+  <data key="d0">2</data>
+</edge>
+<edge source="eyinar" target="maruti">
+  <data key="d0">4</data>
+</edge>
+<edge source="sangaman_wife" target="sangaman">
+  <data key="d0">4</data>
+</edge>
+<edge source="porkollan" target="koperundevi">
+  <data key="d0">4</data>
+</edge>
+<edge source="madalan" target="kanaka_vijaya">
+  <data key="d0">3</data>
+</edge>
+<edge source="madalan" target="ilango">
+  <data key="d0">5</data>
+</edge>
+<edge source="madalan" target="aryan_kings">
+  <data key="d0">4</data>
+</edge>
+<edge source="madalan" target="neelan">
+  <data key="d0">6</data>
+</edge>
+<edge source="madalan" target="vanji">
+  <data key="d0">2</data>
+</edge>
+<edge source="aycciyar" target="madari">
+  <data key="d0">5</data>
+</edge>
+<edge source="aycciyar" target="vaiyai">
+  <data key="d0">3</data>
+</edge>
+<edge source="koperundevi" target="chenguttuvan">
+  <data key="d0">1</data>
+</edge>
+<edge source="koperundevi" target="vanji">
+  <data key="d0">3</data>
+</edge>
+<edge source="kavalar" target="vanji">
+  <data key="d0">4</data>
+</edge>
+<edge source="vaiyai" target="devanti">
+  <data key="d0">3</data>
+</edge>
+<edge source="vaiyai" target="chenguttuvan">
+  <data key="d0">3</data>
+</edge>
+<edge source="ilango" target="vanji">
+  <data key="d0">1</data>
+</edge>
+<edge source="vanji" target="chenguttuvan">
+  <data key="d0">19</data>
+</edge>
+<edge source="vanji" target="alumbil_vel">
+  <data key="d0">2</data>
+</edge>
+<edge source="vanji" target="aryan_kings">
+  <data key="d0">5</data>
+</edge>
+<edge source="chenguttuvan" target="aryan_kings">
+  <data key="d0">4</data>
+</edge>
+<edge source="chenguttuvan" target="devanti">
+  <data key="d0">4</data>
+</edge>
+<edge source="alumbil_vel" target="ayakkanakkar">
+  <data key="d0">5</data>
+</edge>
+<edge source="alumbil_vel" target="prisoners">
+  <data key="d0">3</data>
+</edge>
+<edge source="ayakkanakkar" target="prisoners">
+  <data key="d0">3</data>
+</edge>
+<edge source="masattuvan" target="devanti">
+  <data key="d0">2</data>
+</edge>
+</graph></graphml>

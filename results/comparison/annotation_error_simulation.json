@@ -1,0 +1,107 @@
+{
+ "n_simulations": 2000,
+ "error_model": {
+  "action_type_error": "Beta(1, 151) from 0/150",
+  "status_error": "Beta(3, 148) from 2/149",
+  "unsupported_event": "Beta(3, 149) from 2/150",
+  "omission": "uniform 0-30% of each epic's records; categories ~ Dirichlet(20 x observed mix)"
+ },
+ "random_omission": {
+  "CARE": {
+   "ci95": [
+    -0.0309,
+    0.0393
+   ],
+   "mean": 0.0043,
+   "share_positive": 0.613
+  },
+  "HARM": {
+   "ci95": [
+    -0.0292,
+    0.0322
+   ],
+   "mean": 0.0023,
+   "share_positive": 0.578
+  },
+  "JUSTICE": {
+   "ci95": [
+    0.0216,
+    0.0731
+   ],
+   "mean": 0.0468,
+   "share_positive": 0.999
+  },
+  "REFORM": {
+   "ci95": [
+    -0.0205,
+    0.0046
+   ],
+   "mean": -0.0067,
+   "share_positive": 0.056
+  },
+  "P(discussed|care)": {
+   "ci95": [
+    -0.1703,
+    -0.0825
+   ],
+   "mean": -0.1284,
+   "share_positive": 0.0
+  }
+ },
+ "probe_informed_omission": {
+  "CARE": {
+   "ci95": [
+    0.0114,
+    0.0344
+   ],
+   "mean": 0.0228,
+   "share_positive": 1.0
+  },
+  "HARM": {
+   "ci95": [
+    0.0532,
+    0.0759
+   ],
+   "mean": 0.064,
+   "share_positive": 1.0
+  },
+  "JUSTICE": {
+   "ci95": [
+    0.0192,
+    0.0327
+   ],
+   "mean": 0.0259,
+   "share_positive": 1.0
+  },
+  "REFORM": {
+   "ci95": [
+    -0.0098,
+    -0.0037
+   ],
+   "mean": -0.0073,
+   "share_positive": 0.001
+  },
+  "P(discussed|care)": {
+   "ci95": [
+    -0.169,
+    -0.0644
+   ],
+   "mean": -0.1168,
+   "share_positive": 0.0
+  }
+ },
+ "probe_rates": {
+  "silappatikaram": {
+   "CARE": 0.467,
+   "HARM": 1.0,
+   "JUSTICE": 0.0,
+   "REFORM": 0.0
+  },
+  "manimekalai": {
+   "CARE": 0.182,
+   "HARM": 0.182,
+   "JUSTICE": 0.25,
+   "REFORM": 0.0
+  }
+ }
+}

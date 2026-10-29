@@ -1,0 +1,1064 @@
+{
+ "verification": {
+  "addressee": {
+   "records_with_field": 77,
+   "corrected": 13,
+   "accepted": 64
+  },
+  "speaker": {
+   "records_with_field": 48,
+   "corrected": 11,
+   "accepted": 37
+  },
+  "record_unchanged": {
+   "n": 120,
+   "of": 150
+  }
+ },
+ "disputed": {
+  "cases": [
+   {
+    "event_id": "MAN-05-E006",
+    "row": "R004",
+    "kind": "unresolved",
+    "note": "Comment concerns Apañcikaṉ raising the abandoned Āputtiraṉ (MAN 13); the cited lines (MAN 5.32-38) are Sutamati's account of her father Kaucikaṉ searching for her. Text-supported roles kept; actor and target counted as disputed."
+   },
+   {
+    "event_id": "MAN-05-E011",
+    "row": "R034",
+    "kind": "unresolved",
+    "note": "Comment concerns the Brahmins beating Āputtiraṉ (MAN 13); the cited lines (MAN 5.53-55) are the Jain monks turning Sutamati and her father away. Text-supported roles kept; target counted as disputed."
+   },
+   {
+    "event_id": "MAN-25-E034",
+    "row": "R043",
+    "kind": "partly applied",
+    "note": "Narrated to Maṇimēkalai and Āputtiraṉ in the account of how Pukār was swallowed by the sea. The expert names Aṟavaṇa Aṭikaḷ as narrator; MAN 25.159-213 assigns this speech to the island's guardian deity, so the speaker is kept."
+   },
+   {
+    "event_id": "MAN-20-E017",
+    "row": "R075",
+    "kind": "unresolved",
+    "note": "Expert attributes the words to the Catukka Bhūtam of the Ulaka Aṟavi; MAN 20.110-111 assign them to the painted image on the pillar (Kantiṟpāvai), so the speaker is kept. Addressee Kāñcaṉaṉ confirmed."
+   },
+   {
+    "event_id": "MAN-22-E004",
+    "row": "R096",
+    "kind": "partly applied",
+    "note": "Status should be EMBEDDED_PAST (applied). The expert reads the speaker as the grieving queen; MAN 22.11-12 has a plural group approaching the king, so the monks are kept as speaker."
+   },
+   {
+    "event_id": "MAN-24-E011",
+    "row": "R103",
+    "kind": "unresolved",
+    "note": "Expert: spoken by Sutamati to Udayakumāraṉ. MAN 24.76-82 name இராசமாதேவி as speaker, addressing Cittirāpati, so the text-supported actor is kept; actor counted as disputed."
+   }
+  ],
+  "effect_on_differences": {
+   "CARE": {
+    "with": [
+     0.0052,
+     [
+      -0.0507,
+      0.0555
+     ]
+    ],
+    "without": [
+     0.01,
+     [
+      -0.0468,
+      0.0606
+     ]
+    ]
+   },
+   "HARM": {
+    "with": [
+     0.0023,
+     [
+      -0.0503,
+      0.0501
+     ]
+    ],
+    "without": [
+     0.0034,
+     [
+      -0.049,
+      0.0512
+     ]
+    ]
+   },
+   "JUSTICE": {
+    "with": [
+     0.0487,
+     [
+      -0.0004,
+      0.1007
+     ]
+    ],
+    "without": [
+     0.0504,
+     [
+      0.0025,
+      0.1019
+     ]
+    ]
+   },
+   "REFORM": {
+    "with": [
+     -0.0066,
+     [
+      -0.0287,
+      0.0149
+     ]
+    ],
+    "without": [
+     -0.0068,
+     [
+      -0.0291,
+      0.0149
+     ]
+    ]
+   }
+  }
+ },
+ "tost_care": {
+  "margin": 0.03,
+  "difference": 0.0052,
+  "ci90": [
+   -0.0413,
+   0.0473
+  ],
+  "equivalent": false,
+  "note": "equivalence is shown only if the whole 90% interval lies inside the margin"
+ },
+ "robustness": [
+  {
+   "key": "main",
+   "label": "Reviewed and corrected graph (main result)",
+   "n": 1144,
+   "JUSTICE": {
+    "diff": 0.0487,
+    "ci95": [
+     -0.0004,
+     0.1007
+    ]
+   },
+   "CARE": {
+    "diff": 0.0052,
+    "ci95": [
+     -0.0507,
+     0.0555
+    ]
+   }
+  },
+  {
+   "key": "def_main_layer",
+   "label": "Enacted = asserted, main narrative layer only",
+   "n": 1144,
+   "JUSTICE": {
+    "diff": 0.0457,
+    "ci95": [
+     -0.0031,
+     0.1041
+    ]
+   },
+   "CARE": {
+    "diff": 0.0038,
+    "ci95": [
+     -0.0571,
+     0.0609
+    ]
+   }
+  },
+  {
+   "key": "def_no_speech_content",
+   "label": "Enacted = asserted, without speech content",
+   "n": 1144,
+   "JUSTICE": {
+    "diff": 0.0351,
+    "ci95": [
+     -0.0142,
+     0.0938
+    ]
+   },
+   "CARE": {
+    "diff": 0.0374,
+    "ci95": [
+     -0.0156,
+     0.0877
+    ]
+   }
+  },
+  {
+   "key": "def_narration",
+   "label": "Enacted = asserted narration only",
+   "n": 1144,
+   "JUSTICE": {
+    "diff": 0.0182,
+    "ci95": [
+     -0.0251,
+     0.065
+    ]
+   },
+   "CARE": {
+    "diff": 0.0792,
+    "ci95": [
+     -0.0079,
+     0.1523
+    ]
+   }
+  },
+  {
+   "key": "def_speech_discussed",
+   "label": "All speech acts counted as discussed",
+   "n": 1144,
+   "JUSTICE": {
+    "diff": 0.0398,
+    "ci95": [
+     -0.0115,
+     0.0871
+    ]
+   },
+   "CARE": {
+    "diff": 0.0359,
+    "ci95": [
+     -0.0355,
+     0.1014
+    ]
+   }
+  },
+  {
+   "key": "def_no_attribution",
+   "label": "No status distinction (every record enacted)",
+   "n": 1144,
+   "JUSTICE": {
+    "diff": 0.0393,
+    "ci95": [
+     -0.0065,
+     0.0897
+    ]
+   },
+   "CARE": {
+    "diff": -0.0059,
+    "ci95": [
+     -0.0557,
+     0.0397
+    ]
+   }
+  },
+  {
+   "key": "data_prefaces",
+   "label": "Prefaces included",
+   "n": 1180,
+   "JUSTICE": {
+    "diff": 0.0501,
+    "ci95": [
+     0.003,
+     0.1024
+    ]
+   },
+   "CARE": {
+    "diff": -0.0055,
+    "ci95": [
+     -0.0596,
+     0.0439
+    ]
+   }
+  },
+  {
+   "key": "data_no_doctrinal",
+   "label": "Doctrinal cantos MAN 27, 29, 30 removed",
+   "n": 1105,
+   "JUSTICE": {
+    "diff": 0.0534,
+    "ci95": [
+     0.0037,
+     0.1084
+    ]
+   },
+   "CARE": {
+    "diff": 0.0004,
+    "ci95": [
+     -0.0536,
+     0.0519
+    ]
+   }
+  },
+  {
+   "key": "data_explicit",
+   "label": "Records with an explicitly named initiator only",
+   "n": 191,
+   "JUSTICE": {
+    "diff": 0.0548,
+    "ci95": [
+     -0.0033,
+     0.1235
+    ]
+   },
+   "CARE": {
+    "diff": -0.0491,
+    "ci95": [
+     -0.1141,
+     0.0254
+    ]
+   }
+  },
+  {
+   "key": "data_confidence",
+   "label": "Annotation confidence at least 0.8",
+   "n": 972,
+   "JUSTICE": {
+    "diff": 0.0566,
+    "ci95": [
+     0.0014,
+     0.1158
+    ]
+   },
+   "CARE": {
+    "diff": -0.0245,
+    "ci95": [
+     -0.0833,
+     0.0308
+    ]
+   }
+  },
+  {
+   "key": "data_no_disputed",
+   "label": "Six disputed records removed",
+   "n": 1138,
+   "JUSTICE": {
+    "diff": 0.0504,
+    "ci95": [
+     0.0025,
+     0.1019
+    ]
+   },
+   "CARE": {
+    "diff": 0.01,
+    "ci95": [
+     -0.0468,
+     0.0606
+    ]
+   }
+  },
+  {
+   "key": "data_drafted",
+   "label": "Drafted graph, before the expert's corrections",
+   "n": 1141,
+   "JUSTICE": {
+    "diff": 0.0528,
+    "ci95": [
+     0.0058,
+     0.1033
+    ]
+   },
+   "CARE": {
+    "diff": 0.0042,
+    "ci95": [
+     -0.0518,
+     0.0548
+    ]
+   }
+  },
+  {
+   "key": "sim_random_omission",
+   "label": "Simulated errors, random omission up to 30%",
+   "n": 2000,
+   "JUSTICE": {
+    "diff": 0.0468,
+    "ci95": [
+     0.0216,
+     0.0731
+    ]
+   },
+   "CARE": {
+    "diff": 0.0043,
+    "ci95": [
+     -0.0309,
+     0.0393
+    ]
+   }
+  },
+  {
+   "key": "sim_probe_informed_omission",
+   "label": "Simulated errors, every unmatched model prediction an omission",
+   "n": 2000,
+   "JUSTICE": {
+    "diff": 0.0259,
+    "ci95": [
+     0.0192,
+     0.0327
+    ]
+   },
+   "CARE": {
+    "diff": 0.0228,
+    "ci95": [
+     0.0114,
+     0.0344
+    ]
+   }
+  }
+ ],
+ "family": {
+  "n_tests": 12,
+  "primary": "canto shuffle",
+  "rows": [
+   {
+    "test": "CARE:enacted",
+    "diff": 0.0052,
+    "ci95": [
+     -0.0507,
+     0.0555
+    ],
+    "p_canto": 0.849,
+    "p_paired": 0.849,
+    "p_blocks": 0.8846,
+    "p_holm": 1.0
+   },
+   {
+    "test": "CARE:discussed",
+    "diff": -0.0814,
+    "ci95": [
+     -0.1659,
+     0.0083
+    ],
+    "p_canto": 0.0812,
+    "p_paired": 0.1216,
+    "p_blocks": 0.1076,
+    "p_holm": 0.772
+   },
+   {
+    "test": "HARM:enacted",
+    "diff": 0.0023,
+    "ci95": [
+     -0.0503,
+     0.0501
+    ],
+    "p_canto": 0.926,
+    "p_paired": 0.9374,
+    "p_blocks": 0.9336,
+    "p_holm": 1.0
+   },
+   {
+    "test": "HARM:discussed",
+    "diff": 0.0312,
+    "ci95": [
+     -0.0595,
+     0.1135
+    ],
+    "p_canto": 0.4851,
+    "p_paired": 0.3565,
+    "p_blocks": 0.4973,
+    "p_holm": 1.0
+   },
+   {
+    "test": "JUSTICE:enacted",
+    "diff": 0.0487,
+    "ci95": [
+     -0.0004,
+     0.1007
+    ],
+    "p_canto": 0.0772,
+    "p_paired": 0.0388,
+    "p_blocks": 0.1338,
+    "p_holm": 0.772
+   },
+   {
+    "test": "JUSTICE:discussed",
+    "diff": -0.0164,
+    "ci95": [
+     -0.0751,
+     0.0557
+    ],
+    "p_canto": 0.6335,
+    "p_paired": 0.5947,
+    "p_blocks": 0.6783,
+    "p_holm": 1.0
+   },
+   {
+    "test": "REFORM:enacted",
+    "diff": -0.0066,
+    "ci95": [
+     -0.0287,
+     0.0149
+    ],
+    "p_canto": 0.5925,
+    "p_paired": 0.3501,
+    "p_blocks": 0.7095,
+    "p_holm": 1.0
+   },
+   {
+    "test": "REFORM:discussed",
+    "diff": -0.0085,
+    "ci95": [
+     -0.0265,
+     0.0
+    ],
+    "p_canto": 0.9846,
+    "p_paired": 0.9792,
+    "p_blocks": 0.9064,
+    "p_holm": 1.0
+   },
+   {
+    "test": "CARE:P(discussed|category)",
+    "diff": -0.1397,
+    "ci95": [
+     -0.239,
+     -0.0316
+    ],
+    "p_canto": 0.0226,
+    "p_paired": 0.0322,
+    "p_blocks": 0.0522,
+    "p_holm": 0.2486
+   },
+   {
+    "test": "HARM:P(discussed|category)",
+    "diff": -0.0622,
+    "ci95": [
+     -0.2353,
+     0.1004
+    ],
+    "p_canto": 0.4777,
+    "p_paired": 0.4163,
+    "p_blocks": 0.4735,
+    "p_holm": 1.0
+   },
+   {
+    "test": "JUSTICE:P(discussed|category)",
+    "diff": -0.1954,
+    "ci95": [
+     -0.3583,
+     -0.0518
+    ],
+    "p_canto": 0.0116,
+    "p_paired": 0.0032,
+    "p_blocks": 0.0308,
+    "p_holm": 0.1392
+   },
+   {
+    "test": "REFORM:P(discussed|category)",
+    "diff": -0.1,
+    "ci95": [
+     -0.5,
+     0.0
+    ],
+    "p_canto": 0.7606,
+    "p_paired": 0.904,
+    "p_blocks": 0.7538,
+    "p_holm": 1.0
+   }
+  ]
+ },
+ "cooccurrence_windows": {
+  "3": {
+   "silappatikaram": {
+    "precision": 0.156,
+    "recall": 0.122,
+    "rho": 0.483,
+    "n_characters": 9,
+    "rho_ci95": [
+     -0.453,
+     0.93
+    ]
+   },
+   "manimekalai": {
+    "precision": 0.15,
+    "recall": 0.171,
+    "rho": -0.07,
+    "n_characters": 12,
+    "rho_ci95": [
+     -0.764,
+     0.598
+    ]
+   }
+  },
+  "5": {
+   "silappatikaram": {
+    "precision": 0.136,
+    "recall": 0.157,
+    "rho": 0.45,
+    "n_characters": 9,
+    "rho_ci95": [
+     -0.513,
+     0.895
+    ]
+   },
+   "manimekalai": {
+    "precision": 0.142,
+    "recall": 0.21,
+    "rho": -0.057,
+    "n_characters": 12,
+    "rho_ci95": [
+     -0.74,
+     0.605
+    ]
+   }
+  },
+  "10": {
+   "silappatikaram": {
+    "precision": 0.098,
+    "recall": 0.191,
+    "rho": 0.45,
+    "n_characters": 9,
+    "rho_ci95": [
+     -0.513,
+     0.895
+    ]
+   },
+   "manimekalai": {
+    "precision": 0.113,
+    "recall": 0.267,
+    "rho": 0.164,
+    "n_characters": 13,
+    "rho_ci95": [
+     -0.598,
+     0.722
+    ]
+   }
+  },
+  "20": {
+   "silappatikaram": {
+    "precision": 0.078,
+    "recall": 0.217,
+    "rho": 0.45,
+    "n_characters": 9,
+    "rho_ci95": [
+     -0.513,
+     0.895
+    ]
+   },
+   "manimekalai": {
+    "precision": 0.096,
+    "recall": 0.333,
+    "rho": 0.18,
+    "n_characters": 13,
+    "rho_ci95": [
+     -0.561,
+     0.732
+    ]
+   }
+  }
+ },
+ "triads": {
+  "with_group_expansion": {
+   "silappatikaram": {
+    "nodes": 108,
+    "edges": 121,
+    "triads": {
+     "021D": {
+      "observed": 117,
+      "expected": 139.98,
+      "z": -1.59,
+      "p": 0.1184,
+      "p_holm": 1.0
+     },
+     "021U": {
+      "observed": 171,
+      "expected": 180.49,
+      "z": -0.56,
+      "p": 0.5972,
+      "p_holm": 1.0
+     },
+     "021C": {
+      "observed": 253,
+      "expected": 282.3,
+      "z": -0.9,
+      "p": 0.3793,
+      "p_holm": 1.0
+     },
+     "111D": {
+      "observed": 54,
+      "expected": 49.33,
+      "z": 0.32,
+      "p": 0.7556,
+      "p_holm": 1.0
+     },
+     "111U": {
+      "observed": 65,
+      "expected": 44.47,
+      "z": 1.59,
+      "p": 0.1184,
+      "p_holm": 1.0
+     },
+     "030T": {
+      "observed": 12,
+      "expected": 9.56,
+      "z": 0.6,
+      "p": 0.6182,
+      "p_holm": 1.0
+     },
+     "030C": {
+      "observed": 0,
+      "expected": 1.3,
+      "z": -1.04,
+      "p": 0.4588,
+      "p_holm": 1.0
+     },
+     "201": {
+      "observed": 5,
+      "expected": 2.27,
+      "z": 1.29,
+      "p": 0.1284,
+      "p_holm": 1.0
+     },
+     "120D": {
+      "observed": 6,
+      "expected": 4.73,
+      "z": 0.55,
+      "p": 0.6847,
+      "p_holm": 1.0
+     },
+     "120U": {
+      "observed": 0,
+      "expected": 1.09,
+      "z": -1.13,
+      "p": 0.3943,
+      "p_holm": 1.0
+     },
+     "120C": {
+      "observed": 2,
+      "expected": 2.49,
+      "z": -0.34,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "210": {
+      "observed": 1,
+      "expected": 1.3,
+      "z": -0.27,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "300": {
+      "observed": 0,
+      "expected": 0.23,
+      "z": -0.51,
+      "p": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "mixing": {
+     "mean": 0.515,
+     "ci95": [
+      0.463,
+      0.57
+     ]
+    }
+   },
+   "manimekalai": {
+    "nodes": 96,
+    "edges": 111,
+    "triads": {
+     "021D": {
+      "observed": 131,
+      "expected": 171.16,
+      "z": -2.87,
+      "p": 0.0035,
+      "p_holm": 0.039
+     },
+     "021U": {
+      "observed": 92,
+      "expected": 119.57,
+      "z": -2.47,
+      "p": 0.005,
+      "p_holm": 0.05
+     },
+     "021C": {
+      "observed": 161,
+      "expected": 231.46,
+      "z": -2.66,
+      "p": 0.003,
+      "p_holm": 0.039
+     },
+     "111D": {
+      "observed": 37,
+      "expected": 17.71,
+      "z": 1.85,
+      "p": 0.038,
+      "p_holm": 0.304
+     },
+     "111U": {
+      "observed": 56,
+      "expected": 21.37,
+      "z": 2.6,
+      "p": 0.003,
+      "p_holm": 0.039
+     },
+     "030T": {
+      "observed": 7,
+      "expected": 7.42,
+      "z": -0.15,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "030C": {
+      "observed": 0,
+      "expected": 0.68,
+      "z": -0.81,
+      "p": 0.6747,
+      "p_holm": 1.0
+     },
+     "201": {
+      "observed": 6,
+      "expected": 0.64,
+      "z": 5.12,
+      "p": 0.0065,
+      "p_holm": 0.0585
+     },
+     "120D": {
+      "observed": 3,
+      "expected": 0.73,
+      "z": 2.41,
+      "p": 0.0555,
+      "p_holm": 0.3885
+     },
+     "120U": {
+      "observed": 0,
+      "expected": 0.48,
+      "z": -0.64,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "120C": {
+      "observed": 0,
+      "expected": 0.51,
+      "z": -0.72,
+      "p": 0.7006,
+      "p_holm": 1.0
+     },
+     "210": {
+      "observed": 0,
+      "expected": 0.1,
+      "z": -0.31,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "300": {
+      "observed": 0,
+      "expected": 0.0,
+      "z": -0.06,
+      "p": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "mixing": {
+     "mean": 0.499,
+     "ci95": [
+      0.45,
+      0.559
+     ]
+    }
+   }
+  },
+  "without_group_expansion": {
+   "silappatikaram": {
+    "nodes": 109,
+    "edges": 114,
+    "triads": {
+     "021D": {
+      "observed": 123,
+      "expected": 142.99,
+      "z": -1.52,
+      "p": 0.1449,
+      "p_holm": 1.0
+     },
+     "021U": {
+      "observed": 113,
+      "expected": 128.56,
+      "z": -1.3,
+      "p": 0.2104,
+      "p_holm": 1.0
+     },
+     "021C": {
+      "observed": 204,
+      "expected": 240.2,
+      "z": -1.39,
+      "p": 0.1739,
+      "p_holm": 1.0
+     },
+     "111D": {
+      "observed": 44,
+      "expected": 30.99,
+      "z": 1.19,
+      "p": 0.2414,
+      "p_holm": 1.0
+     },
+     "111U": {
+      "observed": 53,
+      "expected": 34.21,
+      "z": 1.5,
+      "p": 0.1404,
+      "p_holm": 1.0
+     },
+     "030T": {
+      "observed": 9,
+      "expected": 7.96,
+      "z": 0.34,
+      "p": 0.7266,
+      "p_holm": 1.0
+     },
+     "030C": {
+      "observed": 0,
+      "expected": 0.88,
+      "z": -0.89,
+      "p": 0.6577,
+      "p_holm": 1.0
+     },
+     "201": {
+      "observed": 3,
+      "expected": 0.99,
+      "z": 1.7,
+      "p": 0.1074,
+      "p_holm": 1.0
+     },
+     "120D": {
+      "observed": 3,
+      "expected": 2.6,
+      "z": 0.26,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "120U": {
+      "observed": 0,
+      "expected": 0.94,
+      "z": -1.07,
+      "p": 0.5972,
+      "p_holm": 1.0
+     },
+     "120C": {
+      "observed": 1,
+      "expected": 1.42,
+      "z": -0.39,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "210": {
+      "observed": 1,
+      "expected": 0.83,
+      "z": 0.2,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "300": {
+      "observed": 0,
+      "expected": 0.09,
+      "z": -0.32,
+      "p": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "mixing": {
+     "mean": 0.556,
+     "ci95": [
+      0.5,
+      0.614
+     ]
+    }
+   },
+   "manimekalai": {
+    "nodes": 96,
+    "edges": 108,
+    "triads": {
+     "021D": {
+      "observed": 128,
+      "expected": 169.13,
+      "z": -3.08,
+      "p": 0.0005,
+      "p_holm": 0.0065
+     },
+     "021U": {
+      "observed": 91,
+      "expected": 119.47,
+      "z": -2.66,
+      "p": 0.005,
+      "p_holm": 0.045
+     },
+     "021C": {
+      "observed": 157,
+      "expected": 229.47,
+      "z": -2.87,
+      "p": 0.001,
+      "p_holm": 0.012
+     },
+     "111D": {
+      "observed": 37,
+      "expected": 16.8,
+      "z": 2.02,
+      "p": 0.025,
+      "p_holm": 0.2
+     },
+     "111U": {
+      "observed": 56,
+      "expected": 20.39,
+      "z": 2.79,
+      "p": 0.001,
+      "p_holm": 0.012
+     },
+     "030T": {
+      "observed": 7,
+      "expected": 7.5,
+      "z": -0.18,
+      "p": 0.8711,
+      "p_holm": 1.0
+     },
+     "030C": {
+      "observed": 0,
+      "expected": 0.72,
+      "z": -0.84,
+      "p": 0.6577,
+      "p_holm": 1.0
+     },
+     "201": {
+      "observed": 6,
+      "expected": 0.52,
+      "z": 6.17,
+      "p": 0.003,
+      "p_holm": 0.03
+     },
+     "120D": {
+      "observed": 3,
+      "expected": 0.74,
+      "z": 2.37,
+      "p": 0.061,
+      "p_holm": 0.427
+     },
+     "120U": {
+      "observed": 0,
+      "expected": 0.49,
+      "z": -0.64,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "120C": {
+      "observed": 0,
+      "expected": 0.53,
+      "z": -0.71,
+      "p": 0.7071,
+      "p_holm": 1.0
+     },
+     "210": {
+      "observed": 0,
+      "expected": 0.1,
+      "z": -0.32,
+      "p": 1.0,
+      "p_holm": 1.0
+     },
+     "300": {
+      "observed": 0,
+      "expected": 0.0,
+      "z": -0.05,
+      "p": 1.0,
+      "p_holm": 1.0
+     }
+    },
+    "mixing": {
+     "mean": 0.486,
+     "ci95": [
+      0.435,
+      0.546
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,213 @@
+@prefix kg:   <https://w3id.org/kappiyagraph/ontology#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+
+<https://w3id.org/kappiyagraph/ontology> a owl:Ontology ;
+    dct:title "KāppiyaGraph ontology: evidence-grounded moral-agency graphs for classical Tamil epics"@en ;
+    dct:description "Entities, mentions, events, narrative status (attribution), moral action classes and textual evidence for Silappatikāram and Maṇimēkalai. Every event is linked to the exact source lines that support it."@en ;
+    owl:versionInfo "0.1.0" ;
+    rdfs:seeAlso <http://www.w3.org/ns/prov#> .
+
+#################################################################
+#  1. Text & evidence layer
+#################################################################
+kg:TextUnit a owl:Class ; rdfs:label "Text unit"@en .
+kg:Work     a owl:Class ; rdfs:subClassOf kg:TextUnit ; rdfs:label "Work (epic)"@en ; skos:altLabel "காப்பியம்"@ta .
+kg:Kandam   a owl:Class ; rdfs:subClassOf kg:TextUnit ; rdfs:label "Kāṇṭam (book)"@en ; skos:altLabel "காண்டம்"@ta .
+kg:Section  a owl:Class ; rdfs:subClassOf kg:TextUnit ; rdfs:label "Section / canto (kātai)"@en ; skos:altLabel "காதை"@ta .
+kg:Line     a owl:Class ; rdfs:subClassOf kg:TextUnit ; rdfs:label "Line (atomic evidence unit)"@en ;
+    rdfs:comment "Identified by uid EPIC-SS-NNNN (e.g. SIL-20-0045). Carries block type and source hash."@en .
+
+kg:BlockType a owl:Class ; rdfs:label "Block type"@en .
+kg:PREFACE a kg:BlockType ; rdfs:label "Preface (பதிகம்)"@en .
+kg:VERSE a kg:BlockType ; rdfs:label "Narrative verse"@en .
+kg:PROSE a kg:BlockType ; rdfs:label "Prose / rhythmic prose (உரைப்பாட்டு மடை, கட்டுரை)"@en .
+kg:POST_VENBA a kg:BlockType ; rdfs:label "Closing veṇpā"@en .
+kg:EPILOGUE a kg:BlockType ; rdfs:label "Kāṇṭam epilogue (கட்டுரை, நூற் கட்டுரை)"@en .
+kg:EDITORIAL_NOTE a kg:BlockType ; rdfs:label "Modern editorial note"@en .
+
+kg:DiscourseType a owl:Class ; rdfs:label "Discourse type of a passage"@en .
+kg:NARRATION a kg:DiscourseType . kg:DIALOGUE a kg:DiscourseType . kg:DOCTRINE a kg:DiscourseType .
+kg:DESCRIPTION a kg:DiscourseType . kg:SONG a kg:DiscourseType .
+
+kg:partOf a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:domain kg:TextUnit ; rdfs:range kg:TextUnit .
+kg:uid a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:range xsd:string .
+kg:blockType a owl:ObjectProperty ; rdfs:domain kg:Line ; rdfs:range kg:BlockType .
+kg:discourseType a owl:ObjectProperty ; rdfs:range kg:DiscourseType .
+kg:sourceSha256 a owl:DatatypeProperty ; rdfs:range xsd:string .
+kg:sectionNumber a owl:DatatypeProperty ; rdfs:range xsd:integer .
+kg:narrativePosition a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Relative position in the epic, 0..1, used as narrative time."@en .
+kg:editorialInterpolation a owl:DatatypeProperty ; rdfs:range xsd:boolean .
+
+#################################################################
+#  2. Entities (referents)
+#################################################################
+kg:Entity a owl:Class ; rdfs:label "Entity (referent)"@en .
+kg:Agent a owl:Class ; rdfs:subClassOf kg:Entity ; rdfs:label "Agent"@en ;
+    rdfs:comment "Anything that can initiate an event."@en .
+kg:Person a owl:Class ; rdfs:subClassOf kg:Agent ; rdfs:label "Human character"@en .
+kg:Deity a owl:Class ; rdfs:subClassOf kg:Agent ; rdfs:label "Deity / divine being"@en .
+kg:Supernatural a owl:Class ; rdfs:subClassOf kg:Agent ; rdfs:label "Semi-divine being (vidyādhara, bhūta, pāvai)"@en .
+kg:Collective a owl:Class ; rdfs:subClassOf kg:Agent ; rdfs:label "Collective / group (citizens, guards, Vēṭṭuvar)"@en .
+kg:Animal a owl:Class ; rdfs:subClassOf kg:Agent .
+kg:Institution a owl:Class ; rdfs:subClassOf kg:Agent ; rdfs:label "Institution"@en ;
+    rdfs:comment "Kingship/court, prison, charity hall, monastery, temple, assembly. Modelled as agents because institutions punish, feed and protect."@en .
+kg:Place a owl:Class ; rdfs:subClassOf kg:Entity .
+kg:City a owl:Class ; rdfs:subClassOf kg:Place . kg:Region a owl:Class ; rdfs:subClassOf kg:Place .
+kg:River a owl:Class ; rdfs:subClassOf kg:Place . kg:Mountain a owl:Class ; rdfs:subClassOf kg:Place .
+kg:Island a owl:Class ; rdfs:subClassOf kg:Place . kg:Grove a owl:Class ; rdfs:subClassOf kg:Place .
+kg:Artifact a owl:Class ; rdfs:subClassOf kg:Entity ; rdfs:comment "Anklet (சிலம்பு), alms-bowl Amutacurapi, weapons."@en .
+kg:Concept a owl:Class ; rdfs:subClassOf kg:Entity ; rdfs:comment "அறம், ஊழ்வினை, கற்பு, etc."@en .
+kg:Event_Festival a owl:Class ; rdfs:subClassOf kg:Entity ; rdfs:label "Named festival (இந்திர விழா)"@en .
+
+kg:canonicalName a owl:DatatypeProperty ; rdfs:range rdf:langString .
+kg:gender a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:comment "f | m | n | pl | unknown — used for verb-agreement coreference."@en .
+kg:appearsIn a owl:ObjectProperty ; rdfs:domain kg:Entity ; rdfs:range kg:Work .
+kg:distinctFrom a owl:SymmetricProperty ;
+    rdfs:comment "Hard constraint for coreference, e.g. Maṇimēkalai (heroine) ≠ Maṇimēkalā teyvam (goddess)."@en .
+
+#################################################################
+#  3. Mentions & coreference
+#################################################################
+kg:Mention a owl:Class ; rdfs:label "Mention"@en .
+kg:NameMention a owl:Class ; rdfs:subClassOf kg:Mention .
+kg:EpithetMention a owl:Class ; rdfs:subClassOf kg:Mention ; rdfs:comment "Title or epithet (தென்னவன், பத்தினி, வேந்தன்) resolved by context."@en .
+kg:PronounMention a owl:Class ; rdfs:subClassOf kg:Mention .
+kg:ZeroMention a owl:Class ; rdfs:subClassOf kg:Mention ;
+    rdfs:comment "Implicit actor recovered from finite-verb person/gender/number agreement (e.g. -ஆள், -ஆன், -ஆர், -அனள், -அனன்)."@en .
+kg:refersTo a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain kg:Mention ; rdfs:range kg:Entity .
+kg:inLine a owl:ObjectProperty ; rdfs:domain kg:Mention ; rdfs:range kg:Line .
+kg:surface a owl:DatatypeProperty ; rdfs:range xsd:string .
+kg:charStart a owl:DatatypeProperty ; rdfs:range xsd:integer . kg:charEnd a owl:DatatypeProperty ; rdfs:range xsd:integer .
+kg:resolutionMethod a owl:DatatypeProperty ; rdfs:comment "lexicon | epithet-context | pronoun-recency | verb-agreement | manual"@en .
+
+#################################################################
+#  4. Events
+#################################################################
+kg:Event a owl:Class ; rdfs:subClassOf prov:Activity ; rdfs:label "Event"@en ;
+    rdfs:comment "A typed, directed occurrence with participants, narrative status and evidence. Graph edges are projections of events (initiator → target)."@en .
+
+# participant roles
+kg:initiator   a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Agent ; rdfs:label "actor / initiator"@en .
+kg:target      a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Entity ; rdfs:label "patient / target"@en .
+kg:beneficiary a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Entity .
+kg:addressee   a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Agent .
+kg:instrument  a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Entity .
+kg:atPlace     a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Place .
+kg:speaker     a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Agent ;
+    rdfs:comment "Whose voice asserts the event (narrator or a character). Null = primary narrator."@en .
+kg:hasOutcome  a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:Event ; rdfs:label "outcome / result"@en .
+kg:causes      a owl:ObjectProperty ; rdfs:subPropertyOf kg:hasOutcome ; rdfs:comment "Only when the text states the causal link."@en .
+kg:precedes    a owl:ObjectProperty, owl:TransitiveProperty ; rdfs:domain kg:Event ; rdfs:range kg:Event .
+
+kg:evidence    a owl:ObjectProperty ; rdfs:subPropertyOf prov:wasDerivedFrom ; rdfs:domain kg:Event ; rdfs:range kg:Line ;
+    rdfs:comment "Mandatory: at least one Line uid that supports the event."@en .
+kg:confidence  a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+kg:extractionMethod a owl:DatatypeProperty ; rdfs:comment "lexical-rule | llm-curated | human-gold"@en .
+kg:polarity    a owl:DatatypeProperty ; rdfs:comment "positive | negated"@en .
+
+# narrative status (attribution / factuality)
+kg:NarrativeStatus a owl:Class ; rdfs:label "Narrative status"@en ;
+    rdfs:comment "Source-relative factuality of the event inside the fictional world (after FactBank / realis)."@en .
+kg:NARRATED_EVENT a kg:NarrativeStatus ; rdfs:comment "Asserted by the primary narrator as happening in story time."@en .
+kg:REPORTED_EVENT a kg:NarrativeStatus ; rdfs:comment "A character reports a (past) event in speech; asserted by the character, not the narrator."@en .
+kg:SPEECH_ACT a kg:NarrativeStatus ; rdfs:comment "The utterance itself (commanding, asking, lamenting) is the event."@en .
+kg:BELIEF a kg:NarrativeStatus ; rdfs:comment "Thought, suspicion, false belief (e.g. the king believing Kōvalaṉ is a thief)."@en .
+kg:HYPOTHETICAL a kg:NarrativeStatus ; rdfs:comment "Conditional, wish, vow-if (–ஆயின், –எனின், –ஏல்)."@en .
+kg:PROPHECY a kg:NarrativeStatus ; rdfs:comment "Prediction by a deity, sage or dream (e.g. கனா)."@en .
+kg:DOCTRINAL a kg:NarrativeStatus ; rdfs:comment "Generic religious/philosophical teaching; not an event in story time."@en .
+kg:EMBEDDED_PAST a kg:NarrativeStatus ; rdfs:comment "Event in an embedded story or a past birth (பழம்பிறப்பு)."@en .
+kg:METAPHORICAL a kg:NarrativeStatus ; rdfs:comment "Figurative description, simile, poetic convention."@en .
+kg:narrativeStatus a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain kg:Event ; rdfs:range kg:NarrativeStatus .
+
+#################################################################
+#  5. Action classes (moral / social / political / philosophical / narrative)
+#################################################################
+kg:ActionClass a owl:Class ; rdfs:label "Action class"@en .
+kg:actionClass a owl:ObjectProperty ; rdfs:domain kg:Event ; rdfs:range kg:ActionClass .
+kg:Layer a owl:Class ; rdfs:label "Graph layer"@en .
+kg:SOCIAL a kg:Layer . kg:POLITICAL a kg:Layer . kg:MORAL a kg:Layer . kg:PHILOSOPHICAL a kg:Layer . kg:NARRATIVE a kg:Layer .
+kg:inLayer a owl:ObjectProperty ; rdfs:domain kg:ActionClass ; rdfs:range kg:Layer .
+kg:moralValence a owl:DatatypeProperty ; rdfs:domain kg:ActionClass ; rdfs:comment "CARE | HARM | JUSTICE | REFORM | NONE — the four macro-categories of RQ3/E8."@en .
+
+# CARE
+kg:CARE a kg:ActionClass ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" ; rdfs:label "Care"@en .
+kg:FEED a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" ; skos:altLabel "ஊட்டு, உண்பி, பசி தீர்"@ta .
+kg:GIVE_ALMS a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" ; skos:altLabel "ஐயம் இடு, பிச்சை இடு"@ta .
+kg:PROTECT a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" ; skos:altLabel "காத்தல், ஓம்புதல், அடைக்கலம்"@ta .
+kg:CONSOLE a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" ; skos:altLabel "தேற்று"@ta .
+kg:HEAL a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" .
+kg:GIVE a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" ; skos:altLabel "ஈதல், கொடுத்தல், அளித்தல்"@ta .
+kg:RESCUE_RELEASE a kg:ActionClass ; skos:broader kg:CARE ; kg:inLayer kg:MORAL ; kg:moralValence "CARE" .
+# HARM
+kg:HARM a kg:ActionClass ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" ; rdfs:label "Harm"@en .
+kg:KILL a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" ; skos:altLabel "கொல், கொலை"@ta .
+kg:WOUND_STRIKE a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" ; skos:altLabel "எறி, வெட்டு"@ta .
+kg:DECEIVE a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" .
+kg:FALSE_ACCUSE a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:POLITICAL ; kg:moralValence "HARM" ; skos:altLabel "கள்வன் எனல்"@ta .
+kg:DESTROY_BURN a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" ; skos:altLabel "எரியூட்டு"@ta .
+kg:IMPRISON a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:POLITICAL ; kg:moralValence "HARM" ; skos:altLabel "சிறை செய்"@ta .
+kg:ABANDON a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:SOCIAL ; kg:moralValence "HARM" .
+kg:CURSE a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" ; skos:altLabel "சாபம்"@ta .
+kg:WAR_CONQUER a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:POLITICAL ; kg:moralValence "HARM" .
+# JUSTICE
+kg:JUSTICE a kg:ActionClass ; kg:inLayer kg:POLITICAL ; kg:moralValence "JUSTICE" ; rdfs:label "Justice"@en .
+kg:JUDGE a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:POLITICAL ; kg:moralValence "JUSTICE" ; skos:altLabel "முறை செய், வழக்கு"@ta .
+kg:PUNISH a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:POLITICAL ; kg:moralValence "JUSTICE" .
+kg:CHALLENGE_VERDICT a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:POLITICAL ; kg:moralValence "JUSTICE" ; skos:altLabel "வழக்குரை"@ta .
+kg:PROVE_TESTIFY a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:POLITICAL ; kg:moralValence "JUSTICE" .
+kg:ACKNOWLEDGE_WRONG a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:POLITICAL ; kg:moralValence "JUSTICE" ; skos:altLabel "யானோ அரசன் யானே கள்வன்"@ta .
+kg:FORGIVE a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:MORAL ; kg:moralValence "JUSTICE" ; rdfs:comment "Restorative justice: pardon or reconciliation after an acknowledged wrong (e.g. SIL 29, MAN 23)."@en ; skos:altLabel "பொறு, பொறுத்தல்"@ta .
+kg:ABDUCT a kg:ActionClass ; skos:broader kg:HARM ; kg:inLayer kg:MORAL ; kg:moralValence "HARM" ; rdfs:comment "Seizing or carrying a person away against their will."@en .
+kg:BELIEF a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" ; rdfs:comment "Mental-state predicate (believe, suspect, intend, fear). Distinct from the narrative status kg:BELIEF, which qualifies another event."@en .
+kg:RETRIBUTION a kg:ActionClass ; skos:broader kg:JUSTICE ; kg:inLayer kg:MORAL ; kg:moralValence "JUSTICE" .
+# REFORM
+kg:REFORM a kg:ActionClass ; kg:inLayer kg:POLITICAL ; kg:moralValence "REFORM" ; rdfs:label "Reform"@en .
+kg:TRANSFORM_INSTITUTION a kg:ActionClass ; skos:broader kg:REFORM ; kg:inLayer kg:POLITICAL ; kg:moralValence "REFORM" ; skos:altLabel "சிறைக்கோட்டம் அறக்கோட்டம் ஆக்கு"@ta .
+kg:ESTABLISH a kg:ActionClass ; skos:broader kg:REFORM ; kg:inLayer kg:POLITICAL ; kg:moralValence "REFORM" ; rdfs:comment "Found a temple, cult or charity (e.g. Pattiṉi temple)."@en .
+kg:REQUEST_REFORM a kg:ActionClass ; skos:broader kg:REFORM ; kg:inLayer kg:POLITICAL ; kg:moralValence "REFORM" .
+kg:CONVERT a kg:ActionClass ; skos:broader kg:REFORM ; kg:inLayer kg:PHILOSOPHICAL ; kg:moralValence "REFORM" .
+# SPEECH & PHILOSOPHICAL
+kg:COMMUNICATE a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+kg:SPEAK a kg:ActionClass ; skos:broader kg:COMMUNICATE ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+kg:COMMAND a kg:ActionClass ; skos:broader kg:COMMUNICATE ; kg:inLayer kg:POLITICAL ; kg:moralValence "NONE" .
+kg:REQUEST a kg:ActionClass ; skos:broader kg:COMMUNICATE ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:LAMENT a kg:ActionClass ; skos:broader kg:COMMUNICATE ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:VOW a kg:ActionClass ; skos:broader kg:COMMUNICATE ; kg:inLayer kg:MORAL ; kg:moralValence "NONE" ; skos:altLabel "வஞ்சினம்"@ta .
+kg:TEACH a kg:ActionClass ; kg:inLayer kg:PHILOSOPHICAL ; kg:moralValence "NONE" ; skos:altLabel "அறம் உரை"@ta .
+kg:DEBATE_QUESTION a kg:ActionClass ; kg:inLayer kg:PHILOSOPHICAL ; kg:moralValence "NONE" .
+kg:WORSHIP a kg:ActionClass ; kg:inLayer kg:PHILOSOPHICAL ; kg:moralValence "NONE" ; skos:altLabel "தொழு, வணங்கு, பரவு"@ta .
+kg:RENOUNCE a kg:ActionClass ; kg:inLayer kg:PHILOSOPHICAL ; kg:moralValence "NONE" ; skos:altLabel "துறவு, தவம், நோன்பு"@ta .
+# SOCIAL
+kg:MARRY a kg:ActionClass ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:SEPARATE a kg:ActionClass ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:REUNITE a kg:ActionClass ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:PURSUE_ROMANTICALLY a kg:ActionClass ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:ACCOMPANY a kg:ActionClass ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+kg:PERFORM_ART a kg:ActionClass ; kg:inLayer kg:SOCIAL ; kg:moralValence "NONE" .
+# NARRATIVE
+kg:TRAVEL a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+kg:PERCEIVE_LEARN a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+kg:DIVINE_INTERVENTION a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+kg:DIE a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+kg:REBIRTH_RECOGNITION a kg:ActionClass ; kg:inLayer kg:PHILOSOPHICAL ; kg:moralValence "NONE" .
+kg:OTHER a kg:ActionClass ; kg:inLayer kg:NARRATIVE ; kg:moralValence "NONE" .
+
+#################################################################
+#  6. Static relations (social layer, not events)
+#################################################################
+kg:spouseOf a owl:SymmetricProperty ; rdfs:domain kg:Person ; rdfs:range kg:Person .
+kg:parentOf a owl:ObjectProperty ; owl:inverseOf kg:childOf .
+kg:childOf a owl:ObjectProperty .
+kg:companionOf a owl:SymmetricProperty .
+kg:mentorOf a owl:ObjectProperty .
+kg:rulerOf a owl:ObjectProperty ; rdfs:range kg:Place .
+kg:memberOf a owl:ObjectProperty ; rdfs:range kg:Collective .
+kg:residesIn a owl:ObjectProperty ; rdfs:range kg:Place .
+kg:rebirthOf a owl:ObjectProperty ; rdfs:comment "Maṇimēkalai's past-birth identities (e.g. Ilakkumi), Āputtiraṉ → Puṇṇiyarācaṉ."@en .

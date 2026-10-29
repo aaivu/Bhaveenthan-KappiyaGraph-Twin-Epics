@@ -1,0 +1,161 @@
+{
+ "block_type_counts": {
+  "SIL": {
+   "METADATA": 103,
+   "HEADING": 32,
+   "LABEL": 74,
+   "PREFACE": 90,
+   "ARTEFACT": 12,
+   "VERSE": 4810,
+   "POST_VENBA": 56,
+   "PROSE": 262,
+   "EPILOGUE": 77,
+   "COLOPHON": 3,
+   "TOC": 25,
+   "EDITORIAL_NOTE": 7
+  },
+  "MAN": {
+   "METADATA": 32,
+   "PREFACE": 98,
+   "ARTEFACT": 8,
+   "HEADING": 30,
+   "VERSE": 4758
+  }
+ },
+ "sections_found": {
+  "SIL": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "MAN": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ]
+ },
+ "validation": {
+  "SIL_printed_line_numbers": {
+   "numbered_lines_checked": 833,
+   "matches": 827,
+   "mismatches": 6,
+   "mismatch_examples": [
+    {
+     "section": 20,
+     "block": "VERSE",
+     "printed": 10,
+     "counted": 11
+    },
+    {
+     "section": 20,
+     "block": "VERSE",
+     "printed": 15,
+     "counted": 20
+    },
+    {
+     "section": 20,
+     "block": "VERSE",
+     "printed": 20,
+     "counted": 25
+    },
+    {
+     "section": 20,
+     "block": "POST_VENBA",
+     "printed": 2,
+     "counted": 5
+    },
+    {
+     "section": 20,
+     "block": "POST_VENBA",
+     "printed": 3,
+     "counted": 6
+    },
+    {
+     "section": 22,
+     "block": "POST_VENBA",
+     "printed": 160,
+     "counted": 3
+    }
+   ]
+  },
+  "MAN_row_ids": {
+   "row_ids_checked": 492,
+   "matches": 492,
+   "mismatches": 0,
+   "mismatch_examples": []
+  }
+ },
+ "SIL_tokens_whitespace": 20868,
+ "SIL_types_whitespace": 13991,
+ "SIL_tamil_chars": 156962,
+ "MAN_tokens_whitespace": 23981,
+ "MAN_types_whitespace": 9097,
+ "MAN_tamil_chars": 142267,
+ "editorial_notes": [
+  "[இக்காதையின் பாடல் வரிகள்",
+  "17 முதல் 33 வரையும்",
+  "37 முதல் 50 வரையும்",
+  "67 முதல் 84 வரையும்",
+  "89 முதல் 96 வரையும்",
+  "111 ஆம் வரியும்",
+  "பிற்கால இடைச்சேர்க்கையென உரையாசிரியர் பலரும் கருதுவர்.]"
+ ],
+ "traditional_commentary_lines": 0,
+ "note": "Project Madurai releases 46/111/141 contain the mūlam only; no traditional urai. Whitespace token counts are not comparable across the epics: the Silappatikāram e-text keeps sandhi-joined forms, the Maṇimēkalai e-text separates words."
+}

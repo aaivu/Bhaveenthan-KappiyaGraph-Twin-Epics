@@ -1,0 +1,26 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+5|05-0064,05-0065,05-0066,05-0067,05-0068,05-0069|புழுக்கலும் நோலையும் சொரிந்து|offerings poured at the altar of the guardian Bhuta sent by Indra to remove the king's affliction|WORSHIP|puhar_citizens|kaval_bhutam|||NARRATED_EVENT||0.75
+5|05-0071,05-0072,05-0073,05-0074,05-0075|பசியும் பிணியும் பகையும் நீங்கி|elder women pray that hunger, disease and enmity leave the king's land|WORSHIP|puhar_women||puhar||SPEECH_ACT||0.75
+5|05-0076,05-0077,05-0078,05-0079,05-0080,05-0085,05-0086|முழுப்பலி|warriors offer their own heads at the altar for the king's victory|WORSHIP|puhar_warriors|kaval_bhutam|chola_king||NARRATED_EVENT||0.65
+5|05-0089,05-0090,05-0091,05-0092,05-0093,05-0094,05-0095,05-0096,05-0097,05-0098|கொடுவரி ஒற்றி|Karikal Valavan campaigned north and stamped the tiger emblem on the Himalaya|WAR_CONQUER|karikalan|imayam|||EMBEDDED_PAST||0.8
+5|05-0099,05-0100,05-0101,05-0102,05-0103,05-0104|கொடுத்த|the kings of Vajra, Magadha and Avanti gave Karikalan a pavilion, hall and arch|GIVE|northern_kings||karikalan||EMBEDDED_PAST||0.75
+5|05-0111,05-0112,05-0113,05-0114,05-0115,05-0116,05-0117|வெள்ளிடை மன்றம்|the open square makes thieves carry stolen goods on their heads (institutional punishment)|PUNISH|velliday_manram|thieves|||NARRATED_EVENT|habitual institutional function|0.55
+5|05-0118,05-0119,05-0120,05-0121|இலஞ்சி மன்றம்|the pool-square heals the hunchbacked, dwarfed, mute, deaf and leprous|HEAL|ilanci_manram||afflicted||NARRATED_EVENT|habitual institutional function|0.55
+5|05-0122,05-0123,05-0124,05-0125,05-0126,05-0127|நெடுங்கல் நின்ற மன்றம்|the standing-stone square cures the poisoned and possessed|HEAL|nedunkal_manram||afflicted||NARRATED_EVENT|habitual institutional function|0.55
+5|05-0128,05-0129,05-0130,05-0131,05-0132,05-0133,05-0134|பூதம் புடைத்துஉணும்|the Bhuta of the crossroads seizes and devours false ascetics, traitorous ministers, adulterers, false witnesses and slanderers|PUNISH|bhuta_catukkam|wrongdoers|||NARRATED_EVENT|habitual institutional function|0.6
+5|05-0135,05-0136,05-0137,05-0138|பாவைநின்று அழுஉம்|the statue in the statue-square weeps if the king's sceptre bends or the court judges unjustly|PROVE_TESTIFY|pavai_manram|chola_king|||NARRATED_EVENT|habitual institutional function|0.55
+5|05-0157,05-0158,05-0165,05-0166,05-0167,05-0168|விண்ணவர் தலைவனை விழுநீர் ஆட்டி|the five councils and princes bathe the image of Indra with Kaveri water|WORSHIP|aimperunkuzhu|indra|||NARRATED_EVENT||0.75
+5|05-0182,05-0183|அடித்தளை நீக்க அருள்|out of grace the fetters of kings hostile to the Chola are removed|RESCUE_RELEASE|chola_king|captive_kings|captive_kings||NARRATED_EVENT||0.7
+5|05-0189,05-0190,05-0194,05-0201|காமக் களிமகிழ்வு எய்தி|Kovalan revels in the festival with Madhavi|ACCOMPANY|kovalan|madhavi|||NARRATED_EVENT||0.85
+5|05-0237,05-0238,05-0239,05-0240|இடத்தினும் வலத்தினும் துடித்தன|Kannaki's left eye and Madhavi's right eye throb (omen)|OTHER||kannaki|||PROPHECY||0.6
+6|06-0001,06-0002,06-0003,06-0004,06-0005,06-0006|விஞ்சை வீரன்|a Vidyadhara sets out with his beloved to see Indra's festival in a southern city|TRAVEL|vidyadhara|puhar|||NARRATED_EVENT||0.8
+6|06-0007,06-0008,06-0009|கோநகர் காத்த|in the past an ancient king guarded the city against the hordes of Asuras|PROTECT|musukundan|puhar|puhar||EMBEDDED_PAST|vidyadhara|0.65
+6|06-0010,06-0011,06-0012,06-0013|தேவர்கோன் ஏவ|the great Bhuta, sent by Indra, who repelled the Asuras' deceit|DIVINE_INTERVENTION|indra|kaval_bhutam|musukundan||EMBEDDED_PAST|vidyadhara|0.6
+6|06-0018,06-0019,06-0020,06-0021,06-0022,06-0023|சாபம் பெற்ற|Urvasi, whose dance fell short before Indra, was cursed to earth; Madhavi descends from her|CURSE|agastya|urvasi|||EMBEDDED_PAST|vidyadhara|0.6
+6|06-0027,06-0033|தொழுதனன்|the Vidyadhara worships Indra in Puhar|WORSHIP|vidyadhara|indra|||NARRATED_EVENT||0.75
+6|06-0003,06-0068,06-0069,06-0070|காதலிக்கு உரைத்து|the Vidyadhara tells his beloved that this is Madhavi of Madhavi's line|SPEAK|vidyadhara|||vidyadhara_wife|SPEECH_ACT||0.8
+6|06-0066,06-0067|பதினோர் ஆடலும்|Madhavi performs the eleven dances|PERFORM_ART|madhavi||||NARRATED_EVENT||0.65
+6|06-0109,06-0110|கோவலற்கு அளித்து|Madhavi gives union and lovers' quarrels to Kovalan|ACCOMPANY|madhavi|kovalan|||NARRATED_EVENT||0.8
+6|06-0111,06-0112,06-0113,06-0114|வேண்டினள்|Madhavi asks to see the seaside festival|REQUEST|madhavi|||kovalan|SPEECH_ACT||0.75
+6|06-0118,06-0119,06-0120|அத்திரி ஏற வையம் ஏறி|Kovalan mounts a mule and Madhavi a carriage to the shore|TRAVEL|kovalan|kanal|||NARRATED_EVENT||0.8
+6|06-0171,06-0172,06-0173,06-0174|வசந்த மாலைகைத் யாழ் வாங்கி|Madhavi takes the lute from Vasantamalai and sits with Kovalan|ACCOMPANY|madhavi|kovalan|||NARRATED_EVENT||0.8

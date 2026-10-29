@@ -1,0 +1,34 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+8|08-0014,08-0015,08-0016,08-0017,08-0018,08-0023,08-0024|மதுர கீதம் பாடினள்|Madhavi, left by the sulking Kovalan, climbs to the summer chamber and sings alone|PERFORM_ART|madhavi||||NARRATED_EVENT||0.75
+8|08-0053,08-0054,08-0055,08-0063,08-0067|விரித்துஉரை எழுதி|Madhavi writes a love letter on a ketaki petal|REQUEST|madhavi|||kovalan|SPEECH_ACT||0.85
+8|08-0068,08-0069,08-0070,08-0071|கோவலற்கு அளித்துக் கொணர்க|Madhavi calls Vasantamalai and tells her to give the letter to Kovalan and bring him|COMMAND|madhavi|||vasantamalai|SPEECH_ACT||0.9
+8|08-0072,08-0073|கூல மறுகிற் கோவலற்கு அளிப்ப|Vasantamalai gives the letter to Kovalan in the grain street|GIVE|vasantamalai||kovalan||NARRATED_EVENT||0.9
+8|08-0074,08-0108,08-0109,08-0110|ஆடல் மகளே ஆதலின்|Kovalan dismisses Madhavi's feelings as a dancer's feigned arts|SPEAK|kovalan|madhavi||vasantamalai|SPEECH_ACT||0.85
+8|08-0111,08-0112|திருமுகம் மறுத்ததற்கு|Kovalan refuses the letter|SEPARATE|kovalan|madhavi|||NARRATED_EVENT||0.9
+8|08-0113,08-0114|துனைந்துசென்று உரைப்ப|grieving, Vasantamalai hurries back and tells Madhavi|SPEAK|vasantamalai|||madhavi|SPEECH_ACT||0.9
+8|08-0115,08-0116,08-0117,08-0118|பொருந்தாது வதிந்தனள்|Madhavi, helpless, lies sleepless hoping to see him in the morning|LAMENT|madhavi||||NARRATED_EVENT||0.8
+9|09-0004,09-0005|பால்அளிக்க|one day Malati suckles her co-wife's infant|FEED|malati|infant|infant||EMBEDDED_PAST||0.8
+9|09-0006|பால்விக்கிப் பாலகன் சோர|the infant chokes on the milk and dies|DIE|infant||||EMBEDDED_PAST||0.8
+9|09-0007,09-0008,09-0009,09-0013,09-0014,09-0015|தேவிர்காள் எம்உறுநோய் தீர்ம்|grieving Malati carries the child to every temple, begging the gods to end her affliction|WORSHIP|malati|gods|||EMBEDDED_PAST||0.8
+9|09-0016,09-0019,09-0020,09-0021,09-0022|படுபிணம்தா என்று பறித்து|a young woman (the god Sattan) takes the corpse; a corpse-eating demon receives it|DIVINE_INTERVENTION|sattan_deity|infant|||EMBEDDED_PAST||0.65
+9|09-0023,09-0024|ஏங்கி அழல்|Sattan tells the weeping Malati not to grieve|CONSOLE|sattan_deity||malati|malati|EMBEDDED_PAST||0.75
+9|09-0025,09-0026,09-0027,09-0028|தாய்கைக் கொடுத்தாள்|Sattan takes the form of the child and is given into the mother's hands|RESCUE_RELEASE|sattan_deity|infant|malati||EMBEDDED_PAST||0.7
+9|09-0030,09-0031,09-0032|கடன்கழித்து|the divine child grows up, settles inheritance and performs funeral rites for parents|OTHER|sattan_deity||||EMBEDDED_PAST||0.6
+9|09-0033,09-0034,09-0035,09-0036|எம் கோட்டத்து நீவா எனஉரைத்து நீங்குதலும்|he reveals his youthful divine form to his wife Devanti, bids her come to his temple and disappears|DIVINE_INTERVENTION|sattan_deity|devanti||devanti|EMBEDDED_PAST||0.75
+9|09-0037,09-0038,09-0039,09-0040|கோட்டம் வழிபாடு கொண்டிருப்பாள்|Devanti worships at the temple, praying her husband be restored|WORSHIP|devanti|sattan_deity|||NARRATED_EVENT||0.75
+9|09-0040,09-0041,09-0042|குறைஉண்டுஎன்று எண்ணிய|Devanti thinks Kannaki has some sorrow|BELIEF|devanti|kannaki|||BELIEF||0.8
+9|09-0043,09-0044|பெறுக கணவனோடு என்றாள்|Devanti scatters grass and rice over Kannaki and blesses her to regain her husband|CONSOLE|devanti||kannaki|kannaki|SPEECH_ACT||0.85
+9|09-0045,09-0046|என்கை பிடித்தனன் போய்|in Kannaki's dream her husband took her hand and they entered a great city|TRAVEL|kovalan|madurai|||PROPHECY|kannaki|0.85
+9|09-0047,09-0048|படாதது ஒருவார்த்தை இட்டனர் ஊரார்|in the dream the townspeople cast a false word on her|FALSE_ACCUSE|madurai_citizens|kannaki|||PROPHECY|kannaki|0.7
+9|09-0049|கோவலற்கு உற்றதுஓர் தீங்கு|in the dream harm befalls Kovalan|OTHER||kovalan|||PROPHECY|kannaki|0.75
+9|09-0049,09-0050|காவலன் முன்னர்யான் கட்டுரைத்தேன்|in the dream she argues her case before the king|CHALLENGE_VERDICT|kannaki|pandiyan|||PROPHECY|kannaki|0.9
+9|09-0050,09-0051|காவலனோடு ஊர்க்குஉற்ற தீங்கு|in the dream calamity befalls the king and the city|DESTROY_BURN||madurai|||PROPHECY|kannaki|0.7
+9|09-0055,09-0056|கணவற்கு ஒருநோன்பு பொய்த்தாய் பழம்பிறப்பில்|Devanti says that in a past birth Kannaki failed a vow for her husband|OTHER|kannaki||||EMBEDDED_PAST|devanti|0.65
+9|09-0057,09-0058,09-0059,09-0060,09-0061,09-0062,09-0063|யாம்ஒருநாள் ஆடுதும்|Devanti urges her to bathe in the sacred pools and worship at Kama's temple to enjoy her husband|REQUEST|devanti|||kannaki|SPEECH_ACT||0.85
+9|09-0063,09-0064|பீடுஅன்று|Kannaki replies that it is not proper for her|SPEAK|kannaki|||devanti|SPEECH_ACT||0.85
+9|09-0065,09-0066|வந்துநம் கோவலன் என்றாள்|a young maid announces that Kovalan has come|SPEAK|kannaki_maid|||kannaki|SPEECH_ACT||0.85
+9|09-0066,09-0067,09-0068|சேக்கையுள் புக்கு|Kovalan enters the chamber and sees his wife's wasted body|REUNITE|kovalan|kannaki|||NARRATED_EVENT||0.9
+9|09-0069,09-0070,09-0071|இலம்பாடு நாணுத் தரும்|Kovalan confesses that consorting with a deceitful woman has cost his ancestral wealth and shames him|ACKNOWLEDGE_WRONG|kovalan|||kannaki|SPEECH_ACT|personal remorse, not judicial|0.75
+9|09-0072,09-0073|சிலம்புஉள கொண்மின்|smiling, Kannaki offers him her anklets|GIVE|kannaki|silambu|kovalan|kovalan|SPEECH_ACT||0.95
+9|09-0073,09-0074,09-0075,09-0076,09-0077|மதுரை யகத்துச்சென்று என்னோடு எழுக|Kovalan resolves to rebuild his wealth with the anklets in Madurai and asks her to come|REQUEST|kovalan|||kannaki|SPEECH_ACT||0.9
+9|09-0078,09-0079|வியம்கொண்டான் கங்குல் கனைசுடர் கால்சீயா முன்|driven by fate he sets out before dawn|TRAVEL|kovalan|madurai|||NARRATED_EVENT||0.9

@@ -1,0 +1,22 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+17|17-0005,17-0006,17-0007,17-0008,17-0009,17-0010|ஐயைதன் மகளைக் கூஉய்|hearing the palace drum, the old cowherd woman calls her daughter Aiyai and brings churn and rope|OTHER|madari|||aiyai_madari|NARRATED_EVENT||0.7
+17|17-0011,17-0012,17-0013,17-0014,17-0015,17-0016|வருவதொன் றுண்டு|milk will not curdle, the bull weeps, butter will not melt, lambs will not play: a calamity is coming|OTHER||aycciyar|||PROPHECY|omens|0.85
+17|17-0018,17-0019,17-0020,17-0021,17-0022|வருவதோர் துன்பமுண்டென|Madari tells her daughter these omens portend sorrow|SPEAK|madari|||aiyai_madari|PROPHECY||0.85
+17|17-0022,17-0023,17-0024,17-0025,17-0026,17-0027|கறவை கன்று துயர் நீங்குகவெனவே|she resolves to perform Krishna's kuravai dance before Kannaki so that the cows' and calves' suffering may end|WORSHIP|madari|mayavan|cattle||SPEECH_ACT||0.85
+17|17-0046,17-0047,17-0048,17-0049,17-0050,17-0051|படைத்துக்கோட் பெயரிடுவாள்|she arranges seven girls in order and gives them the names of the notes|PERFORM_ART|madari|aycciyar|||NARRATED_EVENT||0.75
+17|17-0064,17-0065,17-0066,17-0067,17-0068|வண்டுழாய் மாலையை மாயவன் மேலிட்டு|one girl, as Pinnai, lays the tulasi garland on the one playing Mayavan and joins the dance|PERFORM_ART|aycciyar||||NARRATED_EVENT||0.75
+17|17-0081,17-0083,17-0119,17-0120,17-0150,17-0151,17-0160,17-0161|திருமால்சீர் கேளாத செவி என்ன செவியே|the women sing praises of Mayavan and his deeds|WORSHIP|aycciyar|mayavan|||SPEECH_ACT|hymn|0.85
+17|17-0162,17-0163,17-0164|ஆத்தலைப் பட்ட துயர்தீர்க்க|they pray that the god they praised remove the affliction of the cattle|PROTECT|mayavan||cattle||HYPOTHETICAL|aycciyar|0.75
+17|17-0164,17-0165,17-0166,17-0167,17-0168|வெற்றி விளைப்பது மன்னோ கடிப்பிகு முரசே|and that the Pandya's war drum bring victory|WAR_CONQUER|pandiyan||||HYPOTHETICAL|aycciyar|0.65
+18|18-0002,18-0003,18-0004,18-0005|நெடுமா லடியேத்தத் தூவித் துறைபடிய|a cowherd woman goes to the Vaigai to worship Vishnu with flowers and incense|WORSHIP|aycciyar|mayavan|||NARRATED_EVENT||0.75
+18|18-0006,18-0007|ஓர் ஊரரவங் கேட்டு விரைவொடு வந்தாள்|she hears an uproar in the town and hurries back|PERCEIVE_LEARN|aycciyar|kovalan|||NARRATED_EVENT||0.8
+18|18-0009,18-0010|சொல்லாடாள் நின்றாள்|she stands unable to speak to the lady|OTHER|aycciyar|||kannaki|NARRATED_EVENT||0.7
+18|18-0012,18-0013,18-0014,18-0015,18-0020,18-0021,18-0023|ஏதிலார் சொன்ன தெவன்வாழி யோதோழீ|Kannaki: I do not see my husband, my heart throbs; what did the strangers say, friend?|DEBATE_QUESTION|kannaki|||aycciyar|SPEECH_ACT||0.9
+18|18-0025,18-0026,18-0027|கரையாமல் வாங்கிய கள்வனாம் என்றே|she reports that they call him the thief who quietly took the palace anklet|FALSE_ACCUSE|madurai_citizens|kovalan||kannaki|REPORTED_EVENT|aycciyar|0.9
+18|18-0028|குரைகழல் மாக்கள் கொலைகுறித் தனரே|she reports that the warriors have killed him|KILL|kavalar|kovalan||kannaki|REPORTED_EVENT|aycciyar|0.95
+18|18-0030,18-0031,18-0032,18-0033|பொங்கி எழுந்தாள் விழுந்தாள்|Kannaki rises, falls, weeps red-eyed and cries "where are you?"|LAMENT|kannaki||||NARRATED_EVENT||0.95
+18|18-0034,18-0035,18-0036,18-0037|மன்பதை அலர்தூற்ற மன்னவன் தவறிழைப்ப அன்பனை இழந்தேன்|she laments that she lost her beloved because the people slander him and the king erred|LAMENT|kannaki|||aycciyar|SPEECH_ACT||0.9
+18|18-0040,18-0041,18-0044,18-0045|செம்மையின் இகந்தகோல் தென்னவன் தவறிழைப்ப|she declares the Pandya's sceptre has strayed from justice and the king has erred|CHALLENGE_VERDICT|kannaki|pandiyan||aycciyar|SPEECH_ACT||0.85
+18|18-0046,18-0047,18-0048,18-0049,18-0050,18-0051|காய்கதிர்ச் செல்வனே கள்வனோ என்கணவன்|she calls the cowherd women to listen and asks the Sun, who sees all, whether her husband is a thief|DEBATE_QUESTION|kannaki|||suryan|SPEECH_ACT||0.95
+18|18-0052|கள்வனோ அல்லன்|a voice from the Sun answers that he is no thief|PROVE_TESTIFY|suryan|kovalan|kovalan|kannaki|SPEECH_ACT|divine testimony|0.95
+18|18-0053|ஒள்ளெரி உண்ணுமிவ் வூரென்ற தொருகுரல்|the voice foretells that bright fire will consume this city|DESTROY_BURN||madurai||kannaki|PROPHECY|suryan|0.95

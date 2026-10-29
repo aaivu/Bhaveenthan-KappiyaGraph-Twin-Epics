@@ -1,0 +1,1755 @@
+{
+ "silappatikaram": {
+  "per_canto": {
+   "1": {},
+   "2": {
+    "CARE": 2
+   },
+   "3": {
+    "HARM": 2,
+    "CARE": 1
+   },
+   "4": {},
+   "5": {
+    "HARM": 1,
+    "CARE": 4,
+    "JUSTICE": 3
+   },
+   "6": {
+    "CARE": 1,
+    "HARM": 1
+   },
+   "7": {
+    "CARE": 1
+   },
+   "8": {
+    "CARE": 1
+   },
+   "9": {
+    "CARE": 5,
+    "JUSTICE": 1
+   },
+   "10": {
+    "CARE": 2,
+    "HARM": 2
+   },
+   "11": {
+    "HARM": 5,
+    "JUSTICE": 1,
+    "CARE": 1
+   },
+   "12": {
+    "HARM": 2
+   },
+   "13": {
+    "CARE": 7,
+    "JUSTICE": 1
+   },
+   "14": {
+    "JUSTICE": 1,
+    "HARM": 1,
+    "CARE": 1
+   },
+   "15": {
+    "CARE": 11,
+    "HARM": 3,
+    "JUSTICE": 1
+   },
+   "16": {
+    "CARE": 9,
+    "JUSTICE": 2,
+    "HARM": 7
+   },
+   "17": {},
+   "18": {
+    "HARM": 2,
+    "JUSTICE": 2
+   },
+   "19": {
+    "JUSTICE": 3,
+    "CARE": 1
+   },
+   "20": {
+    "JUSTICE": 9,
+    "CARE": 1
+   },
+   "21": {
+    "CARE": 2,
+    "JUSTICE": 1,
+    "HARM": 2
+   },
+   "22": {
+    "HARM": 3,
+    "JUSTICE": 2,
+    "CARE": 2
+   },
+   "23": {
+    "CARE": 5,
+    "JUSTICE": 6,
+    "HARM": 5
+   },
+   "24": {
+    "REFORM": 1
+   },
+   "25": {
+    "CARE": 1,
+    "HARM": 3,
+    "JUSTICE": 2
+   },
+   "26": {
+    "CARE": 5,
+    "HARM": 4,
+    "REFORM": 1
+   },
+   "27": {
+    "JUSTICE": 5,
+    "CARE": 6,
+    "HARM": 2
+   },
+   "28": {
+    "JUSTICE": 3,
+    "CARE": 3,
+    "REFORM": 3
+   },
+   "29": {
+    "JUSTICE": 1
+   },
+   "30": {
+    "CARE": 3,
+    "REFORM": 1
+   }
+  },
+  "per_canto_initiations": {
+   "1": {},
+   "2": {
+    "kovalan_mother": 1,
+    "kannaki": 1
+   },
+   "3": {
+    "agastya": 1,
+    "chola_king": 1,
+    "kovalan": 1
+   },
+   "4": {},
+   "5": {
+    "karikalan": 1,
+    "kanaka": 1,
+    "vijaya": 1,
+    "velliday_manram": 1,
+    "ilanci_manram": 1
+   },
+   "6": {
+    "musukundan": 1,
+    "agastya": 1
+   },
+   "7": {
+    "madhavi": 1
+   },
+   "8": {
+    "vasantamalai": 1
+   },
+   "9": {
+    "sattan_deity": 2,
+    "malati": 1,
+    "devanti": 1,
+    "kovalan": 1,
+    "kannaki": 1
+   },
+   "10": {
+    "kavunti": 3,
+    "parattai": 1,
+    "parattai_companion": 1
+   },
+   "11": {
+    "vanacarini": 5,
+    "pandiyan": 1,
+    "kovalan": 1
+   },
+   "12": {
+    "eyinar": 2
+   },
+   "13": {
+    "kovalan": 5,
+    "kosikan": 2,
+    "pandiyan": 1
+   },
+   "14": {
+    "kovalan": 1,
+    "nala": 1,
+    "kavunti": 1
+   },
+   "15": {
+    "kovalan": 5,
+    "sayalan_wife": 3,
+    "manimekala_deity": 1,
+    "mad_elephant": 1,
+    "brahmin_husband": 1
+   },
+   "16": {
+    "porkollan": 6,
+    "kannaki": 4,
+    "madari": 3,
+    "aycciyar": 1,
+    "kovalan": 1
+   },
+   "17": {},
+   "18": {
+    "madurai_citizens": 1,
+    "kavalar": 1,
+    "kannaki": 1,
+    "suryan": 1
+   },
+   "19": {
+    "kannaki": 2,
+    "madurai_citizens": 1,
+    "kovalan": 1
+   },
+   "20": {
+    "kannaki": 5,
+    "pandiyan": 3,
+    "sibi": 1,
+    "manuneethi_cholan": 1
+   },
+   "21": {
+    "kannaki": 3,
+    "chaste_wife_puhar": 1,
+    "agni": 1
+   },
+   "22": {
+    "agni": 2,
+    "madurai_women": 2,
+    "city_deities": 1,
+    "pandiyan": 1,
+    "four_bhutas": 1
+   },
+   "23": {
+    "pandya_ancestor": 5,
+    "royal_servants": 3,
+    "madurapati": 2,
+    "kovalan": 2,
+    "neeli": 2
+   },
+   "24": {
+    "kuravar": 1
+   },
+   "25": {
+    "kannaki": 2,
+    "chenguttuvan": 2,
+    "kuravar": 1,
+    "kavalar": 1
+   },
+   "26": {
+    "chenguttuvan": 7,
+    "nurruvar_kannar": 1,
+    "envoys": 1,
+    "kanaka": 1,
+    "vijaya": 1
+   },
+   "27": {
+    "chenguttuvan": 6,
+    "madari": 2,
+    "vetrivel_celiyan": 2,
+    "masattuvan": 1,
+    "manaykan": 1
+   },
+   "28": {
+    "chenguttuvan": 6,
+    "chola_king": 1,
+    "vetrivel_celiyan": 1,
+    "madalan": 1
+   },
+   "29": {
+    "kannaki": 1
+   },
+   "30": {
+    "sattan_deity": 1,
+    "kovalan": 1,
+    "chenguttuvan": 1,
+    "kannaki": 1
+   }
+  },
+  "cumulative_initiation_share": {
+   "1": {
+    "kannaki": 0,
+    "kovalan": 0,
+    "madhavi": 0,
+    "pandiyan": 0,
+    "chenguttuvan": 0,
+    "kavunti": 0,
+    "madari": 0,
+    "manimekala_deity": 0
+   },
+   "2": {
+    "kannaki": 0.5,
+    "kovalan": 0.0,
+    "madhavi": 0.0,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "3": {
+    "kannaki": 0.2,
+    "kovalan": 0.2,
+    "madhavi": 0.0,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "4": {
+    "kannaki": 0.2,
+    "kovalan": 0.2,
+    "madhavi": 0.0,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "5": {
+    "kannaki": 0.071,
+    "kovalan": 0.071,
+    "madhavi": 0.0,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "6": {
+    "kannaki": 0.062,
+    "kovalan": 0.062,
+    "madhavi": 0.0,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "7": {
+    "kannaki": 0.059,
+    "kovalan": 0.059,
+    "madhavi": 0.059,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "8": {
+    "kannaki": 0.056,
+    "kovalan": 0.056,
+    "madhavi": 0.056,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "9": {
+    "kannaki": 0.083,
+    "kovalan": 0.083,
+    "madhavi": 0.042,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.0,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "10": {
+    "kannaki": 0.069,
+    "kovalan": 0.069,
+    "madhavi": 0.034,
+    "pandiyan": 0.0,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.103,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "11": {
+    "kannaki": 0.056,
+    "kovalan": 0.083,
+    "madhavi": 0.028,
+    "pandiyan": 0.028,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.083,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "12": {
+    "kannaki": 0.053,
+    "kovalan": 0.079,
+    "madhavi": 0.026,
+    "pandiyan": 0.026,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.079,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "13": {
+    "kannaki": 0.043,
+    "kovalan": 0.174,
+    "madhavi": 0.022,
+    "pandiyan": 0.043,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.065,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "14": {
+    "kannaki": 0.041,
+    "kovalan": 0.184,
+    "madhavi": 0.02,
+    "pandiyan": 0.041,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.082,
+    "madari": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "15": {
+    "kannaki": 0.031,
+    "kovalan": 0.219,
+    "madhavi": 0.016,
+    "pandiyan": 0.031,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.078,
+    "madari": 0.016,
+    "manimekala_deity": 0.016
+   },
+   "16": {
+    "kannaki": 0.073,
+    "kovalan": 0.183,
+    "madhavi": 0.012,
+    "pandiyan": 0.037,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.061,
+    "madari": 0.049,
+    "manimekala_deity": 0.012
+   },
+   "17": {
+    "kannaki": 0.073,
+    "kovalan": 0.183,
+    "madhavi": 0.012,
+    "pandiyan": 0.037,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.061,
+    "madari": 0.049,
+    "manimekala_deity": 0.012
+   },
+   "18": {
+    "kannaki": 0.081,
+    "kovalan": 0.174,
+    "madhavi": 0.012,
+    "pandiyan": 0.035,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.058,
+    "madari": 0.047,
+    "manimekala_deity": 0.012
+   },
+   "19": {
+    "kannaki": 0.1,
+    "kovalan": 0.178,
+    "madhavi": 0.011,
+    "pandiyan": 0.033,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.056,
+    "madari": 0.044,
+    "manimekala_deity": 0.011
+   },
+   "20": {
+    "kannaki": 0.14,
+    "kovalan": 0.16,
+    "madhavi": 0.01,
+    "pandiyan": 0.06,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.05,
+    "madari": 0.04,
+    "manimekala_deity": 0.01
+   },
+   "21": {
+    "kannaki": 0.162,
+    "kovalan": 0.152,
+    "madhavi": 0.01,
+    "pandiyan": 0.057,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.048,
+    "madari": 0.038,
+    "manimekala_deity": 0.01
+   },
+   "22": {
+    "kannaki": 0.152,
+    "kovalan": 0.143,
+    "madhavi": 0.009,
+    "pandiyan": 0.062,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.045,
+    "madari": 0.036,
+    "manimekala_deity": 0.009
+   },
+   "23": {
+    "kannaki": 0.133,
+    "kovalan": 0.141,
+    "madhavi": 0.008,
+    "pandiyan": 0.055,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.039,
+    "madari": 0.031,
+    "manimekala_deity": 0.008
+   },
+   "24": {
+    "kannaki": 0.132,
+    "kovalan": 0.14,
+    "madhavi": 0.008,
+    "pandiyan": 0.054,
+    "chenguttuvan": 0.0,
+    "kavunti": 0.039,
+    "madari": 0.031,
+    "manimekala_deity": 0.008
+   },
+   "25": {
+    "kannaki": 0.141,
+    "kovalan": 0.133,
+    "madhavi": 0.007,
+    "pandiyan": 0.052,
+    "chenguttuvan": 0.015,
+    "kavunti": 0.037,
+    "madari": 0.03,
+    "manimekala_deity": 0.007
+   },
+   "26": {
+    "kannaki": 0.13,
+    "kovalan": 0.123,
+    "madhavi": 0.007,
+    "pandiyan": 0.048,
+    "chenguttuvan": 0.062,
+    "kavunti": 0.034,
+    "madari": 0.027,
+    "manimekala_deity": 0.007
+   },
+   "27": {
+    "kannaki": 0.119,
+    "kovalan": 0.113,
+    "madhavi": 0.013,
+    "pandiyan": 0.044,
+    "chenguttuvan": 0.094,
+    "kavunti": 0.031,
+    "madari": 0.038,
+    "manimekala_deity": 0.006
+   },
+   "28": {
+    "kannaki": 0.113,
+    "kovalan": 0.107,
+    "madhavi": 0.012,
+    "pandiyan": 0.042,
+    "chenguttuvan": 0.125,
+    "kavunti": 0.03,
+    "madari": 0.036,
+    "manimekala_deity": 0.006
+   },
+   "29": {
+    "kannaki": 0.118,
+    "kovalan": 0.107,
+    "madhavi": 0.012,
+    "pandiyan": 0.041,
+    "chenguttuvan": 0.124,
+    "kavunti": 0.03,
+    "madari": 0.036,
+    "manimekala_deity": 0.006
+   },
+   "30": {
+    "kannaki": 0.121,
+    "kovalan": 0.11,
+    "madhavi": 0.012,
+    "pandiyan": 0.04,
+    "chenguttuvan": 0.127,
+    "kavunti": 0.029,
+    "madari": 0.035,
+    "manimekala_deity": 0.006
+   }
+  },
+  "cumulative_n": {
+   "1": 0,
+   "2": 2,
+   "3": 5,
+   "4": 5,
+   "5": 14,
+   "6": 16,
+   "7": 17,
+   "8": 18,
+   "9": 24,
+   "10": 29,
+   "11": 36,
+   "12": 38,
+   "13": 46,
+   "14": 49,
+   "15": 64,
+   "16": 82,
+   "17": 82,
+   "18": 86,
+   "19": 90,
+   "20": 100,
+   "21": 105,
+   "22": 112,
+   "23": 128,
+   "24": 129,
+   "25": 135,
+   "26": 146,
+   "27": 159,
+   "28": 168,
+   "29": 169,
+   "30": 173
+  },
+  "quarters": [
+   {
+    "cantos": "1-8",
+    "n_events": 17,
+    "n_pairs": 18,
+    "top_initiators": [
+     [
+      "agastya",
+      2
+     ],
+     [
+      "chola_king",
+      2
+     ],
+     [
+      "kovalan_mother",
+      1
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.588,
+     "HARM": 0.235,
+     "JUSTICE": 0.176,
+     "REFORM": 0.0
+    }
+   },
+   {
+    "cantos": "9-15",
+    "n_events": 45,
+    "n_pairs": 40,
+    "top_initiators": [
+     [
+      "kovalan",
+      13
+     ],
+     [
+      "kavunti",
+      5
+     ],
+     [
+      "vanacarini",
+      5
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.6,
+     "HARM": 0.289,
+     "JUSTICE": 0.111,
+     "REFORM": 0.0
+    },
+    "jaccard_pairs_vs_previous": 0.018,
+    "node_turnover_vs_previous": 0.891
+   },
+   {
+    "cantos": "16-23",
+    "n_events": 64,
+    "n_pairs": 39,
+    "top_initiators": [
+     [
+      "kannaki",
+      15
+     ],
+     [
+      "porkollan",
+      6
+     ],
+     [
+      "pandiyan",
+      5
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.312,
+     "HARM": 0.297,
+     "JUSTICE": 0.391,
+     "REFORM": 0.0
+    },
+    "jaccard_pairs_vs_previous": 0.053,
+    "node_turnover_vs_previous": 0.914
+   },
+   {
+    "cantos": "24-30",
+    "n_events": 44,
+    "n_pairs": 37,
+    "top_initiators": [
+     [
+      "chenguttuvan",
+      22
+     ],
+     [
+      "kannaki",
+      4
+     ],
+     [
+      "vetrivel_celiyan",
+      3
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.409,
+     "HARM": 0.205,
+     "JUSTICE": 0.25,
+     "REFORM": 0.136
+    },
+    "jaccard_pairs_vs_previous": 0.041,
+    "node_turnover_vs_previous": 0.899
+   }
+  ]
+ },
+ "manimekalai": {
+  "per_canto": {
+   "1": {},
+   "2": {
+    "HARM": 1,
+    "CARE": 1
+   },
+   "3": {
+    "CARE": 2,
+    "HARM": 2
+   },
+   "4": {
+    "CARE": 2
+   },
+   "5": {
+    "CARE": 5,
+    "HARM": 3
+   },
+   "6": {
+    "CARE": 2,
+    "JUSTICE": 1
+   },
+   "7": {
+    "CARE": 1
+   },
+   "8": {
+    "HARM": 1
+   },
+   "9": {
+    "CARE": 1,
+    "HARM": 1
+   },
+   "10": {
+    "CARE": 4
+   },
+   "11": {
+    "CARE": 3
+   },
+   "12": {
+    "CARE": 1
+   },
+   "13": {
+    "HARM": 7,
+    "CARE": 5
+   },
+   "14": {
+    "CARE": 2,
+    "HARM": 1
+   },
+   "15": {
+    "CARE": 2,
+    "HARM": 1
+   },
+   "16": {
+    "HARM": 3,
+    "CARE": 4,
+    "REFORM": 1
+   },
+   "17": {
+    "CARE": 5,
+    "HARM": 2
+   },
+   "18": {
+    "CARE": 3
+   },
+   "19": {
+    "CARE": 4,
+    "REFORM": 2
+   },
+   "20": {
+    "REFORM": 1,
+    "HARM": 2,
+    "CARE": 1,
+    "JUSTICE": 1
+   },
+   "21": {
+    "CARE": 2,
+    "HARM": 1
+   },
+   "22": {
+    "CARE": 3,
+    "JUSTICE": 6,
+    "HARM": 3
+   },
+   "23": {
+    "CARE": 6,
+    "HARM": 4,
+    "JUSTICE": 4
+   },
+   "24": {
+    "CARE": 2
+   },
+   "25": {
+    "CARE": 4,
+    "JUSTICE": 1,
+    "HARM": 4
+   },
+   "26": {
+    "HARM": 6,
+    "JUSTICE": 3
+   },
+   "27": {
+    "JUSTICE": 2
+   },
+   "28": {
+    "JUSTICE": 1,
+    "CARE": 5,
+    "REFORM": 4
+   },
+   "29": {
+    "HARM": 1,
+    "CARE": 1,
+    "JUSTICE": 1
+   },
+   "30": {
+    "REFORM": 1
+   }
+  },
+  "per_canto_initiations": {
+   "1": {},
+   "2": {
+    "kannaki": 1,
+    "madhavi": 1
+   },
+   "3": {
+    "marutavegan": 2,
+    "madhavi": 1,
+    "sutamati": 1
+   },
+   "4": {
+    "udayakumaran": 1,
+    "sutamati": 1
+   },
+   "5": {
+    "sangadharman": 3,
+    "kausikan": 2,
+    "cow": 1,
+    "jain_monks": 1,
+    "udayakumaran": 1
+   },
+   "6": {
+    "manimekala_deity": 1,
+    "gotami": 1,
+    "champapati": 1
+   },
+   "7": {
+    "manimekala_deity": 1
+   },
+   "8": {
+    "naga_kings": 1
+   },
+   "9": {
+    "attipati": 1
+   },
+   "10": {
+    "manimekala_deity": 3,
+    "manimekalai": 1
+   },
+   "11": {
+    "manimekalai": 2,
+    "indra": 1
+   },
+   "12": {
+    "aravana_adigal": 1
+   },
+   "13": {
+    "vedic_brahmins": 4,
+    "cow": 2,
+    "ilambuti": 2,
+    "aputtiran": 2,
+    "sali": 1
+   },
+   "14": {
+    "chinta_devi": 1,
+    "aputtiran": 1,
+    "sailors": 1
+   },
+   "15": {
+    "cow": 1,
+    "savaka_king": 1,
+    "viruchika_sage": 1
+   },
+   "16": {
+    "naga_chief": 3,
+    "satuvan": 2,
+    "courtesan": 1,
+    "naga_people": 1,
+    "atirai": 1
+   },
+   "17": {
+    "manimekalai": 4,
+    "kayacandikai": 1,
+    "viruchika_sage": 1,
+    "kanchanan": 1
+   },
+   "18": {
+    "manimekalai": 2,
+    "manimekala_deity": 1
+   },
+   "19": {
+    "manimekalai": 3,
+    "mavankilli": 2,
+    "chitra_deity": 1
+   },
+   "20": {
+    "kantirpavai": 2,
+    "mavankilli": 1,
+    "kanchanan": 1,
+    "vindha_kadigai": 1
+   },
+   "21": {
+    "manimekalai": 2,
+    "udayakumaran": 1
+   },
+   "22": {
+    "kakantan": 2,
+    "mavankilli": 2,
+    "chakravala_monks": 1,
+    "kantan": 1,
+    "maruti": 1
+   },
+   "23": {
+    "rajamadevi": 5,
+    "manimekalai": 5,
+    "vasantavai": 2,
+    "mavankilli": 1
+   },
+   "24": {
+    "rajamadevi": 1,
+    "manimekalai": 1
+   },
+   "25": {
+    "aputtiran": 2,
+    "manimekala_deity": 2,
+    "janamitran": 1,
+    "chinta_devi": 1,
+    "pilivalai": 1
+   },
+   "26": {
+    "kannaki": 3,
+    "kovalan": 2,
+    "chenguttuvan": 2,
+    "madurapati": 1,
+    "sangaman_wife": 1
+   },
+   "27": {
+    "bhuta_vadi": 1,
+    "manimekalai": 1
+   },
+   "28": {
+    "manimekalai": 5,
+    "kovalan_ancestor": 2,
+    "ilankilli": 2,
+    "chera_king": 1
+   },
+   "29": {
+    "mavankilli": 1,
+    "manimekala_deity": 1,
+    "manimekalai": 1
+   },
+   "30": {
+    "manimekalai": 1
+   }
+  },
+  "cumulative_initiation_share": {
+   "1": {
+    "kannaki": 0,
+    "kovalan": 0,
+    "madhavi": 0,
+    "chenguttuvan": 0,
+    "manimekalai": 0,
+    "udayakumaran": 0,
+    "sutamati": 0,
+    "aravana_adigal": 0,
+    "rajamadevi": 0,
+    "aputtiran": 0,
+    "mavankilli": 0,
+    "manimekala_deity": 0
+   },
+   "2": {
+    "kannaki": 0.5,
+    "kovalan": 0.0,
+    "madhavi": 0.5,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.0,
+    "sutamati": 0.0,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "3": {
+    "kannaki": 0.167,
+    "kovalan": 0.0,
+    "madhavi": 0.333,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.0,
+    "sutamati": 0.167,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "4": {
+    "kannaki": 0.125,
+    "kovalan": 0.0,
+    "madhavi": 0.25,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.125,
+    "sutamati": 0.25,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "5": {
+    "kannaki": 0.062,
+    "kovalan": 0.0,
+    "madhavi": 0.125,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.125,
+    "sutamati": 0.125,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.0
+   },
+   "6": {
+    "kannaki": 0.053,
+    "kovalan": 0.0,
+    "madhavi": 0.105,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.105,
+    "sutamati": 0.105,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.053
+   },
+   "7": {
+    "kannaki": 0.05,
+    "kovalan": 0.0,
+    "madhavi": 0.1,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.1,
+    "sutamati": 0.1,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.1
+   },
+   "8": {
+    "kannaki": 0.048,
+    "kovalan": 0.0,
+    "madhavi": 0.095,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.095,
+    "sutamati": 0.095,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.095
+   },
+   "9": {
+    "kannaki": 0.045,
+    "kovalan": 0.0,
+    "madhavi": 0.091,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.0,
+    "udayakumaran": 0.091,
+    "sutamati": 0.091,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.091
+   },
+   "10": {
+    "kannaki": 0.038,
+    "kovalan": 0.0,
+    "madhavi": 0.077,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.038,
+    "udayakumaran": 0.077,
+    "sutamati": 0.077,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.192
+   },
+   "11": {
+    "kannaki": 0.034,
+    "kovalan": 0.0,
+    "madhavi": 0.069,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.103,
+    "udayakumaran": 0.069,
+    "sutamati": 0.069,
+    "aravana_adigal": 0.0,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.172
+   },
+   "12": {
+    "kannaki": 0.033,
+    "kovalan": 0.0,
+    "madhavi": 0.067,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.1,
+    "udayakumaran": 0.067,
+    "sutamati": 0.067,
+    "aravana_adigal": 0.033,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.0,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.167
+   },
+   "13": {
+    "kannaki": 0.024,
+    "kovalan": 0.0,
+    "madhavi": 0.048,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.071,
+    "udayakumaran": 0.048,
+    "sutamati": 0.048,
+    "aravana_adigal": 0.024,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.048,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.119
+   },
+   "14": {
+    "kannaki": 0.022,
+    "kovalan": 0.0,
+    "madhavi": 0.044,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.067,
+    "udayakumaran": 0.044,
+    "sutamati": 0.044,
+    "aravana_adigal": 0.022,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.067,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.111
+   },
+   "15": {
+    "kannaki": 0.021,
+    "kovalan": 0.0,
+    "madhavi": 0.042,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.062,
+    "udayakumaran": 0.042,
+    "sutamati": 0.042,
+    "aravana_adigal": 0.021,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.062,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.104
+   },
+   "16": {
+    "kannaki": 0.018,
+    "kovalan": 0.0,
+    "madhavi": 0.036,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.054,
+    "udayakumaran": 0.036,
+    "sutamati": 0.036,
+    "aravana_adigal": 0.018,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.054,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.089
+   },
+   "17": {
+    "kannaki": 0.016,
+    "kovalan": 0.0,
+    "madhavi": 0.032,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.111,
+    "udayakumaran": 0.032,
+    "sutamati": 0.032,
+    "aravana_adigal": 0.016,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.048,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.079
+   },
+   "18": {
+    "kannaki": 0.015,
+    "kovalan": 0.0,
+    "madhavi": 0.03,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.136,
+    "udayakumaran": 0.03,
+    "sutamati": 0.03,
+    "aravana_adigal": 0.015,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.045,
+    "mavankilli": 0.0,
+    "manimekala_deity": 0.091
+   },
+   "19": {
+    "kannaki": 0.014,
+    "kovalan": 0.0,
+    "madhavi": 0.028,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.167,
+    "udayakumaran": 0.028,
+    "sutamati": 0.028,
+    "aravana_adigal": 0.014,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.042,
+    "mavankilli": 0.028,
+    "manimekala_deity": 0.083
+   },
+   "20": {
+    "kannaki": 0.013,
+    "kovalan": 0.0,
+    "madhavi": 0.026,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.156,
+    "udayakumaran": 0.026,
+    "sutamati": 0.026,
+    "aravana_adigal": 0.013,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.039,
+    "mavankilli": 0.039,
+    "manimekala_deity": 0.078
+   },
+   "21": {
+    "kannaki": 0.013,
+    "kovalan": 0.0,
+    "madhavi": 0.025,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.175,
+    "udayakumaran": 0.037,
+    "sutamati": 0.025,
+    "aravana_adigal": 0.013,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.037,
+    "mavankilli": 0.037,
+    "manimekala_deity": 0.075
+   },
+   "22": {
+    "kannaki": 0.011,
+    "kovalan": 0.0,
+    "madhavi": 0.022,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.154,
+    "udayakumaran": 0.033,
+    "sutamati": 0.022,
+    "aravana_adigal": 0.011,
+    "rajamadevi": 0.0,
+    "aputtiran": 0.033,
+    "mavankilli": 0.055,
+    "manimekala_deity": 0.066
+   },
+   "23": {
+    "kannaki": 0.01,
+    "kovalan": 0.0,
+    "madhavi": 0.019,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.183,
+    "udayakumaran": 0.029,
+    "sutamati": 0.019,
+    "aravana_adigal": 0.01,
+    "rajamadevi": 0.048,
+    "aputtiran": 0.029,
+    "mavankilli": 0.058,
+    "manimekala_deity": 0.058
+   },
+   "24": {
+    "kannaki": 0.009,
+    "kovalan": 0.0,
+    "madhavi": 0.019,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.189,
+    "udayakumaran": 0.028,
+    "sutamati": 0.019,
+    "aravana_adigal": 0.009,
+    "rajamadevi": 0.057,
+    "aputtiran": 0.028,
+    "mavankilli": 0.057,
+    "manimekala_deity": 0.057
+   },
+   "25": {
+    "kannaki": 0.009,
+    "kovalan": 0.0,
+    "madhavi": 0.017,
+    "chenguttuvan": 0.0,
+    "manimekalai": 0.183,
+    "udayakumaran": 0.026,
+    "sutamati": 0.017,
+    "aravana_adigal": 0.009,
+    "rajamadevi": 0.052,
+    "aputtiran": 0.043,
+    "mavankilli": 0.061,
+    "manimekala_deity": 0.07
+   },
+   "26": {
+    "kannaki": 0.032,
+    "kovalan": 0.016,
+    "madhavi": 0.016,
+    "chenguttuvan": 0.016,
+    "manimekalai": 0.169,
+    "udayakumaran": 0.024,
+    "sutamati": 0.016,
+    "aravana_adigal": 0.008,
+    "rajamadevi": 0.048,
+    "aputtiran": 0.04,
+    "mavankilli": 0.056,
+    "manimekala_deity": 0.065
+   },
+   "27": {
+    "kannaki": 0.032,
+    "kovalan": 0.016,
+    "madhavi": 0.016,
+    "chenguttuvan": 0.016,
+    "manimekalai": 0.175,
+    "udayakumaran": 0.024,
+    "sutamati": 0.016,
+    "aravana_adigal": 0.008,
+    "rajamadevi": 0.048,
+    "aputtiran": 0.04,
+    "mavankilli": 0.056,
+    "manimekala_deity": 0.063
+   },
+   "28": {
+    "kannaki": 0.029,
+    "kovalan": 0.015,
+    "madhavi": 0.015,
+    "chenguttuvan": 0.015,
+    "manimekalai": 0.199,
+    "udayakumaran": 0.022,
+    "sutamati": 0.015,
+    "aravana_adigal": 0.007,
+    "rajamadevi": 0.044,
+    "aputtiran": 0.037,
+    "mavankilli": 0.051,
+    "manimekala_deity": 0.059
+   },
+   "29": {
+    "kannaki": 0.029,
+    "kovalan": 0.014,
+    "madhavi": 0.014,
+    "chenguttuvan": 0.014,
+    "manimekalai": 0.201,
+    "udayakumaran": 0.022,
+    "sutamati": 0.014,
+    "aravana_adigal": 0.007,
+    "rajamadevi": 0.043,
+    "aputtiran": 0.036,
+    "mavankilli": 0.058,
+    "manimekala_deity": 0.065
+   },
+   "30": {
+    "kannaki": 0.029,
+    "kovalan": 0.014,
+    "madhavi": 0.014,
+    "chenguttuvan": 0.014,
+    "manimekalai": 0.207,
+    "udayakumaran": 0.021,
+    "sutamati": 0.014,
+    "aravana_adigal": 0.007,
+    "rajamadevi": 0.043,
+    "aputtiran": 0.036,
+    "mavankilli": 0.057,
+    "manimekala_deity": 0.064
+   }
+  },
+  "cumulative_n": {
+   "1": 0,
+   "2": 2,
+   "3": 6,
+   "4": 8,
+   "5": 16,
+   "6": 19,
+   "7": 20,
+   "8": 21,
+   "9": 22,
+   "10": 26,
+   "11": 29,
+   "12": 30,
+   "13": 42,
+   "14": 45,
+   "15": 48,
+   "16": 56,
+   "17": 63,
+   "18": 66,
+   "19": 72,
+   "20": 77,
+   "21": 80,
+   "22": 91,
+   "23": 104,
+   "24": 106,
+   "25": 115,
+   "26": 124,
+   "27": 126,
+   "28": 136,
+   "29": 139,
+   "30": 140
+  },
+  "quarters": [
+   {
+    "cantos": "1-8",
+    "n_events": 21,
+    "n_pairs": 16,
+    "top_initiators": [
+     [
+      "sangadharman",
+      3
+     ],
+     [
+      "madhavi",
+      2
+     ],
+     [
+      "marutavegan",
+      2
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.619,
+     "HARM": 0.333,
+     "JUSTICE": 0.048,
+     "REFORM": 0.0
+    }
+   },
+   {
+    "cantos": "9-15",
+    "n_events": 28,
+    "n_pairs": 23,
+    "top_initiators": [
+     [
+      "vedic_brahmins",
+      4
+     ],
+     [
+      "manimekalai",
+      3
+     ],
+     [
+      "manimekala_deity",
+      3
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.643,
+     "HARM": 0.357,
+     "JUSTICE": 0.0,
+     "REFORM": 0.0
+    },
+    "jaccard_pairs_vs_previous": 0.026,
+    "node_turnover_vs_previous": 0.897
+   },
+   {
+    "cantos": "16-23",
+    "n_events": 58,
+    "n_pairs": 48,
+    "top_initiators": [
+     [
+      "manimekalai",
+      16
+     ],
+     [
+      "mavankilli",
+      6
+     ],
+     [
+      "rajamadevi",
+      5
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.483,
+     "HARM": 0.259,
+     "JUSTICE": 0.19,
+     "REFORM": 0.069
+    },
+    "jaccard_pairs_vs_previous": 0.029,
+    "node_turnover_vs_previous": 0.902
+   },
+   {
+    "cantos": "24-30",
+    "n_events": 36,
+    "n_pairs": 35,
+    "top_initiators": [
+     [
+      "manimekalai",
+      10
+     ],
+     [
+      "manimekala_deity",
+      3
+     ],
+     [
+      "kannaki",
+      3
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.333,
+     "HARM": 0.306,
+     "JUSTICE": 0.222,
+     "REFORM": 0.139
+    },
+    "jaccard_pairs_vs_previous": 0.051,
+    "node_turnover_vs_previous": 0.886
+   }
+  ]
+ },
+ "sensitivity_without_embedded_past": {
+  "silappatikaram": [
+   {
+    "cantos": "1-8",
+    "n_events": 12,
+    "n_pairs": 13,
+    "top_initiators": [
+     [
+      "chola_king",
+      2
+     ],
+     [
+      "kovalan_mother",
+      1
+     ],
+     [
+      "kannaki",
+      1
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.667,
+     "HARM": 0.083,
+     "JUSTICE": 0.25,
+     "REFORM": 0.0
+    }
+   },
+   {
+    "cantos": "9-15",
+    "n_events": 36,
+    "n_pairs": 33,
+    "top_initiators": [
+     [
+      "kovalan",
+      13
+     ],
+     [
+      "kavunti",
+      5
+     ],
+     [
+      "vanacarini",
+      5
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.556,
+     "HARM": 0.306,
+     "JUSTICE": 0.139,
+     "REFORM": 0.0
+    },
+    "jaccard_pairs_vs_previous": 0.022,
+    "node_turnover_vs_previous": 0.868
+   },
+   {
+    "cantos": "16-23",
+    "n_events": 47,
+    "n_pairs": 26,
+    "top_initiators": [
+     [
+      "kannaki",
+      15
+     ],
+     [
+      "porkollan",
+      6
+     ],
+     [
+      "pandiyan",
+      5
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.298,
+     "HARM": 0.298,
+     "JUSTICE": 0.404,
+     "REFORM": 0.0
+    },
+    "jaccard_pairs_vs_previous": 0.073,
+    "node_turnover_vs_previous": 0.86
+   },
+   {
+    "cantos": "24-30",
+    "n_events": 40,
+    "n_pairs": 31,
+    "top_initiators": [
+     [
+      "chenguttuvan",
+      20
+     ],
+     [
+      "kannaki",
+      4
+     ],
+     [
+      "vetrivel_celiyan",
+      3
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.4,
+     "HARM": 0.175,
+     "JUSTICE": 0.275,
+     "REFORM": 0.15
+    },
+    "jaccard_pairs_vs_previous": 0.056,
+    "node_turnover_vs_previous": 0.87
+   }
+  ],
+  "manimekalai": [
+   {
+    "cantos": "1-8",
+    "n_events": 18,
+    "n_pairs": 14,
+    "top_initiators": [
+     [
+      "sangadharman",
+      3
+     ],
+     [
+      "madhavi",
+      2
+     ],
+     [
+      "marutavegan",
+      2
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.667,
+     "HARM": 0.333,
+     "JUSTICE": 0.0,
+     "REFORM": 0.0
+    }
+   },
+   {
+    "cantos": "9-15",
+    "n_events": 4,
+    "n_pairs": 3,
+    "top_initiators": [
+     [
+      "manimekala_deity",
+      3
+     ],
+     [
+      "manimekalai",
+      1
+     ]
+    ],
+    "category_shares": {
+     "CARE": 1.0,
+     "HARM": 0.0,
+     "JUSTICE": 0.0,
+     "REFORM": 0.0
+    },
+    "jaccard_pairs_vs_previous": 0.062,
+    "node_turnover_vs_previous": 0.8
+   },
+   {
+    "cantos": "16-23",
+    "n_events": 37,
+    "n_pairs": 28,
+    "top_initiators": [
+     [
+      "manimekalai",
+      15
+     ],
+     [
+      "mavankilli",
+      6
+     ],
+     [
+      "rajamadevi",
+      5
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.568,
+     "HARM": 0.216,
+     "JUSTICE": 0.135,
+     "REFORM": 0.081
+    },
+    "jaccard_pairs_vs_previous": 0.033,
+    "node_turnover_vs_previous": 0.909
+   },
+   {
+    "cantos": "24-30",
+    "n_events": 17,
+    "n_pairs": 17,
+    "top_initiators": [
+     [
+      "manimekalai",
+      10
+     ],
+     [
+      "rajamadevi",
+      1
+     ],
+     [
+      "aputtiran",
+      1
+     ]
+    ],
+    "category_shares": {
+     "CARE": 0.412,
+     "HARM": 0.0,
+     "JUSTICE": 0.412,
+     "REFORM": 0.176
+    },
+    "jaccard_pairs_vs_previous": 0.098,
+    "node_turnover_vs_previous": 0.882
+   }
+  ]
+ }
+}

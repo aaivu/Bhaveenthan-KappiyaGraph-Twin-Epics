@@ -1,0 +1,122 @@
+{
+ "n_events_with_initiator": 1132,
+ "accuracy": {
+  "B0": 0.171,
+  "B1": 0.188,
+  "R1": 0.188,
+  "R2": 0.194,
+  "R3": 0.188,
+  "R4": 0.191
+ },
+ "accuracy_explicit_vs_implicit": {
+  "B0": {
+   "explicit": {
+    "acc": 0.271,
+    "n": 199
+   },
+   "implicit": {
+    "acc": 0.15,
+    "n": 933
+   }
+  },
+  "B1": {
+   "explicit": {
+    "acc": 0.724,
+    "n": 199
+   },
+   "implicit": {
+    "acc": 0.074,
+    "n": 933
+   }
+  },
+  "R1": {
+   "explicit": {
+    "acc": 0.729,
+    "n": 199
+   },
+   "implicit": {
+    "acc": 0.073,
+    "n": 933
+   }
+  },
+  "R2": {
+   "explicit": {
+    "acc": 0.663,
+    "n": 199
+   },
+   "implicit": {
+    "acc": 0.094,
+    "n": 933
+   }
+  },
+  "R3": {
+   "explicit": {
+    "acc": 0.623,
+    "n": 199
+   },
+   "implicit": {
+    "acc": 0.095,
+    "n": 933
+   }
+  },
+  "R4": {
+   "explicit": {
+    "acc": 0.613,
+    "n": 199
+   },
+   "implicit": {
+    "acc": 0.101,
+    "n": 933
+   }
+  }
+ },
+ "accuracy_by_status_R4": {
+  "NARRATED_EVENT": {
+   "acc": 0.244,
+   "n": 299
+  },
+  "SPEECH_ACT": {
+   "acc": 0.177,
+   "n": 351
+  },
+  "REPORTED_EVENT": {
+   "acc": 0.117,
+   "n": 111
+  },
+  "EMBEDDED_PAST": {
+   "acc": 0.188,
+   "n": 218
+  },
+  "PROPHECY": {
+   "acc": 0.116,
+   "n": 43
+  },
+  "BELIEF": {
+   "acc": 0.174,
+   "n": 23
+  },
+  "DOCTRINAL": {
+   "acc": 0.258,
+   "n": 66
+  },
+  "HYPOTHETICAL": {
+   "acc": 0.056,
+   "n": 18
+  },
+  "METAPHORICAL": {
+   "acc": 0.0,
+   "n": 3
+  }
+ },
+ "oracle_gold_in_candidate_pool": 0.541,
+ "png_distribution": {
+  "null": 693,
+  "m": 114,
+  "n": 107,
+  "f": 78,
+  "pl": 76,
+  "2": 64
+ },
+ "gold": "data/processed/events_curated.jsonl initiators (silver)",
+ "window_lines": 150
+}

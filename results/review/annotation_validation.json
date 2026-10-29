@@ -1,0 +1,42 @@
+{
+ "n_events": 1180,
+ "by_epic": {
+  "silappatikaram": 577,
+  "manimekalai": 603
+ },
+ "by_status": {
+  "NARRATED_EVENT": 302,
+  "SPEECH_ACT": 352,
+  "REPORTED_EVENT": 112,
+  "EMBEDDED_PAST": 224,
+  "PROPHECY": 55,
+  "DOCTRINAL": 89,
+  "BELIEF": 23,
+  "HYPOTHETICAL": 18,
+  "METAPHORICAL": 5
+ },
+ "by_valence": {
+  "NONE": 793,
+  "HARM": 120,
+  "JUSTICE": 77,
+  "CARE": 173,
+  "REFORM": 17
+ },
+ "n_schema_errors": 0,
+ "n_problems": 0,
+ "problems": [],
+ "n_distinct_entities": 331,
+ "evidence_lines_cited": 6181,
+ "expert_review": {
+  "applied": true,
+  "n_reviewed": 150,
+  "n_edits": 30,
+  "n_conflicts": 4,
+  "n_added": 3
+ },
+ "by_method": {
+  "llm-curated": 1031,
+  "human-gold": 149
+ },
+ "note": "Events drafted with an LLM; a stratified sample of 150 was reviewed and corrected by a Tamil scholar."
+}

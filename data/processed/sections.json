@@ -1,0 +1,702 @@
+{
+ "SIL-00": {
+  "epic": "silappatikaram",
+  "section_no": 0,
+  "title": "பதிகம்",
+  "kandam": "pukar",
+  "lines": {
+   "PREFACE": 90
+  },
+  "tokens": 356,
+  "chars": 2678
+ },
+ "SIL-01": {
+  "epic": "silappatikaram",
+  "section_no": 1,
+  "title": "மங்கல வாழ்த்துப் பாடல்",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 70
+  },
+  "tokens": 245,
+  "chars": 2045
+ },
+ "SIL-02": {
+  "epic": "silappatikaram",
+  "section_no": 2,
+  "title": "மனையறம்படுத்த காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 90,
+   "POST_VENBA": 4
+  },
+  "tokens": 376,
+  "chars": 2845
+ },
+ "SIL-03": {
+  "epic": "silappatikaram",
+  "section_no": 3,
+  "title": "அரங்கேற்று காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 175,
+   "POST_VENBA": 4
+  },
+  "tokens": 716,
+  "chars": 5243
+ },
+ "SIL-04": {
+  "epic": "silappatikaram",
+  "section_no": 4,
+  "title": "அந்திமாலைச் சிறப்புசெய் காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 84,
+   "POST_VENBA": 4
+  },
+  "tokens": 352,
+  "chars": 2659
+ },
+ "SIL-05": {
+  "epic": "silappatikaram",
+  "section_no": 5,
+  "title": "இந்திர விழவு ஊர் எடுத்த காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 240
+  },
+  "tokens": 964,
+  "chars": 7351
+ },
+ "SIL-06": {
+  "epic": "silappatikaram",
+  "section_no": 6,
+  "title": "கடலாடு காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 174,
+   "POST_VENBA": 4
+  },
+  "tokens": 712,
+  "chars": 5198
+ },
+ "SIL-07": {
+  "epic": "silappatikaram",
+  "section_no": 7,
+  "title": "கானல் வரி",
+  "kandam": "pukar",
+  "lines": {
+   "PROSE": 32,
+   "VERSE": 268
+  },
+  "tokens": 1075,
+  "chars": 8701
+ },
+ "SIL-08": {
+  "epic": "silappatikaram",
+  "section_no": 8,
+  "title": "வேனில் காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 118,
+   "POST_VENBA": 8
+  },
+  "tokens": 505,
+  "chars": 3745
+ },
+ "SIL-09": {
+  "epic": "silappatikaram",
+  "section_no": 9,
+  "title": "கனாத்திறம் உரைத்த காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 79,
+   "POST_VENBA": 4
+  },
+  "tokens": 332,
+  "chars": 2786
+ },
+ "SIL-10": {
+  "epic": "silappatikaram",
+  "section_no": 10,
+  "title": "நாடுகாண் காதை",
+  "kandam": "pukar",
+  "lines": {
+   "VERSE": 248,
+   "EPILOGUE": 24
+  },
+  "tokens": 1090,
+  "chars": 8130
+ },
+ "SIL-11": {
+  "epic": "silappatikaram",
+  "section_no": 11,
+  "title": "காடுகாண் காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 216
+  },
+  "tokens": 866,
+  "chars": 6410
+ },
+ "SIL-12": {
+  "epic": "silappatikaram",
+  "section_no": 12,
+  "title": "வேட்டுவ வரி",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 167
+  },
+  "tokens": 693,
+  "chars": 5129
+ },
+ "SIL-13": {
+  "epic": "silappatikaram",
+  "section_no": 13,
+  "title": "புறஞ்சேரியிறுத்த காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 196
+  },
+  "tokens": 785,
+  "chars": 5781
+ },
+ "SIL-14": {
+  "epic": "silappatikaram",
+  "section_no": 14,
+  "title": "ஊர்காண் காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 218
+  },
+  "tokens": 873,
+  "chars": 6478
+ },
+ "SIL-15": {
+  "epic": "silappatikaram",
+  "section_no": 15,
+  "title": "அடைக்கலக் காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 219
+  },
+  "tokens": 877,
+  "chars": 6301
+ },
+ "SIL-16": {
+  "epic": "silappatikaram",
+  "section_no": 16,
+  "title": "கொலைக்களக் காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 217,
+   "POST_VENBA": 4
+  },
+  "tokens": 884,
+  "chars": 6365
+ },
+ "SIL-17": {
+  "epic": "silappatikaram",
+  "section_no": 17,
+  "title": "ஆய்ச்சியர் குரவை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 98,
+   "PROSE": 70
+  },
+  "tokens": 601,
+  "chars": 4842
+ },
+ "SIL-18": {
+  "epic": "silappatikaram",
+  "section_no": 18,
+  "title": "துன்ப மாலை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 53
+  },
+  "tokens": 193,
+  "chars": 1514
+ },
+ "SIL-19": {
+  "epic": "silappatikaram",
+  "section_no": 19,
+  "title": "ஊர்சூழ் வரி",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 75
+  },
+  "tokens": 299,
+  "chars": 2541
+ },
+ "SIL-20": {
+  "epic": "silappatikaram",
+  "section_no": 20,
+  "title": "வழக்குரை காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 92,
+   "POST_VENBA": 12
+  },
+  "tokens": 370,
+  "chars": 2911
+ },
+ "SIL-21": {
+  "epic": "silappatikaram",
+  "section_no": 21,
+  "title": "வஞ்சின மாலை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 57,
+   "POST_VENBA": 4
+  },
+  "tokens": 243,
+  "chars": 1990
+ },
+ "SIL-22": {
+  "epic": "silappatikaram",
+  "section_no": 22,
+  "title": "அழற்படு காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 157,
+   "POST_VENBA": 4
+  },
+  "tokens": 639,
+  "chars": 4632
+ },
+ "SIL-23": {
+  "epic": "silappatikaram",
+  "section_no": 23,
+  "title": "கட்டுரை காதை",
+  "kandam": "madurai",
+  "lines": {
+   "VERSE": 200,
+   "POST_VENBA": 4,
+   "EPILOGUE": 20
+  },
+  "tokens": 883,
+  "chars": 6406
+ },
+ "SIL-24": {
+  "epic": "silappatikaram",
+  "section_no": 24,
+  "title": "குன்றக் குரவை",
+  "kandam": "vanji",
+  "lines": {
+   "PROSE": 43,
+   "VERSE": 92
+  },
+  "tokens": 519,
+  "chars": 4040
+ },
+ "SIL-25": {
+  "epic": "silappatikaram",
+  "section_no": 25,
+  "title": "காட்சிக் காதை",
+  "kandam": "vanji",
+  "lines": {
+   "VERSE": 194
+  },
+  "tokens": 776,
+  "chars": 5740
+ },
+ "SIL-26": {
+  "epic": "silappatikaram",
+  "section_no": 26,
+  "title": "கால்கோட் காதை",
+  "kandam": "vanji",
+  "lines": {
+   "VERSE": 254
+  },
+  "tokens": 1015,
+  "chars": 7417
+ },
+ "SIL-27": {
+  "epic": "silappatikaram",
+  "section_no": 27,
+  "title": "நீர்ப்படைக் காதை",
+  "kandam": "vanji",
+  "lines": {
+   "VERSE": 256
+  },
+  "tokens": 1023,
+  "chars": 7453
+ },
+ "SIL-28": {
+  "epic": "silappatikaram",
+  "section_no": 28,
+  "title": "நடுகற் காதை",
+  "kandam": "vanji",
+  "lines": {
+   "VERSE": 234
+  },
+  "tokens": 936,
+  "chars": 6845
+ },
+ "SIL-29": {
+  "epic": "silappatikaram",
+  "section_no": 29,
+  "title": "வாழ்த்துக் காதை",
+  "kandam": "vanji",
+  "lines": {
+   "PROSE": 117,
+   "VERSE": 67
+  },
+  "tokens": 731,
+  "chars": 5993
+ },
+ "SIL-30": {
+  "epic": "silappatikaram",
+  "section_no": 30,
+  "title": "வரந்தரு காதை",
+  "kandam": "vanji",
+  "lines": {
+   "VERSE": 202,
+   "EPILOGUE": 33
+  },
+  "tokens": 939,
+  "chars": 6793
+ },
+ "MAN-00": {
+  "epic": "manimekalai",
+  "section_no": 0,
+  "title": "பதிகம்",
+  "kandam": null,
+  "lines": {
+   "PREFACE": 98
+  },
+  "tokens": 491,
+  "chars": 2952
+ },
+ "MAN-01": {
+  "epic": "manimekalai",
+  "section_no": 1,
+  "title": "விழாவறை காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 72
+  },
+  "tokens": 357,
+  "chars": 2192
+ },
+ "MAN-02": {
+  "epic": "manimekalai",
+  "section_no": 2,
+  "title": "ஊரலர் உரைத்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 75
+  },
+  "tokens": 375,
+  "chars": 2191
+ },
+ "MAN-03": {
+  "epic": "manimekalai",
+  "section_no": 3,
+  "title": "மலர்வனம் புக்க காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 171
+  },
+  "tokens": 874,
+  "chars": 5046
+ },
+ "MAN-04": {
+  "epic": "manimekalai",
+  "section_no": 4,
+  "title": "பளிக்கறை புக்ககாதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 125
+  },
+  "tokens": 653,
+  "chars": 3661
+ },
+ "MAN-05": {
+  "epic": "manimekalai",
+  "section_no": 5,
+  "title": "மணிமேகலா தெய்வம் வந்து தோன்றிய காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 141
+  },
+  "tokens": 726,
+  "chars": 4074
+ },
+ "MAN-06": {
+  "epic": "manimekalai",
+  "section_no": 6,
+  "title": "சக்கரவாளக் கோட்டம் உரைத்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 214
+  },
+  "tokens": 1090,
+  "chars": 6367
+ },
+ "MAN-07": {
+  "epic": "manimekalai",
+  "section_no": 7,
+  "title": "துயிலெழுப்பிய காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 134
+  },
+  "tokens": 713,
+  "chars": 4029
+ },
+ "MAN-08": {
+  "epic": "manimekalai",
+  "section_no": 8,
+  "title": "மணிபல்லவத்துத் துயருற்ற காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 63
+  },
+  "tokens": 334,
+  "chars": 1873
+ },
+ "MAN-09": {
+  "epic": "manimekalai",
+  "section_no": 9,
+  "title": "பீடிகை கண்டு பிறப்புணர்ந்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 71
+  },
+  "tokens": 380,
+  "chars": 2106
+ },
+ "MAN-10": {
+  "epic": "manimekalai",
+  "section_no": 10,
+  "title": "மந்திரம் கொடுத்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 93
+  },
+  "tokens": 480,
+  "chars": 2811
+ },
+ "MAN-11": {
+  "epic": "manimekalai",
+  "section_no": 11,
+  "title": "பாத்திரம் பெற்ற காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 146
+  },
+  "tokens": 735,
+  "chars": 4320
+ },
+ "MAN-12": {
+  "epic": "manimekalai",
+  "section_no": 12,
+  "title": "அறவணர்த் தொழுத கதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 121
+  },
+  "tokens": 613,
+  "chars": 3538
+ },
+ "MAN-13": {
+  "epic": "manimekalai",
+  "section_no": 13,
+  "title": "ஆபுத்திரன் திறம் அறிவித்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 115
+  },
+  "tokens": 585,
+  "chars": 3379
+ },
+ "MAN-14": {
+  "epic": "manimekalai",
+  "section_no": 14,
+  "title": "பாத்திர மரபு கூறிய காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 104
+  },
+  "tokens": 533,
+  "chars": 3109
+ },
+ "MAN-15": {
+  "epic": "manimekalai",
+  "section_no": 15,
+  "title": "பாத்திரம் கொண்டு பிச்சை புக்க காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 86
+  },
+  "tokens": 429,
+  "chars": 2499
+ },
+ "MAN-16": {
+  "epic": "manimekalai",
+  "section_no": 16,
+  "title": "ஆதிரை பிச்சையிட்ட காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 135
+  },
+  "tokens": 707,
+  "chars": 4010
+ },
+ "MAN-17": {
+  "epic": "manimekalai",
+  "section_no": 17,
+  "title": "உலக அறவி புக்க காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 98
+  },
+  "tokens": 520,
+  "chars": 2917
+ },
+ "MAN-18": {
+  "epic": "manimekalai",
+  "section_no": 18,
+  "title": "உதயகுமரன் அம்பலம் புக்க காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 172
+  },
+  "tokens": 862,
+  "chars": 5127
+ },
+ "MAN-19": {
+  "epic": "manimekalai",
+  "section_no": 19,
+  "title": "சிறைக்கோட்டம் அறக்கோட்டம் ஆக்கிய காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 162
+  },
+  "tokens": 826,
+  "chars": 4866
+ },
+ "MAN-20": {
+  "epic": "manimekalai",
+  "section_no": 20,
+  "title": "உதயகுமரனைக் காஞ்சனன் வாளால் எறிந்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 129
+  },
+  "tokens": 648,
+  "chars": 3802
+ },
+ "MAN-21": {
+  "epic": "manimekalai",
+  "section_no": 21,
+  "title": "கந்திற்பாவை வருவது உரைத்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 190
+  },
+  "tokens": 949,
+  "chars": 5644
+ },
+ "MAN-22": {
+  "epic": "manimekalai",
+  "section_no": 22,
+  "title": "சிறை செய் காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 215
+  },
+  "tokens": 1070,
+  "chars": 6147
+ },
+ "MAN-23": {
+  "epic": "manimekalai",
+  "section_no": 23,
+  "title": "சிறை விடு காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 147
+  },
+  "tokens": 754,
+  "chars": 4420
+ },
+ "MAN-24": {
+  "epic": "manimekalai",
+  "section_no": 24,
+  "title": "ஆபுத்திரன் நாடு அடைந்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 176
+  },
+  "tokens": 887,
+  "chars": 5177
+ },
+ "MAN-25": {
+  "epic": "manimekalai",
+  "section_no": 25,
+  "title": "ஆபுத்திரனோடு மணிபல்லவம் அடைந்த காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 239
+  },
+  "tokens": 1236,
+  "chars": 7079
+ },
+ "MAN-26": {
+  "epic": "manimekalai",
+  "section_no": 26,
+  "title": "வஞ்சி மாநகர் புக்க காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 94
+  },
+  "tokens": 474,
+  "chars": 2780
+ },
+ "MAN-27": {
+  "epic": "manimekalai",
+  "section_no": 27,
+  "title": "சமயக் கணக்கர் தம் திறம் கேட்ட காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 289
+  },
+  "tokens": 1392,
+  "chars": 8479
+ },
+ "MAN-28": {
+  "epic": "manimekalai",
+  "section_no": 28,
+  "title": "கச்சி மாநகர் புக்க காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 245
+  },
+  "tokens": 1228,
+  "chars": 7270
+ },
+ "MAN-29": {
+  "epic": "manimekalai",
+  "section_no": 29,
+  "title": "தவத்திறம் பூண்டு தருமம் கேட்ட காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 472
+  },
+  "tokens": 1891,
+  "chars": 13128
+ },
+ "MAN-30": {
+  "epic": "manimekalai",
+  "section_no": 30,
+  "title": "பவத்திறம் அறுகெனப் பாவை நோற்ற காதை",
+  "kandam": null,
+  "lines": {
+   "VERSE": 264
+  },
+  "tokens": 1169,
+  "chars": 7274
+ }
+}

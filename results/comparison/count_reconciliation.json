@@ -1,0 +1,213 @@
+{
+ "counts": {
+  "silappatikaram": {
+   "event_records_all_sections": 577,
+   "event_records_cantos_1_30": 553,
+   "moral_event_records": 189,
+   "moral_by_category": {
+    "CARE": 80,
+    "HARM": 56,
+    "JUSTICE": 47,
+    "REFORM": 6
+   },
+   "enacted_records": 484,
+   "discussed_records": 69,
+   "enacted_moral_records": 170,
+   "enacted_moral_by_category": {
+    "CARE": 75,
+    "HARM": 45,
+    "JUSTICE": 44,
+    "REFORM": 6
+   },
+   "discussed_moral_records": 19,
+   "enacted_moral_with_initiator": 170,
+   "enacted_moral_with_initiator_and_recipient": 167,
+   "role_links_after_group_expansion": 218,
+   "role_links_by_role": {
+    "beneficiary": 87,
+    "target": 131
+   },
+   "unique_directed_actor_pairs": 121,
+   "actors_in_graph": 108
+  },
+  "manimekalai": {
+   "event_records_all_sections": 603,
+   "event_records_cantos_1_30": 591,
+   "moral_event_records": 184,
+   "moral_by_category": {
+    "HARM": 58,
+    "CARE": 89,
+    "JUSTICE": 27,
+    "REFORM": 10
+   },
+   "enacted_records": 474,
+   "discussed_records": 117,
+   "enacted_moral_records": 143,
+   "enacted_moral_by_category": {
+    "HARM": 43,
+    "CARE": 71,
+    "JUSTICE": 20,
+    "REFORM": 9
+   },
+   "discussed_moral_records": 41,
+   "enacted_moral_with_initiator": 140,
+   "enacted_moral_with_initiator_and_recipient": 140,
+   "role_links_after_group_expansion": 188,
+   "role_links_by_role": {
+    "target": 110,
+    "beneficiary": 78
+   },
+   "unique_directed_actor_pairs": 111,
+   "actors_in_graph": 96
+  },
+  "definitions": {
+   "event_records_cantos_1_30": "the analysis set: curated records in cantos 1-30, preface summaries excluded",
+   "enacted_records": "status NARRATED, REPORTED, SPEECH_ACT or EMBEDDED_PAST and not negated",
+   "role_links_after_group_expansion": "one link per (initiator member, target or beneficiary member) of an enacted moral event; an event with a target and a beneficiary, or with a group as a participant, yields several links",
+   "unique_directed_actor_pairs": "role links collapsed to distinct (initiator, recipient) pairs",
+   "figure_2_counts": "moral_event_records (enacted and discussed)"
+  },
+  "ontology": {
+   "action_types": 49,
+   "moral_action_types": 28,
+   "moral_types_by_category": {
+    "CARE": 7,
+    "HARM": 10,
+    "JUSTICE": 7,
+    "REFORM": 4
+   },
+   "non_moral_action_types": 21,
+   "narrative_statuses": [
+    "NARRATED_EVENT",
+    "REPORTED_EVENT",
+    "SPEECH_ACT",
+    "BELIEF",
+    "HYPOTHETICAL",
+    "PROPHECY",
+    "DOCTRINAL",
+    "EMBEDDED_PAST",
+    "METAPHORICAL"
+   ],
+   "negation": "a separate polarity flag (positive / negated), not a status; negated events count as discussed"
+  }
+ },
+ "review": {
+  "reviewed": 150,
+  "disposition": {
+   "corrected": 20,
+   "confirmed_unchanged": 120,
+   "comment_only": 4,
+   "unresolved_disagreement_kept_text_reading": 4,
+   "corrected_with_one_field_disputed": 2
+  },
+  "fields_corrected": {
+   "beneficiary": 2,
+   "addressee": 13,
+   "speaker": 11,
+   "evidence": 1,
+   "target": 1,
+   "confidence": 1,
+   "narrative_status": 2,
+   "gloss": 1,
+   "initiator": 1
+  },
+  "comments": 30,
+  "comments_leading_to_added_events": 3,
+  "events_added": 3,
+  "human_gold": 149,
+  "gold_rule": "reviewed events without an unresolved disagreement, plus the added events",
+  "protocol": "verification design: the expert saw each drafted event (text, Tamil lines, labels) and answered Yes / No / Partly / Unsure per field, writing the correct value when she answered No"
+ },
+ "review_stratum_weighted": {
+  "sample_by_stratum": {
+   "CARE": 35,
+   "REFORM": 15,
+   "JUSTICE": 40,
+   "HARM": 35,
+   "NONE": 25
+  },
+  "population_by_stratum": {
+   "NONE": 771,
+   "CARE": 169,
+   "HARM": 114,
+   "JUSTICE": 74,
+   "REFORM": 16
+  },
+  "evidence_supports": 0.9688,
+  "initiator_correct": 0.9916,
+  "target_beneficiary_correct": 0.9884,
+  "status_correct": 0.9968
+ },
+ "review_by_epic": {
+  "silappatikaram": {
+   "n": 76,
+   "evidence": {
+    "agree": 75,
+    "decided": 76,
+    "ci95": [
+     0.929,
+     0.998
+    ]
+   },
+   "initiator": {
+    "agree": 74,
+    "decided": 74,
+    "ci95": [
+     0.951,
+     1.0
+    ]
+   },
+   "target_beneficiary": {
+    "agree": 63,
+    "decided": 64,
+    "ci95": [
+     0.917,
+     0.997
+    ]
+   },
+   "status": {
+    "agree": 75,
+    "decided": 75,
+    "ci95": [
+     0.951,
+     1.0
+    ]
+   }
+  },
+  "manimekalai": {
+   "n": 74,
+   "evidence": {
+    "agree": 73,
+    "decided": 74,
+    "ci95": [
+     0.927,
+     0.998
+    ]
+   },
+   "initiator": {
+    "agree": 69,
+    "decided": 71,
+    "ci95": [
+     0.903,
+     0.992
+    ]
+   },
+   "target_beneficiary": {
+    "agree": 71,
+    "decided": 73,
+    "ci95": [
+     0.905,
+     0.992
+    ]
+   },
+   "status": {
+    "agree": 72,
+    "decided": 74,
+    "ci95": [
+     0.907,
+     0.993
+    ]
+   }
+  }
+ }
+}

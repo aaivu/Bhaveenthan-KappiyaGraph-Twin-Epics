@@ -1,0 +1,27 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+10|10-0004,10-0008,10-0010|நெடுங்கடை கழிந்து|driven by fate, Kovalan leaves the city gate before dawn with Kannaki|TRAVEL|kovalan|puhar|||NARRATED_EVENT||0.9
+10|10-0004,10-0036,10-0038|அடி வருந்தி|Kannaki follows him on foot, her feet aching|ACCOMPANY|kannaki|kovalan|||NARRATED_EVENT||0.85
+10|10-0038,10-0039,10-0040,10-0041|மதுரை மூதூர் யாதுஎன வினவ|Kannaki, exhausted, asks where Madurai is|SPEAK|kannaki|||kovalan|SPEECH_ACT||0.9
+10|10-0042,10-0043|நணித்துஎன நக்கு|Kovalan laughs that it is thirty katam away, "near"|SPEAK|kovalan|||kannaki|SPEECH_ACT||0.85
+10|10-0044,10-0045|காவுந்தி ஐயையைக் கண்டுஅடி தொழலும்|they meet the Jain nun Kavunti and bow at her feet|WORSHIP|kovalan|kavunti|||NARRATED_EVENT||0.85
+10|10-0046,10-0047,10-0048,10-0049|கருதிய வாறுஎன|Kavunti asks why people of such standing leave home like the destitute|SPEAK|kavunti|||kovalan|SPEECH_ACT||0.85
+10|10-0050,10-0051|வரைபொருள் வேட்கையேன்|Kovalan says he seeks wealth in Madurai|SPEAK|kovalan|||kavunti|SPEECH_ACT||0.9
+10|10-0056,10-0057,10-0058,10-0059,10-0060|போதுவல் யானும்|Kavunti decides to go with them to Madurai to hear dharma|ACCOMPANY|kavunti|kovalan|kannaki||SPEECH_ACT||0.85
+10|10-0061,10-0062,10-0063|துயர்த்தீர்த் தேன்என|Kovalan, hands joined, says her grace will relieve his wife's hardship|REQUEST|kovalan||kannaki|kavunti|SPEECH_ACT||0.85
+10|10-0064,10-0065,10-0096,10-0097|குறுகாது ஓம்புஎன|Kavunti warns of the road's dangers and tells him to guard Kannaki|SPEAK|kavunti||kannaki|kovalan|SPEECH_ACT||0.85
+10|10-0098,10-0099,10-0100,10-0101|வழிப்படர் புரிந்தோர்|the three set out, Kavunti carrying bowl, cloth and peacock-feather brush|TRAVEL|kavunti|madurai|||NARRATED_EVENT||0.85
+10|10-0153,10-0154,10-0155|காவதம் அல்லது கடவார் ஆகிப் பன்னாள் தங்கி|they travel a katam a day, stopping many days|TRAVEL|kovalan|madurai|||NARRATED_EVENT||0.8
+10|10-0162,10-0163,10-0164,10-0165|கால்உற வீழ்ந்தோர்|Jain Charana sages appear and the travellers fall at their feet|WORSHIP|kavunti|charanar|||NARRATED_EVENT||0.85
+10|10-0170,10-0171,10-0172,10-0173,10-0174,10-0175|ஒழிகென ஒழியாது ஊட்டும் வல்வினை|the Charana teaches Kavunti that ripened karma cannot be avoided|TEACH|charanar|||kavunti|DOCTRINAL||0.85
+10|10-0176,10-0177,10-0189,10-0190,10-0191|அறிவன் அறவோன்|the Charana praises the Arhat by his names|WORSHIP|charanar|arugan|||DOCTRINAL||0.75
+10|10-0192,10-0193,10-0194,10-0195,10-0207,10-0208|என்றவன் இசைமொழி ஏத்த|Kavunti vows devotion to the Jina's word alone|WORSHIP|kavunti|arugan|||SPEECH_ACT||0.85
+10|10-0209,10-0210,10-0211,10-0212,10-0213|பவம்தரு பாசம் கவுந்தி கெடுகென்று|the sages rise into the sky blessing Kavunti; the travellers bow|SPEAK|charanar|||kavunti|SPEECH_ACT||0.75
+10|10-0214,10-0216,10-0217,10-0218|தென்கரை எய்தி|the three cross the Kaveri to the south bank and rest in a grove|TRAVEL|kavunti|kaviri|||NARRATED_EVENT||0.8
+10|10-0219,10-0220,10-0221,10-0222,10-0223,10-0224|ஆர்என வினவ|a wanton woman and a lewd man approach and ask the nun who these two are|SPEAK|parattai_pair|||kavunti|SPEECH_ACT||0.85
+10|10-0224,10-0225,10-0226|என் மக்கள் காணீர்|Kavunti says they are her children and tells them to keep away|PROTECT|kavunti|parattai_pair|kovalan_kannaki|parattai_pair|SPEECH_ACT||0.75
+10|10-0227,10-0228|உடன்வயிற் றோர்க்கள் ஒருங்குடன் வாழ்க்கை|they mock: can siblings live as a couple?|FALSE_ACCUSE|parattai_pair|kovalan_kannaki||kavunti|SPEECH_ACT||0.85
+10|10-0229,10-0230|செவியகம் புதைத்துக் கண்ணகி நடுங்க|Kannaki covers her ears and trembles before her husband|LAMENT|kannaki||||NARRATED_EVENT||0.75
+10|10-0231,10-0232,10-0233,10-0234|முதுநரி ஆகெனக் கவுந்தி இட்ட சாபம்|Kavunti curses them to become old jackals in a thorny forest; the curse takes effect|CURSE|kavunti|parattai_pair|||NARRATED_EVENT||0.95
+10|10-0235,10-0236,10-0237,10-0238,10-0239,10-0240|உய்திக் காலம் உரையீரோ|hearing the jackals howl, the couple plead that their offence was ignorance and ask the time of release|REQUEST|kovalan_kannaki||parattai_pair|kavunti|SPEECH_ACT||0.9
+10|10-0241,10-0242,10-0243,10-0244,10-0245|சாபவிடை செய்து|Kavunti fixes the end of the curse: after twelve months near Uraiyur they regain human form|RESCUE_RELEASE|kavunti|parattai_pair|parattai_pair||NARRATED_EVENT||0.9
+10|10-0246,10-0247,10-0248|புறஞ்சிறை வாரணம் புக்கனர்|the three enter the outskirts of Uraiyur|TRAVEL|kavunti|uraiyur|||NARRATED_EVENT||0.85

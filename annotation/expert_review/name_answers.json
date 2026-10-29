@@ -1,0 +1,802 @@
+[
+ {
+  "uid": "SIL-17-0046",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Young women",
+  "comment": null
+ },
+ {
+  "uid": "SIL-29-0004",
+  "found": "செங்குட்டுவன் → chenguttuvan",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-14-0133",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Young women",
+  "comment": null
+ },
+ {
+  "uid": "SIL-10-0056",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Wise and virtuous people",
+  "comment": null
+ },
+ {
+  "uid": "SIL-04-0055",
+  "found": "கோவலன் → kovalan",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-12-0158",
+  "found": "விண்ணோர் → gods",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-12-0066",
+  "found": "தையல் → korravai",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-12-0100",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Korravai",
+  "comment": null
+ },
+ {
+  "uid": "SIL-01-0024",
+  "found": "ஈகைவான் கொடியன்னாள் → kannaki",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-27-0228",
+  "found": "(none)",
+  "q1": "Unsure",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-07-0230",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-05-0054",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "பாகர்",
+  "comment": null
+ },
+ {
+  "uid": "SIL-11-0023",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Paandiyar",
+  "comment": null
+ },
+ {
+  "uid": "SIL-10-0227",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-15-0125",
+  "found": "மாதரி → madari; மடந்தை → kannaki; கணவன் → kovalan",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-30-0178",
+  "found": "செங்குட் டுவன் → chenguttuvan",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-07-0025",
+  "found": "கங்கை → ganga",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-08-0083",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Maathavi",
+  "comment": null
+ },
+ {
+  "uid": "SIL-26-0165",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-07-0100",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Anangu",
+  "comment": null
+ },
+ {
+  "uid": "SIL-11-0168",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-29-0094",
+  "found": "கூடற் பதி → madurai; கோவேந்தை → pandiyan",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-24-0026",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-01-0042",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Kovalan's parents and Kannaki's parents",
+  "comment": null
+ },
+ {
+  "uid": "SIL-29-0083",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-07-0093",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-18-0001",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-08-0006",
+  "found": "மாரன் → kama",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-29-0049",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Kannaki's friend",
+  "comment": null
+ },
+ {
+  "uid": "SIL-17-0006",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-25-0087",
+  "found": "கொற்ற வேந்தன் → pandiyan",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-05-0037",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-05-0074",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-08-0067",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-08-0055",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-24-0079",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "God",
+  "comment": null
+ },
+ {
+  "uid": "SIL-05-0104",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-07-0038",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-28-0104",
+  "found": "(none)",
+  "q1": "Unsure",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-12-0014",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-26-0205",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-26-0210",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Peimagal",
+  "comment": null
+ },
+ {
+  "uid": "SIL-16-0113",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Paandiyan",
+  "comment": null
+ },
+ {
+  "uid": "SIL-06-0107",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-10-0098",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-23-0113",
+  "found": "காவலற் → pandya_ancestor",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-30-0115",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Elders",
+  "comment": null
+ },
+ {
+  "uid": "SIL-22-0108",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "SIL-06-0058",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Avunar",
+  "comment": null
+ },
+ {
+  "uid": "SIL-23-0027",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Kannaki",
+  "comment": null
+ },
+ {
+  "uid": "MAN-27-0255",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": "What is referred to here are external forms such as length, width, triangles and squares, directions, and numerous other characteristics related to time."
+ },
+ {
+  "uid": "MAN-04-0058",
+  "found": "எட்டிகுமரன் → ettikumaran",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-09-0039",
+  "found": "இரவிவன்மன் → ravivarman",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": "The name of Perunthevi Amuthapathi should also be mentioned.",
+  "comment": null
+ },
+ {
+  "uid": "MAN-25-0007",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Manimegalai",
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0303",
+  "found": "(none)",
+  "q1": "Unsure",
+  "wrong": null,
+  "missing": null,
+  "comment": "Thanmich Sorupa Vipareetha Sadhanam, a type of fallacious reasoning, refers to contradicting, reversing, or negating one's own essential nature, thereby invalidating oneself."
+ },
+ {
+  "uid": "MAN-15-0059",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Young children in the village",
+  "comment": null
+ },
+ {
+  "uid": "MAN-05-0031",
+  "found": "ஞாலம் ஆள்வோய் → udayakumaran",
+  "q1": "No",
+  "wrong": "It's Killivalavan",
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-06-0008",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-24-0060",
+  "found": "அப் புதல்வன் → naga_prince",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-06-0202",
+  "found": "சக்கரவாளக் கோட்டம் → chakravala_kottam",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-21-0011",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "A type deadly venomous snake that spits venom",
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0113",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-14-0029",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Indran's white throne",
+  "comment": null
+ },
+ {
+  "uid": "MAN-01-0048",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Neatly arranged raised platforms and pillars made pure, high quality gold",
+  "comment": null
+ },
+ {
+  "uid": "MAN-07-0028",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Manimegalai",
+  "comment": null
+ },
+ {
+  "uid": "MAN-06-0032",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-25-0038",
+  "found": "மாதவன் → brahmadharman",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-16-0071",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Naga thalaivar",
+  "comment": null
+ },
+ {
+  "uid": "MAN-30-0169",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-28-0209",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Buddha peedigai",
+  "comment": null
+ },
+ {
+  "uid": "MAN-28-0152",
+  "found": "பூங்கொடி → manimekalai; கச்சி → kanchi",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-06-0026",
+  "found": "அருந் தெய்வம் → manimekala_deity",
+  "q1": "No",
+  "wrong": null,
+  "missing": "அருந் தெய்வம் - Sambaapathi",
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0345",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": "illustration and atom"
+ },
+ {
+  "uid": "MAN-05-0046",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Sudhamathi's Father",
+  "comment": null
+ },
+ {
+  "uid": "MAN-24-0017",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Chitrapathi",
+  "comment": null
+ },
+ {
+  "uid": "MAN-04-0021",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-24-0124",
+  "found": "ஆய் தொடி நல்லாய் → rajamadevi",
+  "q1": "No",
+  "wrong": null,
+  "missing": "ஆய் தொடி நல்லாய்  - Manimegalai",
+  "comment": null
+ },
+ {
+  "uid": "MAN-01-0044",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-28-0158",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Pugaar people",
+  "comment": null
+ },
+ {
+  "uid": "MAN-03-0150",
+  "found": "தாயோ → madhavi",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-17-0083",
+  "found": "ஆய் இழை → manimekalai",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-03-0087",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "God Arugan",
+  "comment": null
+ },
+ {
+  "uid": "MAN-12-0019",
+  "found": "அறவணன் → aravana_adigal",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-21-0068",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0210",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0094",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0214",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-24-0050",
+  "found": "அடிகள் → carana_sage",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-04-0029",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Sailor",
+  "comment": null
+ },
+ {
+  "uid": "MAN-21-0098",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-28-0059",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-02-0048",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Paththinip Pendir",
+  "comment": null
+ },
+ {
+  "uid": "MAN-08-0052",
+  "found": "தேவர் கோன் → indra; மா மணிப் பீடிகை → buddha_seat",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-03-0109",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Sudhamathi",
+  "comment": null
+ },
+ {
+  "uid": "MAN-20-0100",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Uthayanakumaran",
+  "comment": null
+ },
+ {
+  "uid": "MAN-04-0096",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Manimegalai",
+  "comment": null
+ },
+ {
+  "uid": "MAN-04-0050",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Uthayanakumaran",
+  "comment": null
+ },
+ {
+  "uid": "MAN-29-0114",
+  "found": "(none)",
+  "q1": "Yes",
+  "wrong": null,
+  "missing": null,
+  "comment": null
+ },
+ {
+  "uid": "MAN-02-0043",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": null,
+  "comment": "This simile is used in the context of describing the intense grief experienced by chaste women who have lost their husbands and the circumstances that lead them to leap into the fire and end their lives."
+ },
+ {
+  "uid": "MAN-25-0010",
+  "found": "(none)",
+  "q1": "No",
+  "wrong": null,
+  "missing": "Manimegalai",
+  "comment": null
+ }
+]

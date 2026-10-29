@@ -1,0 +1,748 @@
+{
+ "silappatikaram": {
+  "structure": {
+   "nodes": 108,
+   "edges_collapsed": 121,
+   "edges_events": 218,
+   "density": 0.0105,
+   "reciprocity": 0.0992,
+   "transitivity_undirected": 0.0865,
+   "modularity": 0.6109,
+   "n_communities": 22,
+   "communities_top": [
+    [
+     "aiyai_madari",
+     "aycciyar",
+     "brahmin_husband",
+     "brahmin_wife",
+     "devanti",
+     "drunk_guard",
+     "false_witness_kin",
+     "gift_seekers",
+     "guests",
+     "kannaki",
+     "kavalar",
+     "kayavaku"
+    ],
+    [
+     "army_generals",
+     "aryan_kings",
+     "chenguttuvan",
+     "chera_warriors",
+     "envoys",
+     "goldsmiths",
+     "imayam",
+     "kanaka",
+     "karikalan",
+     "killivalavan",
+     "kuravar",
+     "madalan"
+    ],
+    [
+     "captive_kings",
+     "chola_king",
+     "kosikan",
+     "madhavi",
+     "manimekalai",
+     "pavai_manram",
+     "vanacarini",
+     "yazh"
+    ],
+    [
+     "agni",
+     "cattle",
+     "city_deities",
+     "four_bhutas",
+     "madurai"
+    ],
+    [
+     "bhuta_catukkam",
+     "false_witness",
+     "pattini_husband",
+     "wrongdoers"
+    ],
+    [
+     "eyinar",
+     "neighbour_villages",
+     "travellers"
+    ]
+   ],
+   "top_out_strength": [
+    [
+     "chenguttuvan",
+     31
+    ],
+    [
+     "kannaki",
+     28
+    ],
+    [
+     "kovalan",
+     23
+    ],
+    [
+     "kavunti",
+     13
+    ],
+    [
+     "madari",
+     10
+    ],
+    [
+     "porkollan",
+     6
+    ],
+    [
+     "pandiyan",
+     5
+    ],
+    [
+     "sattan_deity",
+     5
+    ],
+    [
+     "sayalan_wife",
+     5
+    ],
+    [
+     "chola_king",
+     4
+    ]
+   ],
+   "top_in_strength": [
+    [
+     "kovalan",
+     38
+    ],
+    [
+     "kannaki",
+     32
+    ],
+    [
+     "pandiyan",
+     13
+    ],
+    [
+     "chenguttuvan",
+     8
+    ],
+    [
+     "aryan_kings",
+     8
+    ],
+    [
+     "madurai",
+     7
+    ],
+    [
+     "madhavi",
+     5
+    ],
+    [
+     "monkey",
+     5
+    ],
+    [
+     "varttikan",
+     5
+    ],
+    [
+     "kanaka",
+     4
+    ]
+   ],
+   "top_pagerank": [
+    [
+     "kovalan",
+     0.0832
+    ],
+    [
+     "kannaki",
+     0.0672
+    ],
+    [
+     "chenguttuvan",
+     0.031
+    ],
+    [
+     "pandiyan",
+     0.0275
+    ],
+    [
+     "madurai",
+     0.0224
+    ],
+    [
+     "old_brahmin",
+     0.0206
+    ],
+    [
+     "imayam",
+     0.0199
+    ],
+    [
+     "people",
+     0.0161
+    ],
+    [
+     "madhavi",
+     0.0155
+    ],
+    [
+     "brahmin_wife",
+     0.0154
+    ]
+   ],
+   "top_betweenness": [
+    [
+     "kovalan",
+     0.0414
+    ],
+    [
+     "kannaki",
+     0.0293
+    ],
+    [
+     "chenguttuvan",
+     0.0236
+    ],
+    [
+     "pandiyan",
+     0.0102
+    ],
+    [
+     "madhavi",
+     0.0074
+    ],
+    [
+     "chola_king",
+     0.0034
+    ],
+    [
+     "masattuvan",
+     0.0028
+    ],
+    [
+     "kanaka",
+     0.0004
+    ],
+    [
+     "vijaya",
+     0.0004
+    ],
+    [
+     "karikalan",
+     0.0002
+    ]
+   ]
+  },
+  "valence_motifs": {
+   "reciprocal_care": 2,
+   "harm_returned_as_harm": 4,
+   "harm_answered_by_justice_from_victim": 3,
+   "harm_answered_by_justice_from_third_party": 10,
+   "harm_then_care_to_victim_by_other": 19
+  },
+  "actor_institution_beneficiary": [
+   [
+    "chenguttuvan",
+    "prison",
+    "prisoners",
+    "TRANSFORM_INSTITUTION",
+    "SIL-28-E015"
+   ]
+  ],
+  "triad_census_z_vs_degree_preserving_null": {
+   "021D": {
+    "obs": 117,
+    "null_mean": 138.75,
+    "z": -1.41
+   },
+   "021U": {
+    "obs": 171,
+    "null_mean": 178.44,
+    "z": -0.41
+   },
+   "021C": {
+    "obs": 253,
+    "null_mean": 278.93,
+    "z": -0.75
+   },
+   "111D": {
+    "obs": 54,
+    "null_mean": 51.04,
+    "z": 0.2
+   },
+   "111U": {
+    "obs": 65,
+    "null_mean": 45.52,
+    "z": 1.42
+   },
+   "030T": {
+    "obs": 12,
+    "null_mean": 9.17,
+    "z": 0.69
+   },
+   "030C": {
+    "obs": 0,
+    "null_mean": 1.13,
+    "z": -0.88
+   },
+   "201": {
+    "obs": 5,
+    "null_mean": 2.43,
+    "z": 1.08
+   },
+   "120D": {
+    "obs": 6,
+    "null_mean": 4.83,
+    "z": 0.48
+   },
+   "120U": {
+    "obs": 0,
+    "null_mean": 1.04,
+    "z": -1.03
+   },
+   "120C": {
+    "obs": 2,
+    "null_mean": 2.53,
+    "z": -0.38
+   },
+   "210": {
+    "obs": 1,
+    "null_mean": 1.44,
+    "z": -0.36
+   },
+   "300": {
+    "obs": 0,
+    "null_mean": 0.27,
+    "z": -0.51
+   }
+  }
+ },
+ "manimekalai": {
+  "structure": {
+   "nodes": 96,
+   "edges_collapsed": 111,
+   "edges_events": 188,
+   "density": 0.0122,
+   "reciprocity": 0.1081,
+   "transitivity_undirected": 0.0585,
+   "modularity": 0.6454,
+   "n_communities": 16,
+   "communities_top": [
+    [
+     "bhuta_vadi",
+     "bodhisattva_ancestor",
+     "brahmadharman",
+     "chakravala_monks",
+     "hungry_poor",
+     "kantan",
+     "lotus_seat_shrine",
+     "madhavi",
+     "manimekala_deity",
+     "manimekalai",
+     "mantra",
+     "puhar"
+    ],
+    [
+     "all_beings",
+     "amudasurabhi",
+     "aputtiran",
+     "aputtiran_kingdom",
+     "brahmin_teacher",
+     "chinta_devi",
+     "cow",
+     "destitute",
+     "ilambuti",
+     "janamitran",
+     "merchants_nine",
+     "sacrificial_cow"
+    ],
+    [
+     "chitra_deity",
+     "cook",
+     "kakantan",
+     "kakantan_son",
+     "kakantan_son2",
+     "kanchanan",
+     "kantirpavai",
+     "mad_elephant",
+     "puhar_citizens",
+     "udayakumaran",
+     "visakai"
+    ],
+    [
+     "aravor",
+     "charity_house",
+     "indra_festival",
+     "mavankilli",
+     "naga_prince",
+     "pilivalai",
+     "prison",
+     "prisoners"
+    ],
+    [
+     "atirai",
+     "courtesan",
+     "dharmadatta",
+     "naga_chief",
+     "naga_people",
+     "people",
+     "satuvan",
+     "shipwrecked_people"
+    ],
+    [
+     "kannaki",
+     "kovalan",
+     "madurai",
+     "madurapati",
+     "sangaman",
+     "sangaman_wife"
+    ]
+   ],
+   "top_out_strength": [
+    [
+     "manimekalai",
+     34
+    ],
+    [
+     "manimekala_deity",
+     15
+    ],
+    [
+     "mavankilli",
+     12
+    ],
+    [
+     "rajamadevi",
+     7
+    ],
+    [
+     "aputtiran",
+     7
+    ],
+    [
+     "cow",
+     6
+    ],
+    [
+     "kantirpavai",
+     5
+    ],
+    [
+     "kannaki",
+     4
+    ],
+    [
+     "udayakumaran",
+     4
+    ],
+    [
+     "sutamati",
+     4
+    ]
+   ],
+   "top_in_strength": [
+    [
+     "manimekalai",
+     31
+    ],
+    [
+     "aputtiran",
+     20
+    ],
+    [
+     "udayakumaran",
+     9
+    ],
+    [
+     "rajamadevi",
+     8
+    ],
+    [
+     "sutamati",
+     8
+    ],
+    [
+     "kayacandikai",
+     7
+    ],
+    [
+     "all_beings",
+     5
+    ],
+    [
+     "prisoners",
+     5
+    ],
+    [
+     "madurai",
+     4
+    ],
+    [
+     "sadhucakra",
+     4
+    ]
+   ],
+   "top_pagerank": [
+    [
+     "manimekalai",
+     0.0734
+    ],
+    [
+     "aputtiran",
+     0.0468
+    ],
+    [
+     "gotami",
+     0.0355
+    ],
+    [
+     "champapati",
+     0.0355
+    ],
+    [
+     "naval_fruit",
+     0.024
+    ],
+    [
+     "sutamati",
+     0.0231
+    ],
+    [
+     "kayacandikai",
+     0.0219
+    ],
+    [
+     "rajamadevi",
+     0.0194
+    ],
+    [
+     "udayakumaran",
+     0.018
+    ],
+    [
+     "all_beings",
+     0.017
+    ]
+   ],
+   "top_betweenness": [
+    [
+     "manimekalai",
+     0.06
+    ],
+    [
+     "aputtiran",
+     0.018
+    ],
+    [
+     "sutamati",
+     0.0149
+    ],
+    [
+     "udayakumaran",
+     0.0133
+    ],
+    [
+     "atirai",
+     0.0097
+    ],
+    [
+     "satuvan",
+     0.0069
+    ],
+    [
+     "kausikan",
+     0.0057
+    ],
+    [
+     "sacrificial_cow",
+     0.0035
+    ],
+    [
+     "mavankilli",
+     0.0035
+    ],
+    [
+     "kayacandikai",
+     0.0028
+    ]
+   ]
+  },
+  "valence_motifs": {
+   "reciprocal_care": 2,
+   "harm_returned_as_harm": 0,
+   "harm_answered_by_justice_from_victim": 1,
+   "harm_answered_by_justice_from_third_party": 6,
+   "harm_then_care_to_victim_by_other": 16
+  },
+  "actor_institution_beneficiary": [
+   [
+    "manimekalai",
+    "prison",
+    "prisoners",
+    "REQUEST_REFORM",
+    "MAN-19-E019"
+   ],
+   [
+    "mavankilli",
+    "prison",
+    "aravor",
+    "TRANSFORM_INSTITUTION",
+    "MAN-19-E021"
+   ],
+   [
+    "kovalan_ancestor",
+    "caitya",
+    "all_beings",
+    "ESTABLISH",
+    "MAN-28-E011"
+   ]
+  ],
+  "triad_census_z_vs_degree_preserving_null": {
+   "021D": {
+    "obs": 131,
+    "null_mean": 171.25,
+    "z": -2.81
+   },
+   "021U": {
+    "obs": 92,
+    "null_mean": 119.11,
+    "z": -2.45
+   },
+   "021C": {
+    "obs": 161,
+    "null_mean": 230.15,
+    "z": -2.58
+   },
+   "111D": {
+    "obs": 37,
+    "null_mean": 18.56,
+    "z": 1.82
+   },
+   "111U": {
+    "obs": 56,
+    "null_mean": 21.73,
+    "z": 2.53
+   },
+   "030T": {
+    "obs": 7,
+    "null_mean": 6.92,
+    "z": 0.03
+   },
+   "030C": {
+    "obs": 0,
+    "null_mean": 0.71,
+    "z": -0.82
+   },
+   "201": {
+    "obs": 6,
+    "null_mean": 0.66,
+    "z": 5.15
+   },
+   "120D": {
+    "obs": 3,
+    "null_mean": 0.73,
+    "z": 2.36
+   },
+   "120U": {
+    "obs": 0,
+    "null_mean": 0.42,
+    "z": -0.58
+   },
+   "120C": {
+    "obs": 0,
+    "null_mean": 0.61,
+    "z": -0.74
+   },
+   "210": {
+    "obs": 0,
+    "null_mean": 0.13,
+    "z": -0.38
+   },
+   "300": {
+    "obs": 0,
+    "null_mean": 0.0,
+    "z": null
+   }
+  }
+ },
+ "size_matched": {
+  "k_events": 143,
+  "silappatikaram": {
+   "reciprocity": {
+    "mean": 0.0902,
+    "ci95": [
+     0.0385,
+     0.1165
+    ]
+   },
+   "density": {
+    "mean": 0.0111,
+    "ci95": [
+     0.0101,
+     0.0122
+    ]
+   },
+   "transitivity": {
+    "mean": 0.088,
+    "ci95": [
+     0.0612,
+     0.1042
+    ]
+   },
+   "nodes": {
+    "mean": 98.81,
+    "ci95": [
+     93,
+     104
+    ]
+   },
+   "max_out_share": {
+    "mean": 0.1453,
+    "ci95": [
+     0.1257,
+     0.1648
+    ]
+   }
+  },
+  "manimekalai": {
+   "reciprocity": {
+    "mean": 0.1081,
+    "ci95": [
+     0.1081,
+     0.1081
+    ]
+   },
+   "density": {
+    "mean": 0.0122,
+    "ci95": [
+     0.0122,
+     0.0122
+    ]
+   },
+   "transitivity": {
+    "mean": 0.0585,
+    "ci95": [
+     0.0585,
+     0.0585
+    ]
+   },
+   "nodes": {
+    "mean": 96.0,
+    "ci95": [
+     96,
+     96
+    ]
+   },
+   "max_out_share": {
+    "mean": 0.1809,
+    "ci95": [
+     0.1809,
+     0.1809
+    ]
+   }
+  }
+ }
+}

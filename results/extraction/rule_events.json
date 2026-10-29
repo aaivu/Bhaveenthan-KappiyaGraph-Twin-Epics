@@ -1,0 +1,311 @@
+{
+ "n_pred_line_events": 2199,
+ "n_curated_events": 1180,
+ "precision_line_relaxed": 0.128,
+ "recall_event_relaxed": 0.208,
+ "f1": 0.158,
+ "recall_by_valence": {
+  "NONE": 0.198,
+  "HARM": 0.3,
+  "JUSTICE": 0.13,
+  "CARE": 0.208,
+  "REFORM": 0.353
+ },
+ "per_class": {
+  "FEED": {
+   "pred": 43,
+   "precision": 0.279,
+   "gold": 32,
+   "recall": 0.344
+  },
+  "GIVE_ALMS": {
+   "pred": 25,
+   "precision": 0.12,
+   "gold": 15,
+   "recall": 0.2
+  },
+  "PROTECT": {
+   "pred": 87,
+   "precision": 0.126,
+   "gold": 49,
+   "recall": 0.184
+  },
+  "CONSOLE": {
+   "pred": 8,
+   "precision": 0.125,
+   "gold": 23,
+   "recall": 0.043
+  },
+  "HEAL": {
+   "pred": 20,
+   "precision": 0.0,
+   "gold": 2,
+   "recall": 0.0
+  },
+  "GIVE": {
+   "pred": 44,
+   "precision": 0.273,
+   "gold": 31,
+   "recall": 0.323
+  },
+  "RESCUE_RELEASE": {
+   "pred": 8,
+   "precision": 0.25,
+   "gold": 21,
+   "recall": 0.095
+  },
+  "KILL": {
+   "pred": 82,
+   "precision": 0.122,
+   "gold": 19,
+   "recall": 0.421
+  },
+  "WOUND_STRIKE": {
+   "pred": 23,
+   "precision": 0.0,
+   "gold": 9,
+   "recall": 0.0
+  },
+  "DECEIVE": {
+   "pred": 90,
+   "precision": 0.056,
+   "gold": 11,
+   "recall": 0.273
+  },
+  "FALSE_ACCUSE": {
+   "pred": 14,
+   "precision": 0.429,
+   "gold": 17,
+   "recall": 0.294
+  },
+  "DESTROY_BURN": {
+   "pred": 44,
+   "precision": 0.159,
+   "gold": 16,
+   "recall": 0.375
+  },
+  "IMPRISON": {
+   "pred": 37,
+   "precision": 0.027,
+   "gold": 6,
+   "recall": 0.167
+  },
+  "ABANDON": {
+   "pred": 44,
+   "precision": 0.0,
+   "gold": 15,
+   "recall": 0.0
+  },
+  "CURSE": {
+   "pred": 9,
+   "precision": 0.778,
+   "gold": 9,
+   "recall": 0.778
+  },
+  "WAR_CONQUER": {
+   "pred": 81,
+   "precision": 0.086,
+   "gold": 14,
+   "recall": 0.429
+  },
+  "JUDGE": {
+   "pred": 50,
+   "precision": 0.02,
+   "gold": 9,
+   "recall": 0.111
+  },
+  "PUNISH": {
+   "pred": 1,
+   "precision": 0.0,
+   "gold": 12,
+   "recall": 0.0
+  },
+  "CHALLENGE_VERDICT": {
+   "pred": 2,
+   "precision": 1.0,
+   "gold": 20,
+   "recall": 0.1
+  },
+  "PROVE_TESTIFY": {
+   "pred": 7,
+   "precision": 0.0,
+   "gold": 11,
+   "recall": 0.0
+  },
+  "ACKNOWLEDGE_WRONG": {
+   "pred": 9,
+   "precision": 0.444,
+   "gold": 10,
+   "recall": 0.3
+  },
+  "RETRIBUTION": {
+   "pred": 31,
+   "precision": 0.097,
+   "gold": 13,
+   "recall": 0.231
+  },
+  "FORGIVE": {
+   "pred": 3,
+   "precision": 0.333,
+   "gold": 2,
+   "recall": 0.5
+  },
+  "TRANSFORM_INSTITUTION": {
+   "pred": 2,
+   "precision": 0.5,
+   "gold": 3,
+   "recall": 0.333
+  },
+  "ESTABLISH": {
+   "pred": 25,
+   "precision": 0.16,
+   "gold": 10,
+   "recall": 0.3
+  },
+  "REQUEST_REFORM": {
+   "pred": 3,
+   "precision": 0.333,
+   "gold": 2,
+   "recall": 0.5
+  },
+  "CONVERT": {
+   "pred": 2,
+   "precision": 0.5,
+   "gold": 2,
+   "recall": 0.5
+  },
+  "SPEAK": {
+   "pred": 180,
+   "precision": 0.139,
+   "gold": 111,
+   "recall": 0.189
+  },
+  "COMMAND": {
+   "pred": 33,
+   "precision": 0.091,
+   "gold": 28,
+   "recall": 0.107
+  },
+  "REQUEST": {
+   "pred": 24,
+   "precision": 0.167,
+   "gold": 55,
+   "recall": 0.073
+  },
+  "LAMENT": {
+   "pred": 39,
+   "precision": 0.256,
+   "gold": 49,
+   "recall": 0.163
+  },
+  "VOW": {
+   "pred": 8,
+   "precision": 0.375,
+   "gold": 21,
+   "recall": 0.143
+  },
+  "TEACH": {
+   "pred": 79,
+   "precision": 0.177,
+   "gold": 66,
+   "recall": 0.167
+  },
+  "DEBATE_QUESTION": {
+   "pred": 13,
+   "precision": 0.154,
+   "gold": 41,
+   "recall": 0.049
+  },
+  "WORSHIP": {
+   "pred": 176,
+   "precision": 0.284,
+   "gold": 90,
+   "recall": 0.467
+  },
+  "RENOUNCE": {
+   "pred": 28,
+   "precision": 0.214,
+   "gold": 20,
+   "recall": 0.3
+  },
+  "MARRY": {
+   "pred": 17,
+   "precision": 0.059,
+   "gold": 5,
+   "recall": 0.2
+  },
+  "SEPARATE": {
+   "pred": 9,
+   "precision": 0.0,
+   "gold": 4,
+   "recall": 0.0
+  },
+  "REUNITE": {
+   "pred": 5,
+   "precision": 0.0,
+   "gold": 8,
+   "recall": 0.0
+  },
+  "PURSUE_ROMANTICALLY": {
+   "pred": 45,
+   "precision": 0.089,
+   "gold": 18,
+   "recall": 0.222
+  },
+  "ACCOMPANY": {
+   "pred": 0,
+   "precision": null,
+   "gold": 8,
+   "recall": 0.0
+  },
+  "PERFORM_ART": {
+   "pred": 91,
+   "precision": 0.044,
+   "gold": 9,
+   "recall": 0.222
+  },
+  "TRAVEL": {
+   "pred": 330,
+   "precision": 0.1,
+   "gold": 67,
+   "recall": 0.448
+  },
+  "PERCEIVE_LEARN": {
+   "pred": 212,
+   "precision": 0.038,
+   "gold": 19,
+   "recall": 0.421
+  },
+  "BELIEF": {
+   "pred": 24,
+   "precision": 0.125,
+   "gold": 21,
+   "recall": 0.143
+  },
+  "DIVINE_INTERVENTION": {
+   "pred": 22,
+   "precision": 0.045,
+   "gold": 40,
+   "recall": 0.025
+  },
+  "DIE": {
+   "pred": 47,
+   "precision": 0.128,
+   "gold": 24,
+   "recall": 0.25
+  },
+  "REBIRTH_RECOGNITION": {
+   "pred": 17,
+   "precision": 0.118,
+   "gold": 20,
+   "recall": 0.1
+  },
+  "ABDUCT": {
+   "pred": 6,
+   "precision": 0.0,
+   "gold": 4,
+   "recall": 0.0
+  }
+ },
+ "note": "Class-level relaxed match against the silver graph. Precision is a lower bound, because the curated graph does not list every event in the text."
+}

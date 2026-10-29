@@ -1,0 +1,53 @@
+{
+  "catalogue": "https://www.projectmadurai.org/pmworks.html",
+  "licence_note": "Each Project Madurai e-text carries the header: 'You are welcome to freely distribute this file, provided this header page is kept intact.' The files in data/raw are byte-identical copies with the header kept. The two epics (c. 5th-6th century CE) are in the public domain.",
+  "excluded": [
+    {
+      "release": 710,
+      "title": "Manimekalai English translation (Kausalya Hart)",
+      "reason": "Modern copyrighted translation; not downloaded or redistributed."
+    }
+  ],
+  "texts": [
+    {
+      "id": "SIL1",
+      "epic": "silappatikaram",
+      "kandam": "pukar",
+      "kandam_ta": "புகார்க் காண்டம்",
+      "release": 46,
+      "utf8": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0046.html",
+      "pdf": "https://www.projectmadurai.org/pm_etexts/pdf/pm0046.pdf",
+      "sha256": "76004b20456510ee95b32179ed3b1b35a6a734a5c7ad1ba6b7d1dda7ef89dd38"
+    },
+    {
+      "id": "SIL2",
+      "epic": "silappatikaram",
+      "kandam": "madurai",
+      "kandam_ta": "மதுரைக் காண்டம்",
+      "release": 111,
+      "utf8": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0111_01.html",
+      "pdf": "https://www.projectmadurai.org/pm_etexts/pdf/pm0111_01.pdf",
+      "sha256": "f097981d461f202d574f4e53c0bd19ae8186cc1cc1a93153fb503353da83b725"
+    },
+    {
+      "id": "SIL3",
+      "epic": "silappatikaram",
+      "kandam": "vanji",
+      "kandam_ta": "வஞ்சிக் காண்டம்",
+      "release": 111,
+      "utf8": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0111_02.html",
+      "pdf": "https://www.projectmadurai.org/pm_etexts/pdf/pm0111_02.pdf",
+      "sha256": "95fdf4ea45bb3ee5405408625c4ae81fe444813db76101fcae0489b0ed64e708"
+    },
+    {
+      "id": "MAN",
+      "epic": "manimekalai",
+      "kandam": null,
+      "kandam_ta": null,
+      "release": 141,
+      "utf8": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0141.html",
+      "pdf": "https://www.projectmadurai.org/pm_etexts/pdf/pm0141.pdf",
+      "sha256": "ddb20b719993b86312428b72d4c446a9437b459b423f1b6e79d09cf7431bf0ea"
+    }
+  ]
+}

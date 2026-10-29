@@ -1,0 +1,32 @@
+# sec|evidence|action|gloss|class|initiator|target|beneficiary|addressee|status|speaker|conf
+0|00-0001,00-0002|அரசுதுறந்து|Ilango has renounced kingship|RENOUNCE|ilango||||NARRATED_EVENT||0.9
+0|00-0003,00-0009|அறிந்தருள் நீயென|hill-folk tell Ilango of the wondrous woman and ask him to explain|SPEAK|kuravar|||ilango|SPEECH_ACT||0.85
+0|00-0005,00-0006,00-0007,00-0008|விண்புலம் போயது|Indra's retinue came, showed her husband, and took the one-breasted Pattini to heaven|DIVINE_INTERVENTION|indra|kannaki|||REPORTED_EVENT|kuravar|0.85
+0|00-0010,00-0011|அறிகுவன் என்றுரைப்போன்|Sattan says he knows what happened|SPEAK|sattan_poet|||ilango|SPEECH_ACT||0.9
+0|00-0014,00-0015,00-0016|ஆடிய கொள்கையின் அரும்பொருள் கேடுற|Kovalan lost his wealth consorting with the dancer|PURSUE_ROMANTICALLY|kovalan|madhavi|||REPORTED_EVENT|sattan_poet|0.8
+0|00-0017,00-0018,00-0019,00-0020|மதுரை புகுந்தனன்|Kovalan entered Madurai to sell Kannaki's anklet|TRAVEL|kovalan|madurai|||REPORTED_EVENT|sattan_poet|0.9
+0|00-0021,00-0022,00-0023,00-0024|தன்கைக் காட்ட|Kovalan shows the anklet to the goldsmith|OTHER|kovalan|porkollan|||REPORTED_EVENT|sattan_poet|0.85
+0|00-0024,00-0025,00-0026|கள்வன் கையென|goldsmith tells the king the stolen anklet is in a thief's hand|FALSE_ACCUSE|porkollan|kovalan||pandiyan|REPORTED_EVENT|sattan_poet|0.9
+0|00-0027,00-0028|தேரானாகி|the Pandya king fails to inquire|JUDGE|pandiyan|kovalan|||REPORTED_EVENT|sattan_poet|0.85
+0|00-0029,00-0030|கொன்று கொணர்க|king orders the guards to kill the thief and bring the anklet|COMMAND|pandiyan|kovalan||kavalar|REPORTED_EVENT|sattan_poet|0.95
+0|00-0031|கொலைக்களப் பட்ட|Kovalan is killed at the execution ground|KILL|kavalar|kovalan|||REPORTED_EVENT|sattan_poet|0.9
+0|00-0031,00-0032|நீர்உகுத்து|Kannaki weeps|LAMENT|kannaki||||REPORTED_EVENT|sattan_poet|0.8
+0|00-0033,00-0034,00-0035|நீள்எரி ஊட்டிய|Kannaki twisted off her breast and set Koodal ablaze so the Pandya perished|DESTROY_BURN|kannaki|madurai|||REPORTED_EVENT|sattan_poet|0.95
+0|00-0033|பாண்டியன் கேடுற|her act brings ruin on the Pandya (retribution)|RETRIBUTION|kannaki|pandiyan|||REPORTED_EVENT|sattan_poet|0.8
+0|00-0037,00-0038|யாது அவர் வினைவிளைவு|Ilango asks what karmic fruition was meant|DEBATE_QUESTION|ilango|||sattan_poet|SPEECH_ACT||0.85
+0|00-0042,00-0043|மதுரைமா தெய்வம் வந்து தோன்றி|the goddess of Madurai appears before the grieving heroine|DIVINE_INTERVENTION|madurapati|kannaki|||REPORTED_EVENT|sattan_poet|0.9
+0|00-0046,00-0047,00-0048,00-0049|இட்ட சாபம்|in a past birth the wife of the merchant Sangaman cursed her husband|CURSE|sangaman_wife|kovalan|||EMBEDDED_PAST|madurapati|0.85
+0|00-0050,00-0051,00-0052,00-0053|ஈர்ஏழ் நாளகத்து|she will see her husband after fourteen days, only in divine form|REUNITE|kannaki|kovalan|||PROPHECY|madurapati|0.85
+0|00-0055|அறம்கூற்று ஆவதூஉம்|dharma becomes death to kings who err|RETRIBUTION|||||DOCTRINAL|ilango|0.8
+0|00-0056|பத்தினிக்கு உயர்ந்தோர் ஏத்தல்|the great praise a chaste wife|WORSHIP||kannaki|||DOCTRINAL|ilango|0.7
+0|00-0057|ஊழ்வினை உருத்துவந்து ஊட்டும்|karma ripens and takes effect|OTHER|||||DOCTRINAL|ilango|0.8
+0|00-0059,00-0060|நாட்டுதும் யாம்|Ilango resolves to compose the poem Silappatikaram|VOW|ilango|||sattan_poet|SPEECH_ACT||0.85
+0|00-0061,00-0062|அடிகள் நீரே அருளுக|Sattan asks Ilango to compose it|REQUEST|sattan_poet|||ilango|SPEECH_ACT||0.85
+0|00-0087,00-0088,00-0089|அடிகள் அருள சாத்தன் கேட்டனன்|Ilango recited it and Sattan heard|PERFORM_ART|ilango|||sattan_poet|NARRATED_EVENT||0.85
+1|01-0001,01-0004,01-0007,01-0010|போற்றுதும்|the poet praises moon, sun, rain and Puhar (benediction)|WORSHIP|ilango|puhar|||SPEECH_ACT||0.7
+1|01-0040,01-0041,01-0042,01-0043,01-0044|மாநகர்க்கு ஈந்தார் மணம்|the two fathers arrange the wedding and let the city celebrate it|MARRY|kk_elders|kovalan|kannaki||NARRATED_EVENT||0.85
+1|01-0053,01-0054,01-0055|தீவலம் செய்வது|Kovalan circles the fire with her, guided by the old Brahmin|MARRY|kovalan|kannaki|||NARRATED_EVENT||0.95
+1|01-0062,01-0063,01-0064,01-0065,01-0066|தீதுஅறுக என ஏத்தி|women bless the bride and seat her on the bridal bed|SPEAK|puhar_women|||kannaki|SPEECH_ACT||0.8
+2|02-0036,02-0037,02-0080,02-0081|உலவாக் கட்டுரை பலபாராட்டி|Kovalan praises Kannaki at length|SPEAK|kovalan|||kannaki|SPEECH_ACT||0.9
+2|02-0084,02-0088,02-0090|ஒருதனி புணர்க்க|Kovalan's mother sets up a separate household for Kannaki|GIVE|kovalan_mother||kannaki||NARRATED_EVENT||0.75
+2|02-0085,02-0086|விருந்து புறந்தருஉம்|the household's duty of feeding guests (hospitality) is assigned|FEED|kannaki||guests||NARRATED_EVENT||0.55
